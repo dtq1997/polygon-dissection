@@ -58,6 +58,18 @@ def main() -> int:
     imp_ids = check_unique_ids(impossibility, "impossibility")
     check_unique_ids(open_problems["general_problems"], "open_problems.general_problems")
 
+    for record in constructions + families + existence + impossibility:
+        rid = record["id"]
+        ids = record["contributors"]
+        assert len(set(ids)) == len(ids), f"{rid}: repeated contributor"
+        roles = record.get("credit_roles", {})
+        if roles:
+            assert set(roles) == set(ids) - {"polygon-dissection-repo"}, f"{rid}: credit and filter disagree"
+            assert not (record.get("credit_en") or record.get("credit_zh")), f"{rid}: hidden roles"
+            for cid, role in roles.items():
+                assert all(role.get(f"role_{lang}", "").strip() for lang in ("en", "zh")), f"{rid}: missing role for {cid}"
+                assert bool(role.get("name_en")) == bool(role.get("name_zh")), f"{rid}: missing translated name for {cid}"
+
     for c in constructions:
         assert isinstance(c["n"], int) and c["n"] >= 3, f"{c['id']}: invalid n"
         assert isinstance(c["k"], int) and c["k"] >= 1, f"{c['id']}: invalid k"

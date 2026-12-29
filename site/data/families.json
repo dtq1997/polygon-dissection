@@ -233,6 +233,20 @@
       "garkavy",
       "guzenko"
     ],
+    "credit_roles": {
+      "patrakeev": {
+        "role_zh": "5 等分",
+        "role_en": "5 parts"
+      },
+      "garkavy": {
+        "role_zh": "10 等分",
+        "role_en": "10 parts"
+      },
+      "guzenko": {
+        "role_zh": "15 与 30 等分",
+        "role_en": "15 and 30 parts"
+      }
+    },
     "date": "2016–2020",
     "sources": [
       {
@@ -362,6 +376,12 @@
       "4454aa",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "4454aa": {
+        "role_zh": "旋转分组",
+        "role_en": "Rotation groups"
+      }
+    },
     "date": "2026-12-26",
     "sources": [
       {
@@ -621,8 +641,26 @@
       "polygon-dissection-repo",
       "sicherman-cain-knecht"
     ],
-    "credit_en": "Andrew Clarke, Matthias Weber, Libra",
-    "credit_zh": "Andrew Clarke, Matthias Weber, Libra",
+    "credit_roles": {
+      "clarke": {
+        "role_zh": "钩形拼块",
+        "role_en": "Hook tile"
+      },
+      "weber": {
+        "role_zh": "讲义",
+        "role_en": "Lecture notes"
+      },
+      "yingqi-z20": {
+        "role_zh": "独立证明",
+        "role_en": "Independent proof"
+      },
+      "sicherman-cain-knecht": {
+        "role_zh": "铺砌资料",
+        "role_en": "Tiling records",
+        "name_zh": "George Sicherman, Craig Knecht",
+        "name_en": "George Sicherman, Craig Knecht"
+      }
+    },
     "date": "2025–2026",
     "sources": [
       {
@@ -737,6 +775,14 @@
     "contributors": [
       "sicherman-cain-knecht"
     ],
+    "credit_roles": {
+      "sicherman-cain-knecht": {
+        "role_zh": "七连三角铺砌",
+        "role_en": "Heptiamond tiling",
+        "name_zh": "Chris Cain",
+        "name_en": "Chris Cain"
+      }
+    },
     "date": "2026-11",
     "sources": [
       {
@@ -854,6 +900,16 @@
       "4454aa",
       "wan0201"
     ],
+    "credit_roles": {
+      "4454aa": {
+        "role_zh": "证明稿",
+        "role_en": "Proof draft"
+      },
+      "wan0201": {
+        "role_zh": "独立报告",
+        "role_en": "Independent report"
+      }
+    },
     "date": "2026-12-24",
     "sources": [
       {
@@ -1278,6 +1334,12 @@
       "kuyanov",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "date": "2026-12-27",
     "sources": [
       {
@@ -1337,6 +1399,12 @@
       "kuyanov",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "date": "2026-12-27",
     "sources": [
       {
@@ -1427,8 +1495,8 @@
     "id": "fam-knop-equilateral-3n",
     "category": "constructive",
     "tier": "exact_symbolic",
-    "name_en": "Knop · Equilateral tiles in 60 regular polygons",
-    "name_zh": "Knop · 60 种正多边形的等边分块",
+    "name_en": "Equilateral tiles in 60 regular polygons",
+    "name_zh": "60 种正多边形的等边分块",
     "statement_en": "For each listed $n$, the regular $n$-gon admits $3n$ congruent copies of a simple equilateral polygon. Only the 60 checked values are included.",
     "statement_zh": "对所列的每个 $n$, 正 $n$ 边形可以分成 $3n$ 个全等的等边简单多边形. 仅收录逐例检验的 60 个边数.",
     "scope_en": "$n=5,\\ 7\\le n\\le 63\\ \\text{or}\\ n\\in\\{80,100\\},\\ k=3n$",
@@ -1678,8 +1746,8 @@
         ]
       ]
     },
-    "method_en": "Knop uses a chain of equal chords with Kuyanov’s glide reflection. Three placements rotate around the center. The boundary chains cancel in pairs. Interval checks isolate the angle and exclude self-intersections for each listed case. Equivalence with the general construction mentioned by Analysis remains unconfirmed.",
-    "method_zh": "Knop 取一段圆弧上的等长弦组成折线, 沿用 Kuyanov 的滑移反射, 将三份一起绕中心旋转. 共用折线逐对抵消. 各例用区间运算确定角度范围并排除自交. 与 Analysis 提到的一般构造是否等价仍待比较.",
+    "method_en": "Knop uses a chain of equal chords with Kuyanov’s glide reflection. Three placements rotate around the center. The boundary chains cancel in pairs. Interval checks isolate the angle and exclude self-intersections for each listed case. For n = 5, 7, 8 and 9, this method reproduces the tiles with 7, 9, 11 and 13 sides shown here. Analysis also illustrated two other nonagon dissections with 7- and 9-sided tiles.",
+    "method_zh": "Knop 取一段圆弧上的等长弦组成折线, 沿用 Kuyanov 的滑移反射, 将三份一起绕中心旋转. 共用折线逐对抵消. 各例用区间运算确定角度范围并排除自交. 在正五边形, 正七边形, 正八边形和正九边形中, 这个方法分别给出本站所绘的等边七边形, 九边形, 十一边形和十三边形. Analysis 另给出了正九边形的等边七边形和九边形方案.",
     "complexity_en": "For $n=10,11,12$ each tile has 13, 15 and 17 sides respectively.",
     "complexity_zh": "当 $n=10,11,12$ 时, 每份依次有 13, 15, 17 条边.",
     "connected": true,
@@ -1689,6 +1757,16 @@
       "knop",
       "kuyanov"
     ],
+    "credit_roles": {
+      "knop": {
+        "role_zh": "等弦折线",
+        "role_en": "Equal-chord construction"
+      },
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "date": "2026-12-29",
     "sources": [
       {

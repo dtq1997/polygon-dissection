@@ -112,6 +112,16 @@
       "4454aa",
       "wan0201"
     ],
+    "credit_roles": {
+      "4454aa": {
+        "role_zh": "证明稿",
+        "role_en": "Proof draft"
+      },
+      "wan0201": {
+        "role_zh": "独立报告",
+        "role_en": "Independent report"
+      }
+    },
     "date": "2026-12-24",
     "method_en": "Combines index-$a$ dihedral subgroups with orbit-matching constructions, generalizing the $a = 1$ four-part matching framework to every positive divisor $a \\mid n$.",
     "method_zh": "利用指数为 $a$ 的二面体子群与轨道匹配构造, 将 $a = 1$ 的四等分匹配框架推广至 $n$ 的任意正因数 $a$.",
@@ -474,6 +484,16 @@
       "laczkovich",
       "yoshida"
     ],
+    "credit_roles": {
+      "laczkovich": {
+        "role_zh": "三角形剖分判据",
+        "role_en": "Triangle tiling criterion"
+      },
+      "yoshida": {
+        "role_zh": "模 24 的分类",
+        "role_en": "Residue classes modulo 24"
+      }
+    },
     "date": "2001–2020",
     "method_en": "Relates rational points of order $> 2$ on the two elliptic curves to side-length ratios of $2\\pi/3$-angle or $\\pi/3$-angle triangular tiles that assemble into an equilateral triangle.",
     "method_zh": "将两条椭圆曲线上的非挠有理点与含 $2\\pi/3$ 或 $\\pi/3$ 角的全等三角形边长比相联系, 从而建立与正三角形剖分的等价关系.",
@@ -512,6 +532,22 @@
       "analysis-chaoli",
       "sicherman-cain-knecht"
     ],
+    "credit_roles": {
+      "wan0201": {
+        "role_zh": "等分族",
+        "role_en": "Dissection family"
+      },
+      "analysis-chaoli": {
+        "role_zh": "图例",
+        "role_en": "Diagrams"
+      },
+      "sicherman-cain-knecht": {
+        "role_zh": "铺砌资料",
+        "role_en": "Tiling records",
+        "name_zh": "George Sicherman",
+        "name_en": "George Sicherman"
+      }
+    },
     "date": "2026-12-28",
     "method_en": "Announced results awaiting public full proof text.",
     "method_zh": "已公开展示或提及但仍待补全完整证明文稿的结果.",
@@ -535,6 +571,11 @@
         "label_en": "Sicherman mtriangle",
         "label_zh": "Sicherman mtriangle",
         "url": "https://sicherman.net/mtriangle/index.html"
+      },
+      {
+        "label_en": "Chaoli Thread #12478 (#5, #6)",
+        "label_zh": "超理论坛 #12478 (第 5, 6 楼)",
+        "url": "https://chaoli.club/index.php/12478"
       }
     ]
   },

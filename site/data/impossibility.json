@@ -343,6 +343,16 @@
       "yuan-zamfirescu",
       "maldonado-roldan"
     ],
+    "credit_roles": {
+      "yuan-zamfirescu": {
+        "role_zh": "5 等分",
+        "role_en": "5 parts"
+      },
+      "maldonado-roldan": {
+        "role_zh": "7 和 9 等分",
+        "role_en": "7 and 9 parts"
+      }
+    },
     "date": "2016–2022",
     "sources": [
       {

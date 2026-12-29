@@ -576,6 +576,49 @@ details[open] > summary { margin-bottom: 10px; }
 }
 .cutoff-note strong { color: var(--ink-2); }
 
+/* Short credits stay with the result. The source list can be opened independently. */
+.byline, .result-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 12px;
+  min-width: 0;
+  font-size: .8rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+}
+.result-caption { margin-top: 4px; }
+.byline-part { max-width: 100%; overflow-wrap: anywhere; }
+.byline a {
+  font-weight: 500;
+  color: var(--ink-2);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--border-strong);
+}
+.byline a:hover, .byline a:focus-visible {
+  color: var(--elem-ink);
+  text-decoration-color: currentColor;
+}
+.byline-role { color: #576576; font-size: .94em; }
+.mini-record .byline { margin: 0 0 6px; gap: 2px 10px; }
+.mini-sources { min-width: 0; max-width: 100%; }
+.mini-sources summary { color: #1c5a8a; cursor: pointer; font-size: .79rem; }
+.mini-sources[open] { flex-basis: 100%; }
+.mini-sources > div {
+  display: grid;
+  gap: 6px;
+  margin-top: 6px;
+  padding-left: 12px;
+  border-left: 1px solid var(--border-strong);
+}
+.mini-links .quiet-link { overflow-wrap: anywhere; }
+.contributor-card { scroll-margin-top: 88px; }
+.contributor-card:focus {
+  outline: 2px solid var(--elem-ink);
+  outline-offset: 3px;
+}
+
 .meta-line {
   font-size: 0.8rem;
   color: var(--ink-3);

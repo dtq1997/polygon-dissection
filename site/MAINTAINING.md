@@ -31,6 +31,8 @@
 ## 二、标准入库步骤
 
 1. **登记贡献者 (如为新作者):** 在 `site/data/contributors.json` 新增一条记录, 填写 `id`, 中英文全名与简称 (`name_en`, `name_zh`, `short_en`, `short_zh`), 时期, 简介及主页/来源链接.
+   - 同一个图样有多项贡献时, 在原条目的 `contributors` 中保留各方, 在 `credit_roles` 中按贡献者 ID 写明 `role_zh` 和 `role_en`, 并在 `sources` 中附相应出处. 例如 `pentagon-15-analysis-eq7` 分列图例, 滑移反射和等弦推广. 个例的贡献只在对应图样署名.
+   - 目录里多人共用一个条目时, 可以在该项分工下用 `name_zh` 和 `name_en` 指定本项涉及的人. 本站仍保留在来源和检索中, 省略本站署名.
 2. **写入对应数据文件:**
    - 具体构造 -> `site/data/constructions.json` (及 `site/data/geometry/<id>.json`)
    - 构造族 -> `site/data/families.json`

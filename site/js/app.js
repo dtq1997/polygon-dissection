@@ -129,8 +129,8 @@ const HERO_SHOWCASE = [
     tag: "$(12, 18)$",
     short_en: "Folding fan",
     short_zh: "旋转折扇",
-    title_en: "Regular Dodecagon in $18$ Parts · Opposite bent-strip folding fan",
-    title_zh: "正十二边形十八等分 · 相对折带旋转折扇展开",
+    title_en: "Regular Dodecagon in $18$ Parts · Fedor Kuyanov · Opposite bent strips",
+    title_zh: "正十二边形十八等分 · Fedor Kuyanov · 相对折带旋转折扇展开",
     href: "#/constructions?id=gallery-12-18-pair",
     load: () => loadGeometry("data/geometry/gallery-12-18-pair.json"),
   },
@@ -321,19 +321,64 @@ async function loadGeometry(file, subId = null) {
   return data;
 }
 
-function contributorNames(ids) {
-  return ids
-    .map((id) => {
-      const c = state.engine.contributorMap.get(id);
-      return c ? pick(c, "short", state.lang) || pick(c, "name", state.lang) : id;
-    })
-    .join(", ");
+// One contributor list drives the gallery, table filters and detailed bylines.
+// A group record can name just the people responsible for this particular result.
+function creditEntries(record) {
+  return record.contributors.filter(id => id !== "polygon-dissection-repo").map(id => {
+    const person = state.engine.contributorMap.get(id);
+    const entry = record.credit_roles?.[id];
+    const name = pick(entry, "name", state.lang) || pick(person, "short", state.lang) ||
+      pick(person, "name", state.lang) || id;
+    return { id, name, role: pick(entry, "role", state.lang) };
+  });
 }
 
 function resultCredit(record) {
-  // Keep the repository in source links and searches, but omit it from bylines.
-  return pick(record, "credit", state.lang) ||
-    contributorNames(record.contributors.filter((id) => id !== "polygon-dissection-repo"));
+  return pick(record, "credit", state.lang) || creditEntries(record).map(c => c.name).join(", ");
+}
+
+function creditLink({id, name}) {
+  return `<a href="#/contributors?id=${encodeURIComponent(id)}">${escapeHtml(name)}</a>`;
+}
+
+function renderCredits(record) {
+  if (!record) return "";
+  // Preserve the explicit description of how the bounds build on earlier work.
+  const note = pick(record, "credit", state.lang);
+  const entries = creditEntries(record);
+  if (note) {
+    const text = escapeHtml(note);
+    const who = entries[0];
+    const linked = entries.length === 1 && note.includes(who.name)
+      ? text.replace(escapeHtml(who.name), () => creditLink(who))
+      : text;
+    return `<div class="byline">${linked}</div>`;
+  }
+  if (!entries.length) return "";
+  return `<div class="byline">${entries.map(entry =>
+    `<span class="byline-part">${creditLink(entry)}${entry.role ? ` <span class="byline-role">${escapeHtml(entry.role)}</span>` : ""}</span>`
+  ).join("")}</div>`;
+}
+
+function contributorSearchText(record) {
+  return record.contributors.map(id => {
+    const person = state.engine.contributorMap.get(id);
+    const entry = record.credit_roles?.[id];
+    if (entry?.name_en) return [entry.name_en, entry.name_zh].join(" ");
+    return [id, person?.handle, ...["en", "zh"].flatMap(lang =>
+      [pick(person, "name", lang), pick(person, "short", lang)]
+    )].join(" ");
+  }).join(" ");
+}
+
+function renderMiniSources(record, n, k) {
+  const links = record.sources.filter(({pair}) => !pair || (pair[0] === n && pair[1] === k));
+  if (!links.length) return "";
+  const items = links.map(s =>
+    `<a class="quiet-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(pick(s, "label", state.lang))} ↗</a>`
+  ).join("");
+  if (links.length === 1) return items;
+  return `<details class="mini-sources"><summary>${escapeHtml(t("constructions.sources"))} (${links.length})</summary><div>${items}</div></details>`;
 }
 
 function resultMeta(record, detail = record.date) {
@@ -1172,7 +1217,7 @@ function renderMatrixSection(container) {
       <div class="toolbar-row filter-drawer" id="mx-filter-drawer" style="${mx.filtersOpen ? "" : "display:none"}">
         <select id="mx-contributor" aria-label="Source filter" class="slim-select">
           <option value="all">${escapeHtml(t("matrix.allContributors"))}</option>
-          ${state.engine.contributors
+          ${contributorDirectory()
             .map(
               (c) =>
                 `<option value="${escapeHtml(c.id)}" ${mx.contributor === c.id ? "selected" : ""}>${escapeHtml(pick(c, "name", state.lang))}</option>`
@@ -1585,7 +1630,14 @@ function renderMatrixSection(container) {
     }
     const [n, k] = mx.selectedCell;
     const cell = state.engine.classifyCell(n, k, { verifiedOnly: mx.verifiedOnly });
-    const info = cell.info;
+    // Keep the whole cell visible. A contributor filter only changes the order.
+    const info = { ...cell.info };
+    if (mx.contributor !== "all") {
+      for (const group of ["constructions", "families", "existence", "impossibility"]) {
+        const matches = r => r.contributors.includes(mx.contributor);
+        info[group] = [...info[group]].sort((a, b) => Number(matches(b)) - Number(matches(a)));
+      }
+    }
     const g = gcd(n, k);
     const ratioLatex = n / g === 1 ? `${k / g}` : `\\tfrac{${k / g}}{${n / g}}`;
     const blocks = [];
@@ -1601,15 +1653,15 @@ function renderMatrixSection(container) {
                 : c.topology.path_connected
                 ? ` · ${t("constructions.connPath")}`
                 : "";
-              const src0 = c.sources[0];
               return `
             <div class="mini-record">
               <h4><a class="mini-title-link" href="#/constructions?id=${escapeHtml(c.id)}">${escapeHtml(pick(c, "title", state.lang))}</a></h4>
+              ${renderCredits(c)}
               <p class="mini-desc">${pick(c, "principle", state.lang)}</p>
-              <div class="mini-meta">${escapeHtml(resultMeta(c))} · ${escapeHtml(tierText(c.verification.status))}${escapeHtml(topoNote)}</div>
+              <div class="mini-meta">${escapeHtml(c.date)} · ${escapeHtml(tierText(c.verification.status))}${escapeHtml(topoNote)}</div>
               <div class="mini-links">
                 <a class="quiet-link" href="#/constructions?id=${escapeHtml(c.id)}">${escapeHtml(t("common.inspectGeometry"))} →</a>
-                ${src0 ? `<a class="quiet-link" href="${escapeHtml(src0.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(pick(src0, "label", state.lang))} ↗</a>` : ""}
+                ${renderMiniSources(c, n, k)}
               </div>
             </div>`;
             })
@@ -1626,9 +1678,11 @@ function renderMatrixSection(container) {
               (f) => `
             <div class="mini-record">
               <h4>${pick(f, "name", state.lang)}</h4>
-              <div class="mini-meta">${[escapeHtml(resultCredit(f)), pick(f, "scope", state.lang)].filter(Boolean).join(" · ")} · ${escapeHtml(tierText(f.tier))}</div>
+              ${renderCredits(f)}
+              <div class="mini-meta">${pick(f, "scope", state.lang)} · ${escapeHtml(tierText(f.tier))}</div>
               <div class="mini-links">
                 <button type="button" class="mini-text-btn" data-hl-th="${escapeHtml(f.id)}">${escapeHtml(t("common.highlightInMatrix"))}</button>
+                ${renderMiniSources(f, n, k)}
                 ${f.parametric_generator ? `<a class="quiet-link" href="#/families?gen=${escapeHtml(f.parametric_generator)}">${escapeHtml(t("common.openInLab"))} →</a>` : ""}
               </div>
             </div>`
@@ -1643,14 +1697,13 @@ function renderMatrixSection(container) {
           <div class="inspector-block-title">${escapeHtml(t("matrix.secExistence"))} (${info.existence.length})</div>
           ${info.existence
             .map((e) => {
-              const src0 = e.sources.find(({ pair }) => pair && pair[0] === n && pair[1] === k)
-                || e.sources[0];
               return `
             <div class="mini-record">
               <h4>${pick(e, "title", state.lang)}</h4>
+              ${renderCredits(e)}
               <p class="mini-desc">${pick(e, "statement", state.lang)}</p>
-              <div class="mini-meta">${escapeHtml(resultMeta(e))} · ${escapeHtml(tierText(e.level))}</div>
-              ${src0 ? `<div class="mini-links"><a class="quiet-link" href="${escapeHtml(src0.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(pick(src0, "label", state.lang))} ↗</a></div>` : ""}
+              <div class="mini-meta">${escapeHtml(e.date)} · ${escapeHtml(tierText(e.level))}</div>
+              <div class="mini-links">${renderMiniSources(e, n, k)}</div>
             </div>`;
             })
             .join("")}
@@ -1669,13 +1722,13 @@ function renderMatrixSection(container) {
                   : imp.scope !== "restricted"
                   ? zh ? "待审不可分稿" : "Impossibility draft"
                   : zh ? "受限障碍" : "Restricted";
-              const src0 = imp.sources[0];
               return `
             <div class="mini-record">
               <h4>${pick(imp, "title", state.lang)}</h4>
+              ${renderCredits(imp)}
               <p class="mini-desc">${pick(imp, "brief", state.lang) || pick(imp, imp.scope === "unconditional" ? "formalization_note" : "restriction", state.lang)}</p>
-              <div class="mini-meta">${escapeHtml(resultMeta(imp))} · ${escapeHtml(scopeTxt)} · ${escapeHtml(tierText(imp.level))}</div>
-              ${src0 ? `<div class="mini-links"><a class="quiet-link" href="${escapeHtml(src0.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(pick(src0, "label", state.lang))} ↗</a></div>` : ""}
+              <div class="mini-meta">${escapeHtml(imp.date)} · ${escapeHtml(scopeTxt)} · ${escapeHtml(tierText(imp.level))}</div>
+              <div class="mini-links">${renderMiniSources(imp, n, k)}</div>
             </div>`;
             })
             .join("")}
@@ -1783,6 +1836,8 @@ function renderMatrixSection(container) {
   container.querySelector("#mx-contributor").addEventListener("change", (e) => {
     mx.contributor = e.target.value;
     syncFilterStatesInPlace(false);
+    renderInspector();
+    container.querySelector("#mx-inspector").scrollTop = 0;
   });
   container.querySelector("#mx-tier").addEventListener("change", (e) => {
     mx.tier = e.target.value;
@@ -1928,7 +1983,7 @@ function renderConstructionsView(root) {
     if (cs.filter === "connected" && !(c.topology.connected || c.topology.path_connected)) return false;
     if (cs.filter === "multi" && (pairCounts.get(`${c.n},${c.k}`) || 0) < 2) return false;
     if (q) {
-      const hay = `${c.n} ${c.k} (${c.n},${c.k}) ${c.title_en} ${c.title_zh} ${contributorNames(c.contributors)}`.toLowerCase();
+      const hay = `${c.n} ${c.k} (${c.n},${c.k}) ${c.title_en} ${c.title_zh} ${contributorSearchText(c)}`.toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -2189,7 +2244,7 @@ async function renderConstructionDetail() {
             <span class="badge badge-neutral">${escapeHtml(orientLabel)}</span>
           </div>
           <h2 style="font-size:1.35rem">${escapeHtml(shortTitle(c))}</h2>
-          <div class="meta-line" style="margin-top:3px">${escapeHtml(resultMeta(c))}</div>
+          <div class="result-caption">${renderCredits(c)}<span class="meta-line">${escapeHtml(c.date)}</span></div>
         </div>
         <div class="tag-row">
           ${partner ? `<button type="button" class="btn btn-sm ${isCompare ? "btn-primary" : ""}" id="btn-toggle-sync">${escapeHtml(isCompare ? t("common.compareExitBtn") : t("common.compareSyncBtn"))}</button>` : ""}
@@ -2653,6 +2708,7 @@ function renderFamiliesView(root) {
               ).join("")}
             </select>
           </div>
+          ${renderCredits(state.engine.familyMap.get(activeGen.familyId))}
           <div id="lab-param-inputs" style="display:flex;flex-direction:column;gap:12px"></div>
           <div class="specs-strip" id="lab-readout" style="flex-direction:column;align-items:flex-start;gap:4px"></div>
         </div>
@@ -2786,7 +2842,6 @@ function buildRelationshipSvg() {
 }
 
 function renderFamilyCard(f) {
-  const credit = resultCredit(f);
   const relHtml =
     f.relations && f.relations.length
       ? f.relations
@@ -2806,12 +2861,12 @@ function renderFamilyCard(f) {
           <span class="meta-line" style="margin-left:auto">${escapeHtml(f.date)}</span>
         </div>
         <h3>${pick(f, "name", state.lang)}</h3>
+        ${renderCredits(f)}
         <p>${pick(f, "statement", state.lang)}</p>
         <details><summary>${state.lang === "zh" ? "方法与适用范围" : "Method and scope"}</summary>
         <dl class="family-meta-table">
           <dt>${escapeHtml(t("families.lblScope"))}</dt><dd>${pick(f, "scope", state.lang)}</dd>
           <dt>${escapeHtml(t("families.lblComplexity"))}</dt><dd>${pick(f, "complexity", state.lang)}</dd>
-          ${credit ? `<dt>${escapeHtml(t("families.lblAuthors"))}</dt><dd>${escapeHtml(credit)}</dd>` : ""}
           <dt>${escapeHtml(t("families.lblMethod"))}</dt><dd>${pick(f, "method", state.lang)}</dd>
           ${relHtml ? `<dt>${escapeHtml(t("families.lblRelations"))}</dt><dd>${relHtml}</dd>` : ""}
         </dl>
@@ -2967,7 +3022,7 @@ function renderTheoremsView(root) {
       <span class="sep-dot" aria-hidden="true">·</span>
       <a href="#/theorems?section=restricted">${state.lang === "zh" ? "附加条件下的限制" : "Restricted results"}</a>
       <span class="sep-dot" aria-hidden="true">·</span>
-      <a href="#/families">${state.lang === "zh" ? "无穷构造族与参数实验台 →" : "Infinite families & parametric lab →"}</a>
+      <a href="#/families">${state.lang === "zh" ? "构造族与参数实验台 →" : "Families & parametric lab →"}</a>
     </nav>
     <details class="grading">
       <summary>${escapeHtml(t("theorems.rubricHeading"))}</summary>
@@ -3010,7 +3065,7 @@ function renderTheoremsView(root) {
                       <span class="badge badge-neutral">${escapeHtml(t(`theorems.constructivity.${e.constructivity}`))}</span>
                     </div>
                     <h3>${pick(e, "title", state.lang)}</h3>
-                    <div class="meta-line" style="margin-top:3px">${escapeHtml(resultMeta(e))} · ${pick(e, "scope", state.lang)}</div>
+                    <div class="result-caption">${renderCredits(e)}<span class="meta-line">${escapeHtml(e.date)} · ${pick(e, "scope", state.lang)}</span></div>
                   </div>
                   ${e.predicate.matrix !== false && e.predicate.type !== "asymptotic_only" ? `<a class="link-pill" href="#/table?theorem=${escapeHtml(hlId)}">${escapeHtml(t("common.highlightInMatrix"))} →</a>` : ""}
                 </div>
@@ -3062,7 +3117,7 @@ function renderImpossibilityCard(imp) {
             ${tierBadgeHtml(imp.level)}
           </div>
           <h3>${pick(imp, "title", state.lang)}</h3>
-          <div class="meta-line" style="margin-top:3px">${escapeHtml(resultMeta(imp))} · ${pick(imp, "scope", state.lang)}</div>
+          <div class="result-caption">${renderCredits(imp)}<span class="meta-line">${escapeHtml(imp.date)} · ${pick(imp, "scope", state.lang)}</span></div>
         </div>
         ${imp.predicate.type !== "asymptotic_only" ? `<a class="link-pill" href="#/table?theorem=${escapeHtml(imp.id)}">${escapeHtml(t("common.highlightInMatrix"))} →</a>` : ""}
       </div>
@@ -3153,6 +3208,12 @@ function renderOpenProblemsView(root) {
    View 7: Chronology & Sources
    ========================================================================== */
 
+function contributorDirectory() {
+  const collator = new Intl.Collator(state.lang, { numeric: true, sensitivity: "base" });
+  return [...state.engine.contributors].sort((a, b) =>
+    collator.compare(pick(a, "name", state.lang), pick(b, "name", state.lang)));
+}
+
 function renderContributorsView(root) {
   root.innerHTML = `
     <div class="page-header compact-header">
@@ -3176,10 +3237,10 @@ function renderContributorsView(root) {
     <section>
       <h2 class="section-title">${escapeHtml(t("contributors.directoryHeading"))}</h2>
       <div class="cards-grid-2">
-        ${state.engine.contributors
+        ${contributorDirectory()
           .map(
             (c) => `
-          <article class="card family-card">
+          <article id="contributor-${escapeHtml(c.id)}" class="card family-card contributor-card" tabindex="-1">
             <div style="display:flex;flex-direction:column;gap:6px">
               <div class="tag-row">
                 <span class="badge badge-neutral">${escapeHtml(c.period)}</span>
@@ -3200,6 +3261,15 @@ function renderContributorsView(root) {
   `;
 
   renderMath(root);
+  const id = new URLSearchParams(location.hash.split("?")[1]).get("id");
+  if (id && state.engine.contributorMap.has(id)) {
+    const card = document.getElementById(`contributor-${id}`);
+    requestAnimationFrame(() => {
+      if (!card?.isConnected) return;
+      card.focus({ preventScroll: true });
+      card.scrollIntoView({ block: "start", behavior: "instant" });
+    });
+  }
 }
 
 /* ==========================================================================

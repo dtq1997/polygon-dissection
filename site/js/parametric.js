@@ -1132,16 +1132,16 @@ export const PARAMETRIC_CATALOG = [
   {
     id: "kuyanov_hex_2k",
     familyId: "fam-hex-kuyanov-2k",
-    name_en: "Regular Hexagon in 2m Parts · Kuyanov, Kvantik 2025",
-    name_zh: "正六边形 2m 等分 · Kuyanov, Kvantik 2025",
+    name_en: "Regular Hexagon in 2m Parts",
+    name_zh: "正六边形 2m 等分",
     params: [{ key: "m", label_en: "Parameter $m \\geqslant 1,\\; k = 2m$", label_zh: "参数 $m \\geqslant 1,\\; k = 2m$", min: 1, max: 24, step: 1, default: 5 }],
     generate: ({ m }) => genKuyanovHex2m(m),
   },
   {
     id: "hex_ts2",
     familyId: "fam-yingqi-hex-ts2",
-    name_en: "Regular Hexagon Connected ts² Family · Clarke, Weber 2025, Libra 2026",
-    name_zh: "正六边形单连通 ts² 凹六边形族 · Clarke, Weber 2025, Libra 2026",
+    name_en: "Regular Hexagon Connected ts² Family",
+    name_zh: "正六边形单连通 ts² 凹六边形族",
     params: [
       { key: "s", label_en: "Scale $s \\geqslant 2$", label_zh: "尺度 $s \\geqslant 2$", min: 2, max: 15, step: 1, default: 3 },
       { key: "t", label_en: "Slice factor $t \\geqslant 1,\\; k = ts^2$", label_zh: "切分倍数 $t \\geqslant 1,\\; k = ts^2$", min: 1, max: 10, step: 1, default: 2 },

@@ -719,6 +719,12 @@
       "kermanx",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kermanx": {
+        "role_zh": "旋转角与平移方向",
+        "role_en": "Angle and translation direction"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-26",
     "sources": [
@@ -1225,6 +1231,12 @@
       "4454aa",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "4454aa": {
+        "role_zh": "旋转分组",
+        "role_en": "Rotation groups"
+      }
+    },
     "contribution_type": "simplification",
     "date": "2026-12-26",
     "sources": [
@@ -1288,6 +1300,26 @@
       "yingqi-z20",
       "sicherman-cain-knecht"
     ],
+    "credit_roles": {
+      "clarke": {
+        "role_zh": "钩形拼块",
+        "role_en": "Hook tile"
+      },
+      "weber": {
+        "role_zh": "讲义",
+        "role_en": "Lecture notes"
+      },
+      "yingqi-z20": {
+        "role_zh": "独立证明",
+        "role_en": "Independent proof"
+      },
+      "sicherman-cain-knecht": {
+        "role_zh": "铺砌资料",
+        "role_en": "Tiling records",
+        "name_zh": "George Sicherman, Craig Knecht",
+        "name_en": "George Sicherman, Craig Knecht"
+      }
+    },
     "contribution_type": "generalization",
     "date": "2025–2026",
     "sources": [
@@ -1305,6 +1337,11 @@
         "label_en": "OEIS A394447 (Knecht)",
         "label_zh": "OEIS A394447 (Knecht)",
         "url": "https://oeis.org/A394447"
+      },
+      {
+        "label_en": "Weber, Prop. 2.2.10 & Ex. 2.2.2 (Oct 2025)",
+        "label_zh": "Weber 讲义命题 2.2.10 与例 2.2.2 (2025)",
+        "url": "https://scholarworks.iu.edu/iuswrrest/api/core/bitstreams/90973f1a-e66f-4a94-9b1a-02bf140c13fc/content#page=65"
       }
     ],
     "license_note_en": "Rendered live from the published mathematical 6-vertex concave-hexagon shell formula (prior polyiamond examples credited to Sicherman and Knecht).",
@@ -1432,6 +1469,12 @@
       "kuyanov",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -1489,6 +1532,12 @@
       "kuyanov",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -1546,6 +1595,12 @@
       "kuyanov",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -1604,6 +1659,16 @@
       "schoen",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "条带构造",
+        "role_en": "Strip construction"
+      },
+      "schoen": {
+        "role_zh": "菱形剖分",
+        "role_en": "Rhombus tiling"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -1662,6 +1727,16 @@
       "schoen",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "条带构造",
+        "role_en": "Strip construction"
+      },
+      "schoen": {
+        "role_zh": "菱形剖分",
+        "role_en": "Rhombus tiling"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -1720,6 +1795,16 @@
       "polygon-dissection-repo",
       "analysis-chaoli"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      },
+      "analysis-chaoli": {
+        "role_zh": "另见图例",
+        "role_en": "Related diagram"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -1782,6 +1867,12 @@
       "kuyanov",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -1838,8 +1929,23 @@
     "contributors": [
       "schoen",
       "weber",
-      "polygon-dissection-repo"
+      "polygon-dissection-repo",
+      "clarke"
     ],
+    "credit_roles": {
+      "schoen": {
+        "role_zh": "菱形剖分",
+        "role_en": "Rhombus tiling"
+      },
+      "weber": {
+        "role_zh": "讲义",
+        "role_en": "Lecture notes"
+      },
+      "clarke": {
+        "role_zh": "六边形环带",
+        "role_en": "Hexagonal ring"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -1896,8 +2002,23 @@
     "contributors": [
       "schoen",
       "weber",
-      "polygon-dissection-repo"
+      "polygon-dissection-repo",
+      "clarke"
     ],
+    "credit_roles": {
+      "schoen": {
+        "role_zh": "菱形剖分",
+        "role_en": "Rhombus tiling"
+      },
+      "weber": {
+        "role_zh": "讲义",
+        "role_en": "Lecture notes"
+      },
+      "clarke": {
+        "role_zh": "六边形环带",
+        "role_en": "Hexagonal ring"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -1955,6 +2076,12 @@
       "kuyanov",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "相对条带配对",
+        "role_en": "Opposite strip pairing"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -2014,6 +2141,20 @@
       "analysis-chaoli",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "4454aa": {
+        "role_zh": "扇区坐标",
+        "role_en": "Sector coordinates"
+      },
+      "kermanx": {
+        "role_zh": "直线传播",
+        "role_en": "Line propagation"
+      },
+      "analysis-chaoli": {
+        "role_zh": "三角形与六边形拼法",
+        "role_en": "Triangle and hexagon pattern"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -2071,6 +2212,12 @@
       "analysis-chaoli",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "analysis-chaoli": {
+        "role_zh": "三角形与六边形拼法",
+        "role_en": "Triangle and hexagon pattern"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -2138,6 +2285,12 @@
       "kuyanov",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "相对条带配对",
+        "role_en": "Opposite strip pairing"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -2197,6 +2350,20 @@
       "analysis-chaoli",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "4454aa": {
+        "role_zh": "扇区坐标",
+        "role_en": "Sector coordinates"
+      },
+      "kermanx": {
+        "role_zh": "直线传播",
+        "role_en": "Line propagation"
+      },
+      "analysis-chaoli": {
+        "role_zh": "三角形与六边形拼法",
+        "role_en": "Triangle and hexagon pattern"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -2254,6 +2421,12 @@
       "analysis-chaoli",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "analysis-chaoli": {
+        "role_zh": "三角形与六边形拼法",
+        "role_en": "Triangle and hexagon pattern"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -2321,6 +2494,12 @@
       "kuyanov",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "原图",
+        "role_en": "Original diagram"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -2379,6 +2558,16 @@
       "kermanx",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "4454aa": {
+        "role_zh": "扇区坐标",
+        "role_en": "Sector coordinates"
+      },
+      "kermanx": {
+        "role_zh": "直线传播",
+        "role_en": "Line propagation"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -2437,6 +2626,16 @@
       "kermanx",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "4454aa": {
+        "role_zh": "扇区坐标",
+        "role_en": "Sector coordinates"
+      },
+      "kermanx": {
+        "role_zh": "直线传播",
+        "role_en": "Line propagation"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -2495,6 +2694,16 @@
       "kermanx",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "4454aa": {
+        "role_zh": "扇区坐标",
+        "role_en": "Sector coordinates"
+      },
+      "kermanx": {
+        "role_zh": "直线传播",
+        "role_en": "Line propagation"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-27",
     "sources": [
@@ -2552,6 +2761,12 @@
       "kuyanov",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-28",
     "sources": [
@@ -2609,6 +2824,12 @@
       "kuyanov",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-28",
     "sources": [
@@ -2712,6 +2933,12 @@
       "kuyanov",
       "polygon-dissection-repo"
     ],
+    "credit_roles": {
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-25",
     "sources": [
@@ -2763,8 +2990,23 @@
     "contributors": [
       "kuyanov",
       "polygon-dissection-repo",
-      "analysis-chaoli"
+      "analysis-chaoli",
+      "knop"
     ],
+    "credit_roles": {
+      "analysis-chaoli": {
+        "role_zh": "独立图例",
+        "role_en": "Independent diagram"
+      },
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      },
+      "knop": {
+        "role_zh": "等弦推广",
+        "role_en": "Equal-chord extension"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-28",
     "sources": [
@@ -2787,6 +3029,11 @@
         "label_en": "Kuyanov’s nonagon diagram",
         "label_zh": "Kuyanov 的正九边形原图",
         "url": "https://www.facebook.com/photo/?fbid=122205450038597369&set=pcb.122205450134597369"
+      },
+      {
+        "label_en": "Knop · Equal-chord extension and checks (2026-12-29)",
+        "label_zh": "Knop · 等弦推广与检验程序 (2026-12-29)",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3"
       }
     ],
     "topology": {
@@ -2824,8 +3071,24 @@
     "k": 15,
     "featured": false,
     "contributors": [
-      "analysis-chaoli"
+      "analysis-chaoli",
+      "kuyanov",
+      "knop"
     ],
+    "credit_roles": {
+      "analysis-chaoli": {
+        "role_zh": "图例",
+        "role_en": "Diagram"
+      },
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      },
+      "knop": {
+        "role_zh": "等弦推广",
+        "role_en": "Equal-chord extension"
+      }
+    },
     "contribution_type": "independent_discovery",
     "date": "2026-12-28",
     "sources": [
@@ -2838,6 +3101,16 @@
         "label_en": "Original figure (glide_gallery_colored.png)",
         "label_zh": "超理原图",
         "url": "https://chaoli.club/index.php/attachment/6b31ca38d0fea_glide_gallery_colored.png"
+      },
+      {
+        "label_en": "Knop · Equal-chord extension and checks (2026-12-29)",
+        "label_zh": "Knop · 等弦推广与检验程序 (2026-12-29)",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3"
+      },
+      {
+        "label_en": "Kuyanov · Glide reflection",
+        "label_zh": "Kuyanov · 滑移反射的出处",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md"
       }
     ],
     "topology": {
@@ -2875,8 +3148,24 @@
     "k": 24,
     "featured": false,
     "contributors": [
-      "analysis-chaoli"
+      "analysis-chaoli",
+      "kuyanov",
+      "knop"
     ],
+    "credit_roles": {
+      "analysis-chaoli": {
+        "role_zh": "图例",
+        "role_en": "Diagram"
+      },
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      },
+      "knop": {
+        "role_zh": "等弦推广",
+        "role_en": "Equal-chord extension"
+      }
+    },
     "contribution_type": "first_discovery",
     "date": "2026-12-28",
     "sources": [
@@ -2889,6 +3178,16 @@
         "label_en": "Original figure (glide_gallery_colored.png)",
         "label_zh": "超理原图",
         "url": "https://chaoli.club/index.php/attachment/6b31ca38d0fea_glide_gallery_colored.png"
+      },
+      {
+        "label_en": "Knop · Equal-chord extension and checks (2026-12-29)",
+        "label_zh": "Knop · 等弦推广与检验程序 (2026-12-29)",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3"
+      },
+      {
+        "label_en": "Kuyanov · Glide reflection",
+        "label_zh": "Kuyanov · 滑移反射的出处",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md"
       }
     ],
     "topology": {
@@ -2926,8 +3225,24 @@
     "k": 27,
     "featured": false,
     "contributors": [
-      "analysis-chaoli"
+      "analysis-chaoli",
+      "kuyanov",
+      "knop"
     ],
+    "credit_roles": {
+      "analysis-chaoli": {
+        "role_zh": "图例",
+        "role_en": "Diagram"
+      },
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      },
+      "knop": {
+        "role_zh": "等弦推广",
+        "role_en": "Equal-chord extension"
+      }
+    },
     "contribution_type": "independent_discovery",
     "date": "2026-12-28",
     "sources": [
@@ -2940,6 +3255,16 @@
         "label_en": "Original figure (glide_gallery_colored.png)",
         "label_zh": "超理原图",
         "url": "https://chaoli.club/index.php/attachment/6b31ca38d0fea_glide_gallery_colored.png"
+      },
+      {
+        "label_en": "Knop · Equal-chord extension and checks (2026-12-29)",
+        "label_zh": "Knop · 等弦推广与检验程序 (2026-12-29)",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3"
+      },
+      {
+        "label_en": "Kuyanov · Glide reflection",
+        "label_zh": "Kuyanov · 滑移反射的出处",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md"
       }
     ],
     "topology": {
@@ -2979,8 +3304,19 @@
     "title_en": "Regular Pentagon in 4 Parts · 77 Interior Components per Part",
     "title_zh": "正五边形四等分 · 道路连通, 每份 77 个内部分支",
     "contributors": [
-      "znhj"
+      "znhj",
+      "kermanx"
     ],
+    "credit_roles": {
+      "znhj": {
+        "role_zh": "77 个内部分支",
+        "role_en": "77 interior components"
+      },
+      "kermanx": {
+        "role_zh": "原道路连通方案",
+        "role_en": "Earlier path-connected construction"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-29",
     "sources": [
@@ -3299,8 +3635,19 @@
     "title_en": "Regular Decagon in 8 Parts · 20 Interior Components per Part",
     "title_zh": "正十边形八等分 · 每份 20 个内部分支",
     "contributors": [
-      "knop"
+      "knop",
+      "4454aa"
     ],
+    "credit_roles": {
+      "knop": {
+        "role_zh": "新原型",
+        "role_en": "New tile"
+      },
+      "4454aa": {
+        "role_zh": "八个等距变换",
+        "role_en": "Eight isometries"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-29",
     "sources": [
@@ -3353,6 +3700,16 @@
       "knop",
       "kuyanov"
     ],
+    "credit_roles": {
+      "knop": {
+        "role_zh": "等弦折线",
+        "role_en": "Equal-chord construction"
+      },
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-29",
     "sources": [
@@ -3405,6 +3762,16 @@
       "knop",
       "kuyanov"
     ],
+    "credit_roles": {
+      "knop": {
+        "role_zh": "等弦折线",
+        "role_en": "Equal-chord construction"
+      },
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-29",
     "sources": [
@@ -3457,6 +3824,16 @@
       "knop",
       "kuyanov"
     ],
+    "credit_roles": {
+      "knop": {
+        "role_zh": "等弦折线",
+        "role_en": "Equal-chord construction"
+      },
+      "kuyanov": {
+        "role_zh": "滑移反射",
+        "role_en": "Glide reflection"
+      }
+    },
     "contribution_type": "construction",
     "date": "2026-12-29",
     "sources": [
