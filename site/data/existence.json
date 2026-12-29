@@ -31,12 +31,12 @@
       {
         "label_en": "yingqi-z20 (octagon/sector/README.md)",
         "label_zh": "yingqi-z20 五格棋盘说明",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/octagon/sector/README.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/octagon/sector/README.md"
       },
       {
         "label_en": "yingqi-z20 (hexagon/squares.zh.md)",
         "label_zh": "yingqi-z20 (hexagon/squares.zh.md)",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/hexagon/squares.zh.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/hexagon/squares.zh.md"
       },
       {
         "label_en": "Formalized examples index",
@@ -394,7 +394,12 @@
       {
         "label_en": "yingqi-z20 (triangle_more/result/证明.md)",
         "label_zh": "yingqi-z20 正三角形 3m 证明稿",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/triangle_more/result/%E8%AF%81%E6%98%8E.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/triangle_more/result/%E8%AF%81%E6%98%8E.md"
+      },
+      {
+        "label_en": "Libra · even multipliers",
+        "label_zh": "Libra · 偶数倍证明稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/triangle_more/result/double/%E8%AF%81%E6%98%8E.md"
       },
       {
         "label_en": "Lean 4 · Positive.lean",
@@ -440,7 +445,7 @@
       {
         "label_en": "yingqi-z20 (RESULTS.md §3 & §5)",
         "label_zh": "yingqi-z20 进展总结第 3, 5 节",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/RESULTS.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/RESULTS.md"
       }
     ],
     "brief_zh": "对任意 $f(n) \\to \\infty$, 在自然密度为 $1$ 的边数集合上 $f(n) \\le k \\le n + n^3 / 16$ 内整数均可分.",
@@ -689,7 +694,9 @@
     "method_en": "Refines Libra's construction quantitatively via Libra's integerization Lemma E. Whereas Libra's asymptotic coefficient approaches $4 / \\pi^2$, taking coefficient $1 / 3$ yields an explicit starting threshold.",
     "method_zh": "沿用 Libra 的整数化引理 E 作显式定量推进. Libra 的渐近系数可趋近 $4 / \\pi^2$, 此处取系数 $1 / 3$ 以给出显式起点.",
     "formalization_note_en": "A public AI-authored paper proof with piecewise-reviewed technical appendices is available. Only several supporting lemmas for this interval bound currently have Lean proofs, and the full theorem is not yet formalized.",
-    "formalization_note_zh": "已公开分段复核的 AI 纸笔证明稿及技术附录. 此区间界目前仅有若干辅助引理完成了 Lean 证明, 整体定理尚未完整形式化."
+    "formalization_note_zh": "已公开分段复核的 AI 纸笔证明稿及技术附录. 此区间界目前仅有若干辅助引理完成了 Lean 证明, 整体定理尚未完整形式化.",
+    "credit_zh": "本站基于 Libra (yingqi-z20) 的研究稿给出显式界",
+    "credit_en": "Explicit bounds by this project based on work by Libra (yingqi-z20)"
   },
   {
     "id": "ex-scale",
@@ -756,7 +763,9 @@
     "formalization_note_en": "A public AI-authored paper proof with piecewise-reviewed technical appendices is available. Lean formalization covers only the arithmetic derivation of the square-root bound assuming the geometric dissection premises, excluding the 7000 linear bound and the 11000 bound for A(3) and A(6), and there is no complete Lean formalization of the geometric premises or the full theorem.",
     "formalization_note_zh": "已公开分段复核的 AI 纸笔证明稿及技术附录. 根式上界有以分段几何分割命题为前提的算术 Lean 推导, 线性界 $7000$ 倍数项与 $A(3)$, $A(6)$ 的 $11000$ 上界不在该算术形式化范围内, 几何前提与整条定理尚无完整 Lean 形式化.",
     "threshold_en": "For a positive integer $L$, let $K(L)$ be the least positive integer such that for all integers $n\\geqslant 3$ and $k\\geqslant 2$ with $k\\mid Ln$ and $k\\geqslant K(L)$, a regular $n$-gon can be dissected into $k$ congruent pieces. Assuming only that $A(d)$ exists for every positive divisor $d$ of $L$, the equivalence proved in Lean without geometric hypotheses immediately yields $K(L)=1+\\max_{d\\mid L}d(A(d)-1)$. Moreover $A(1)=A(2)=A(4)=1$ holds unconditionally, giving $K(8)=1+8(A(8)-1)$, while the exact values of $K(8)$ and $K(12)$ remain undetermined.",
-    "threshold_zh": "对正整数 $L$, 设 $K(L)$ 为使所有满足 $n\\geqslant 3$, $k\\geqslant 2$, $k\\mid Ln$ 且 $k\\geqslant K(L)$ 的正 $n$ 边形均可分成 $k$ 个全等部分的最小正整数. 只要 $L$ 的每个正因数 $d$ 的 $A(d)$ 存在, 由 Lean 在无几何假设下已证明的等价条件立即得到 $K(L)=1+\\max_{d\\mid L}d(A(d)-1)$. 此外无条件有 $A(1)=A(2)=A(4)=1$, 故 $K(8)=1+8(A(8)-1)$, 目前 $K(8)$ 与 $K(12)$ 的具体值仍未确定."
+    "threshold_zh": "对正整数 $L$, 设 $K(L)$ 为使所有满足 $n\\geqslant 3$, $k\\geqslant 2$, $k\\mid Ln$ 且 $k\\geqslant K(L)$ 的正 $n$ 边形均可分成 $k$ 个全等部分的最小正整数. 只要 $L$ 的每个正因数 $d$ 的 $A(d)$ 存在, 由 Lean 在无几何假设下已证明的等价条件立即得到 $K(L)=1+\\max_{d\\mid L}d(A(d)-1)$. 此外无条件有 $A(1)=A(2)=A(4)=1$, 故 $K(8)=1+8(A(8)-1)$, 目前 $K(8)$ 与 $K(12)$ 的具体值仍未确定.",
+    "credit_zh": "本站基于 Libra (yingqi-z20) 的研究稿给出显式界",
+    "credit_en": "Explicit bounds by this project based on work by Libra (yingqi-z20)"
   },
   {
     "id": "ex-gcd-range",
@@ -811,7 +820,9 @@
     "method_zh": "证明采用 Libra 的有号方程与等变整数化方法, 并将有效范围化为显式数值门槛.",
     "method_en": "The proof uses Libra's signed equation and equivariant integrality method, turning the effective range into explicit numerical thresholds.",
     "formalization_note_zh": "已公开分段复核的 AI 纸笔证明稿及技术附录. 含 $32$ 的两项结论已由 Lean 在相应几何假设下推出, 其中第二项仅使用高比值假设. 几何前提与整条定理尚无完整 Lean 形式化.",
-    "formalization_note_en": "A public AI-authored paper proof with piecewise-reviewed technical appendices is available. The two conclusions with constant $32$ have been derived in Lean from the corresponding geometric hypotheses, with the second conclusion using only the high-ratio hypothesis. There is no complete Lean formalization of the geometric premises or the full theorem."
+    "formalization_note_en": "A public AI-authored paper proof with piecewise-reviewed technical appendices is available. The two conclusions with constant $32$ have been derived in Lean from the corresponding geometric hypotheses, with the second conclusion using only the high-ratio hypothesis. There is no complete Lean formalization of the geometric premises or the full theorem.",
+    "credit_zh": "本站基于 Libra (yingqi-z20) 的研究稿给出显式界",
+    "credit_en": "Explicit bounds by this project based on work by Libra (yingqi-z20)"
   },
   {
     "id": "ex-divisor-range",
@@ -860,6 +871,8 @@
     "method_zh": "下端 $2d$ 来自 Libra 定理 13, 该定理在 $n$ 与 $d$ 充分大时将上端推至 $n + n^3/16$. 此处给出与上端 $n^2$ 相配的显式门槛.",
     "method_en": "The lower endpoint $2d$ comes from Theorem 13 of Libra, which reaches $n + n^3/16$ for sufficiently large $n$ and $d$. Here the explicit thresholds are calibrated for the upper endpoint $n^2$.",
     "formalization_note_zh": "已公开分段复核的 AI 纸笔证明稿及技术附录. 此区间界目前仅有若干辅助引理完成了 Lean 证明, 整体定理尚未完整形式化.",
-    "formalization_note_en": "A public AI-authored paper proof with piecewise-reviewed technical appendices is available. Only several supporting lemmas for this interval bound currently have Lean proofs, and the full theorem is not yet formalized."
+    "formalization_note_en": "A public AI-authored paper proof with piecewise-reviewed technical appendices is available. Only several supporting lemmas for this interval bound currently have Lean proofs, and the full theorem is not yet formalized.",
+    "credit_zh": "本站基于 Libra (yingqi-z20) 的研究稿给出显式界",
+    "credit_en": "Explicit bounds by this project based on work by Libra (yingqi-z20)"
   }
 ]

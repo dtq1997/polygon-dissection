@@ -6,7 +6,7 @@
 
 对任意整数 $d \geqslant 3$, 正 $2d$ 边形可分成 $3d$ 份, [RadiusThree.lean](../RegularDissection/RadiusThree.lean) 中的 `Whole.three_to_two` 调用 [RadiusData.lean](../RegularDissection/RadiusData.lean) 按 $d$ 的奇偶性给出两种原型证明. 其中 $d$ 为偶数时的正 $4m$ 边形分 $6m$ 份已有 [4454aa 的构造](https://github.com/4454aa/even-sided-regular-polygons-in-eight/blob/58164fb0e1e9445e7ec496ec8349800b1ea84c4a/proof/sector3.md), 正十二边形分十八份可参阅 [Kuyanov](https://www.facebook.com/photo/?fbid=122205450062597369&set=pcb.122205450134597369), 本处仅核验具体原型的保距运动.
 
-对任意正整数 $t$, 正 $6t$ 边形可分成 $10t$ 份, [Seven.lean](../RegularDissection/Seven.lean) 的 `Seven.explicit_dissection` 对 [SevenData.lean](../RegularDissection/SevenData.lean) 中的七块坐标作了直接证明, 同一组保距运动另有 [WholeSeven.lean](../RegularDissection/WholeSeven.lean) 给出的验证. 该结果不含最优性声明, 在 $t = 1$ 时另有 [Kuyanov 例](https://kvantik.com/issue/pdf/2025-05.pdf#page=11).
+对任意正整数 $t$, 正 $6t$ 边形可分成 $10t$ 份, [Seven.lean](../RegularDissection/Seven.lean) 的 `Seven.explicit_dissection` 对 [SevenData.lean](../RegularDissection/SevenData.lean) 中的七块坐标作了直接证明, 同一组保距运动另有 [WholeSeven.lean](../RegularDissection/WholeSeven.lean) 给出的验证. 对同一族参数, Libra (yingqi-z20) 的[五格棋盘构造及证书](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/octagon/sector/README.md)给出另一种分割, 每份由 270 个闭三角形组成. 该结果不含最优性声明, 在 $t = 1$ 时另有 [Kuyanov 例](https://kvantik.com/issue/pdf/2025-05.pdf#page=11).
 
 在单实例与有界份数判据方面, [正十二边形九等分](../dodecagon/README.zh-CN.md) 由 [TwelveNine.lean](../Euler/TwelveNine.lean) 中的 `Twelve.twelve_nine` 给出证明.
 

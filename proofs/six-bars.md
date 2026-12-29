@@ -8,6 +8,8 @@
 
 **定理 1.** 设 $m$ 与 $t$ 为正整数且 $3 \nmid t$. 任意给定的闭正 $6t$ 边形都可以分割为 $2mt$ 份全等图形. 具体而言, 存在平面上由有限个实心闭多边形之并构成的原型集 $Q$ 以及 $2mt$ 个平面等距变换 $\widetilde{\Phi}_1, \ldots, \widetilde{\Phi}_{2mt}$, 这里允许 $Q$ 不连通且允许等距变换包含整体反射, 使得各份 $\widetilde{\Phi}_s(Q)$ 在 $1 \leqslant s \leqslant 2mt$ 时的内部两两不交, 且全部 $2mt$ 份的并集恰好等于该闭正 $6t$ 边形.
 
+当 $m = 5$ 时, Libra (yingqi-z20) 的[五格棋盘构造及证书](https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/octagon/sector/README.md)对所有正整数 $t$ 都适用, 包括 $3 \mid t$ 的情形.
+
 我们将欧氏平面 $\mathbb{R}^2$ 等同于复平面 $\mathbb{C}$, 两点 $z_1, z_2 \in \mathbb{C}$ 的欧氏内积记为 $z_1 \cdot z_2 = \operatorname{Re}(\bar{z}_1 z_2)$. 令 $n = 6t$, $\theta = \pi / (3t) = 2\pi / n$, 并取本原 $6t$ 次单位根
 
 $$

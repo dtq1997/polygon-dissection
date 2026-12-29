@@ -837,9 +837,9 @@
     "date": "2026-12-27",
     "sources": [
       {
-        "label_en": "yingqi-z20 (concrete/10-14/)",
-        "label_zh": "yingqi-z20 仓库 (concrete/10-14/)",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/tree/main/concrete/10-14"
+        "label_en": "yingqi-z20 · exact coordinates",
+        "label_zh": "yingqi-z20 · 精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/concrete/10-14/polygons.txt"
       }
     ],
     "license_note_en": "Local interactive redrawing from yingqi-z20's published exact coordinates; original repository linked above.",
@@ -931,9 +931,9 @@
     "date": "2026-12-27",
     "sources": [
       {
-        "label_en": "yingqi-z20 (concrete/12-14/)",
-        "label_zh": "yingqi-z20 仓库 (concrete/12-14/)",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/tree/main/concrete/12-14"
+        "label_en": "yingqi-z20 · exact coordinates",
+        "label_zh": "yingqi-z20 · 精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/concrete/12-14/polygons.txt"
       }
     ],
     "license_note_en": "Local interactive redrawing from yingqi-z20's published exact coordinates; original repository linked above.",
@@ -1294,7 +1294,7 @@
       {
         "label_en": "yingqi-z20 (hexagon/squares.zh.md)",
         "label_zh": "yingqi-z20 (hexagon/squares.zh.md)",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/hexagon/squares.zh.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/hexagon/squares.zh.md"
       },
       {
         "label_en": "Sicherman mhexagons",

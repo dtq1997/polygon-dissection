@@ -41,8 +41,8 @@
     "id": "imp-heptagon-5-yingqi",
     "scope": "unconditional",
     "track": "ai_ladder",
-    "level": "Lv.1",
-    "covers_full_statement": false,
+    "level": "Lv.2",
+    "covers_full_statement": true,
     "title_en": "Regular Heptagon Cannot Be Dissected into Five Parts",
     "title_zh": "正七边形不能五等分",
     "statement_en": "Even allowing holes, disconnected parts and reflections, five congruent finite unions of closed polygons cannot tile a regular heptagon.",
@@ -60,29 +60,118 @@
         ]
       ]
     },
-    "formalization_note_en": "Libra’s proof was independently checked in sections, including reruns of the finite exclusions. The review supports the unrestricted conclusion. The Lean files cover only parts of the proof. No peer review is claimed.",
-    "formalization_note_zh": "原证明由 Libra 给出, 有限排除计算已经独立复跑复核. Lean 仅覆盖部分引理, 尚无全篇形式化.",
+    "formalization_note_en": "Libra published the draft on December 27 and the complete Lean 4 theorem Hepta.not_five on December 29. It covers both the rotation and reflection cases.",
+    "formalization_note_zh": "Libra 于 12 月 27 日公开反证稿, 29 日发布 Lean 4 总定理 Hepta.not_five, 覆盖旋转和反射两种情形.",
     "method_en": "Reduces any hypothetical 5-part dissection to the existence of two parts related by a non-identity symmetry of the heptagon, then splits into a rotation-partner branch (84 angle sets / 1,032 systems) and a reflection-partner branch (endpoint-matrix rank bounds plus interval-arithmetic strip exclusion).",
     "method_zh": "先将假想的五等分归约到存在由母图非恒等对称联系的两份, 再分为旋转伙伴分支 (84 组角度, 1,032 个方程组) 与反射伙伴分支 (端点矩阵秩下界结合角带区间排除).",
     "contributors": [
       "yingqi-z20"
     ],
-    "date": "2026-12-27",
+    "date": "2026-12-29",
     "sources": [
       {
-        "label_en": "yingqi-z20 (heptagon5/README.md)",
-        "label_zh": "yingqi-z20 正七边形五等分说明",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/heptagon5/README.md"
+        "label_en": "Lean 4 · Hepta.not_five",
+        "label_zh": "Lean 4 · Hepta.not_five",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/fd1469c2ff08a2f87818a9af66350a460bdbe92e/heptagon5/formal/Hepta/DualAll.lean#L60-L61"
       },
       {
-        "label_en": "Verification Report (VERIFICATION.md)",
-        "label_zh": "复核范围说明",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/VERIFICATION.md"
+        "label_en": "Geometric statement",
+        "label_zh": "原题的几何陈述",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/fd1469c2ff08a2f87818a9af66350a460bdbe92e/heptagon5/formal/GoalCheck.lean"
+      },
+      {
+        "label_en": "Lean axiom check",
+        "label_zh": "Lean 公理检查",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/fd1469c2ff08a2f87818a9af66350a460bdbe92e/heptagon5/checkpoint/final-goal.log"
       },
       {
         "label_en": "Libra · case analysis",
         "label_zh": "Libra 的分支证明",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/oddsmall/分支总表.md"
+      }
+    ]
+  },
+  {
+    "id": "imp-11-5-yingqi",
+    "scope": "unconditional",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "title_en": "Five Congruent Parts in a Regular 11-Gon",
+    "title_zh": "正十一边形的五等分",
+    "statement_en": "The draft rules out a dissection of a regular 11-gon into five congruent parts, even with disconnected parts, holes and reflections.",
+    "statement_zh": "据该证明稿, 即使允许不连通, 带孔和整体反射, 正十一边形也不能分成五个全等部分.",
+    "scope_en": "$(n,k)=(11,5)$",
+    "scope_zh": "$(n,k)=(11,5)$",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          11,
+          5
+        ]
+      ]
+    },
+    "formalization_note_en": "Theorem 40 is a computer-assisted proof draft awaiting review. No full Lean proof is supplied.",
+    "formalization_note_zh": "定理 40 为待审的计算机辅助证明稿, 尚无完整 Lean 证明.",
+    "method_en": "The proof groups placements by the number of consecutive vertices touched by one part and rules out the final two groups of angle ranges.",
+    "method_zh": "按一份接触的连续顶点数分类, 最后排除余下的两组角域.",
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Theorem 40 (draft)",
+        "label_zh": "Libra · 定理 40 证明稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/fd1469c2ff08a2f87818a9af66350a460bdbe92e/five/%E5%8D%81%E4%B8%80%E8%BE%B9%E5%BD%A2.md"
+      },
+      {
+        "label_en": "Verification records",
+        "label_zh": "复核记录",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/fd1469c2ff08a2f87818a9af66350a460bdbe92e/%E5%A4%8D%E6%A0%B8%E8%AE%B0%E5%BD%95/%E5%8D%81%E4%B8%80%E8%BE%B9%E5%BD%A2/README.md"
+      }
+    ]
+  },
+  {
+    "id": "imp-13-5-yingqi",
+    "scope": "unconditional",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "title_en": "Five Congruent Parts in a Regular 13-Gon",
+    "title_zh": "正十三边形的五等分",
+    "statement_en": "The draft rules out a dissection of a regular 13-gon into five congruent parts, even with disconnected parts, holes and reflections.",
+    "statement_zh": "据该证明稿, 即使允许不连通, 带孔和整体反射, 正十三边形也不能分成五个全等部分.",
+    "scope_en": "$(n,k)=(13,5)$",
+    "scope_zh": "$(n,k)=(13,5)$",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          13,
+          5
+        ]
+      ]
+    },
+    "formalization_note_en": "Theorem 41 is a computer-assisted proof draft awaiting review. No full Lean proof is supplied.",
+    "formalization_note_zh": "定理 41 为待审的计算机辅助证明稿, 尚无完整 Lean 证明.",
+    "method_en": "The proof checks directions for angles in arithmetic progression and eliminates candidate vertex sets for the mixed cases.",
+    "method_zh": "对等差角情形检验方向, 对混合情形逐组排除候选顶点集合.",
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Theorem 41 (draft)",
+        "label_zh": "Libra · 定理 41 证明稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/fd1469c2ff08a2f87818a9af66350a460bdbe92e/five/%E5%8D%81%E4%B8%89%E8%BE%B9%E5%BD%A2.md"
+      },
+      {
+        "label_en": "Verification records",
+        "label_zh": "复核记录",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/fd1469c2ff08a2f87818a9af66350a460bdbe92e/%E5%A4%8D%E6%A0%B8%E8%AE%B0%E5%BD%95/%E5%8D%81%E4%B8%89%E8%BE%B9%E5%BD%A2/README.md"
       }
     ]
   },
@@ -317,7 +406,7 @@
       {
         "label_en": "yingqi-z20 (triangle7/交接.md)",
         "label_zh": "yingqi-z20 正三角形七等分专题",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/triangle7/%E4%BA%A4%E6%8E%A5.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/triangle7/%E4%BA%A4%E6%8E%A5.md"
       }
     ]
   },
@@ -352,7 +441,7 @@
       {
         "label_en": "yingqi-z20 (RESULTS.md §4)",
         "label_zh": "yingqi-z20 进展总结第 4 节",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/RESULTS.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/RESULTS.md"
       }
     ]
   },
@@ -373,7 +462,7 @@
       {
         "label_en": "Libra · orientation",
         "label_zh": "Libra 的保向限制",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/oddsmall/orientation.zh.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/oddsmall/orientation.zh.md"
       }
     ],
     "title_en": "Minimum Parts Using Rotations and Translations Only",
@@ -406,7 +495,7 @@
       {
         "label_en": "Five-part reductions",
         "label_zh": "五等分的归约",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/tree/main/five"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/tree/6268c958b1847d7534e9d963d622cc59166c8469/five"
       },
       {
         "label_en": "Theorem P",
@@ -420,8 +509,8 @@
     "scope_zh": "$n \\ge 11$, $\\gcd(n, 30) = 1$, $k = 5$, $7 \\nmid n$ 时 $2\\varphi(n) - n \\ge 9$, $7 \\mid n$ 时 $2\\varphi(n) - n \\ge 11$",
     "statement_en": "Let $n \\ge 11$ be an integer with $\\gcd(n, 30) = 1$ such that $2\\varphi(n) - n$ is at least $9$ when $7 \\nmid n$ and at least $11$ when $7 \\mid n$. If a regular $n$-gon admits a congruent $5$-partition, some reflection axis of the parent regular $n$-gon maps one entire piece onto another. This covers all primes $n \\ge 11$ as well as $49$, $77$, $121$.",
     "statement_zh": "设整数 $n \\ge 11$ 满足 $\\gcd(n, 30) = 1$, 且 $2\\varphi(n) - n$ 在 $7$ 不整除 $n$ 时至少为 $9$, 在 $7 \\mid n$ 时至少为 $11$. 若正 $n$ 边形存在五等分, 则必有母图的一条反射轴将其中一整份映到另一整份. 该条件涵盖全部 $\\ge 11$ 的素数, 也含 $49$, $77$, $121$.",
-    "restriction_en": "Does not decide $(11, 5)$ or $(13, 5)$, leaving two groupings for the $11$-gon where one piece touches $4$ or $5$ consecutive vertices.",
-    "restriction_zh": "未判定 $(11, 5)$ 与 $(13, 5)$, $11$ 边形还剩一份接触 $4$ 或 $5$ 个连续顶点两个分组.",
+    "restriction_en": "This is a necessary condition. Separate proof drafts cover the 11-gon and the 13-gon (Theorems 40 and 41).",
+    "restriction_zh": "此定理只给出必要条件. 正十一和十三边形的不可分性另见定理 40 和 41 的证明稿.",
     "method_en": "Combines known symmetry conditions for $5$-partitions with Theorem P, using $\\gcd(n, 30) = 1$ and the lower bound on $2\\varphi(n) - n$ to exclude cases without a parent reflection pair.",
     "method_zh": "结合已有五等分对称性必要条件与定理 P, 由 $\\gcd(n, 30) = 1$ 及 $2\\varphi(n) - n$ 的下界排除无母图反射配对的情形.",
     "formalization_note_en": "Public manuscript. No full Lean verification is claimed.",

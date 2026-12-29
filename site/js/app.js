@@ -79,8 +79,8 @@ const TIMELINE_EVENTS = [
     date: "2026-12",
     title_en: "Open Collaborative Wave across Facebook, GitHub, Chaoli & Lean 4",
     title_zh: "2026 年 12 月开源协作进展",
-    desc_en: "Kuyanov shared glide reflections and strip constructions. Analysis contributed the odd $(2b, 3b)$ triangle-and-hexagon family and single equilateral-polygon $(n, 3n)$ constructions for $(5, 15)$, $(7, 21)$, $(8, 24)$, and $(9, 27)$. 4454aa and kermanx contributed board families and path-connected Lean-verified constructions. Libra published 28 existence arguments, the $ts^2$ hexagon slicing writeup, two coordinate constructions, and a proof excluding $(7, 5)$. The open Lean 4 repository formalized trisection, universal four-part dissection, and six general positive conditions.",
-    desc_zh: "Kuyanov 在 Facebook 分享了滑移反射与条带拼法. Analysis 在超理论坛给出奇数 $(2b, 3b)$ 两块构造族, 并给出 $(5, 15)$, $(7, 21)$, $(8, 24)$ 与 $(9, 27)$ 的单块等边多边形 $(n, 3n)$ 构造. 4454aa 与 kermanx 贡献了扇区棋盘族和经 Lean 复验的道路连通构造. Libra 公开了 28 项存在性论证与正六边形 $ts^2$ 切分证明, 同时给出两套具体坐标以及排除 $(7, 5)$ 的论证. 开源 Lean 4 仓库完成了三等分, 普遍四等分及六条一般充分条件的形式化证明.",
+    desc_en: "Kuyanov shared glide reflections and strip constructions. Analysis contributed the odd $(2b, 3b)$ triangle-and-hexagon family and single equilateral-polygon $(n, 3n)$ constructions for $(5, 15)$, $(7, 21)$, $(8, 24)$, and $(9, 27)$. 4454aa and kermanx contributed board families and path-connected Lean-verified constructions. Libra published 28 existence arguments, the $ts^2$ hexagon slicing writeup, and two coordinate constructions. For five parts, Libra published a Lean 4 impossibility proof for the heptagon and computer-assisted proof drafts for the 11-gon and 13-gon. The open Lean 4 repository formalized trisection, universal four-part dissection, and six general positive conditions.",
+    desc_zh: "Kuyanov 在 Facebook 分享了滑移反射与条带拼法. Analysis 在超理论坛给出奇数 $(2b, 3b)$ 两块构造族, 并给出 $(5, 15)$, $(7, 21)$, $(8, 24)$ 与 $(9, 27)$ 的单块等边多边形 $(n, 3n)$ 构造. 4454aa 与 kermanx 贡献了扇区棋盘族和经 Lean 复验的道路连通构造. Libra 公开了 28 项存在性论证与正六边形 $ts^2$ 切分证明, 并给出两套具体坐标. 关于五等分, Libra 公开了正七边形不可分的 Lean 4 证明及正十一和十三边形不可分的计算机辅助证明稿. 开源 Lean 4 仓库完成了三等分, 普遍四等分及六条一般充分条件的形式化证明.",
   },
 ];
 
@@ -883,7 +883,7 @@ function renderOverview(root, opts = {}) {
           <li>
             <strong>${pick(p, "title", state.lang)}</strong>
             <div class="frontier-stmt">${pick(p, "statement", state.lang)}</div>
-            ${p.id === "op-scale" || p.id === "op-decidability" ? `<div class="frontier-stmt">${pick(p, "known", state.lang)}</div>` : ""}
+            ${p.id === "op-scale" || p.id === "op-decidability" ? `<div class="frontier-stmt">${pick(p, "known", state.lang)} ${renderSourceLinks(p.sources)}</div>` : ""}
           </li>`
           )
           .join("")}
@@ -1662,9 +1662,9 @@ function renderMatrixSection(container) {
           ${info.impossibility
             .map((imp) => {
               const scopeTxt =
-                imp.scope === "unconditional"
+                imp.scope === "unconditional" && isVerifiedTier(imp.level)
                   ? zh ? "无条件不可分" : "Unconditional"
-                  : imp.scope === "unconditional_provisional"
+                  : imp.scope !== "restricted"
                   ? zh ? "待审不可分稿" : "Impossibility draft"
                   : zh ? "受限障碍" : "Restricted";
               const src0 = imp.sources[0];
@@ -2752,7 +2752,7 @@ function buildRelationshipSvg() {
 
       <rect x="756" y="116" width="210" height="58" rx="8" fill="#e1e5fa" stroke="#9da8e6"/>
       <text x="861" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#142538">${zh ? "五格棋盘 · (6a, 10a)" : "5-Cell Board · (6a, 10a)"}</text>
-      <text x="861" y="158" text-anchor="middle" font-size="10.5" fill="#3846a8">Libra · Lean 4 · 270 ${zh ? "三角形" : "triangles"}</text>
+      <text x="861" y="158" text-anchor="middle" font-size="10.5" fill="#3846a8">Libra · 270 ${zh ? "三角形" : "triangles"}</text>
 
       <rect x="499" y="190" width="205" height="56" rx="8" fill="#fff2d1" stroke="#e6b85c"/>
       <text x="601" y="213" text-anchor="middle" font-size="12" font-weight="700" fill="#142538">${zh ? "奇偶 3n 等分 · 4 块 / 2 块" : "Odd/Even 3n · 4 / 2 Pieces"}</text>
@@ -2767,7 +2767,7 @@ function buildRelationshipSvg() {
 
       <rect x="289" y="246" width="180" height="58" rx="8" fill="#e1e5fa" stroke="#9da8e6"/>
       <text x="379" y="270" text-anchor="middle" font-size="12" font-weight="700" fill="#142538">${zh ? "正三角形全部 3m" : "Triangle All 3m"}</text>
-      <text x="379" y="288" text-anchor="middle" font-size="10.5" fill="#3846a8">Libra · Lean 4</text>
+      <text x="379" y="288" text-anchor="middle" font-size="10.5" fill="#3846a8">Libra · ${zh ? "另有 Lean 证明" : "separate Lean proof"}</text>
 
       <rect x="499" y="256" width="215" height="54" rx="8" fill="#d2e9e5" stroke="#9bcac2"/>
       <text x="606" y="278" text-anchor="middle" font-size="12" font-weight="700" fill="#142538">${zh ? "正六边形 5, 7, 2m, 3m" : "Hexagon 5, 7, 2m, 3m"}</text>
@@ -2777,7 +2777,7 @@ function buildRelationshipSvg() {
 
       <rect x="756" y="256" width="210" height="54" rx="8" fill="#e1e5fa" stroke="#9da8e6"/>
       <text x="861" y="278" text-anchor="middle" font-size="12" font-weight="700" fill="#142538">${zh ? "正六边形单连通 ts²" : "Hexagon Connected ts²"}</text>
-      <text x="861" y="296" text-anchor="middle" font-size="10.5" fill="#3846a8">Clarke · Weber · Libra · Lean 4</text>
+      <text x="861" y="296" text-anchor="middle" font-size="10.5" fill="#3846a8">Clarke · Weber · Libra</text>
     </svg>
   `;
 }
@@ -3044,9 +3044,9 @@ function renderTheoremsView(root) {
 
 function renderImpossibilityCard(imp) {
   const scopeBadge =
-    imp.scope === "unconditional"
+    imp.scope === "unconditional" && isVerifiedTier(imp.level)
       ? `<span class="badge badge-impossible">${state.lang === "zh" ? "无条件不可能" : "Unconditional"}</span>`
-      : imp.scope === "unconditional_provisional"
+      : imp.scope !== "restricted"
       ? `<span class="badge badge-provisional">${state.lang === "zh" ? "待审不可分稿" : "Impossibility draft"}</span>`
       : `<span class="badge badge-neutral">${state.lang === "zh" ? "受限刚性 / 障碍" : "Restricted"}</span>`;
 
@@ -3097,7 +3097,7 @@ function renderOpenProblemsView(root) {
           <article class="card theorem-card">
             <h3>${p.priority}. ${pick(p, "title", state.lang)}</h3>
             <div class="theorem-statement">${pick(p, "statement", state.lang)}</div>
-            <p class="theorem-note"><strong>${escapeHtml(t("openProblems.knownLabel"))}:</strong> ${pick(p, "known", state.lang)}</p>
+            <p class="theorem-note"><strong>${escapeHtml(t("openProblems.knownLabel"))}:</strong> ${pick(p, "known", state.lang)} ${renderSourceLinks(p.sources)}</p>
             ${p.related_cases.length ? `
               <div class="tag-row">
                 <span class="meta-line">${escapeHtml(t("openProblems.relatedLabel"))}:</span>

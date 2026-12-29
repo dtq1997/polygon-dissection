@@ -435,8 +435,8 @@
       "generalization",
       "independent_discovery"
     ],
-    "summary_en": "Contributed exact constructions for (10,14) and (12,14), 28 existence arguments, methods for families and asymptotic intervals, and a computer-assisted proof excluding (7,5). The $(7, 5)$ exclusion has been independently checked in parts; full formalization remains open.",
-    "summary_zh": "给出 (10,14) 和 (12,14) 的精确构造, 28 项存在性论证, 多个无穷族与渐近区间, 以及排除 (7,5) 的计算机辅助证明. 其中正七边形五等分的排除已获独立分段复核, 尚未完整形式化.",
+    "summary_en": "The yingqi-z20 project published exact coordinates for (10,14) and (12,14), 28 existence arguments, infinite families and asymptotic bounds. For five parts it published a Lean 4 impossibility proof for the heptagon and computer-assisted proof drafts for the 11-gon and 13-gon.",
+    "summary_zh": "yingqi-z20 项目公开了 (10,14) 和 (12,14) 的精确坐标, 28 项存在性论证, 多个无穷族与渐近界. 关于五等分, 项目给出了正七边形不可分的 Lean 4 证明及正十一和十三边形不可分的计算机辅助证明稿.",
     "links": [
       {
         "label_en": "congruent-polygon-dissections (GitHub)",

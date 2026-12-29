@@ -576,7 +576,7 @@
       {
         "label_en": "yingqi-z20 (octagon/sector/README.md)",
         "label_zh": "yingqi-z20 五格棋盘说明",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/octagon/sector/README.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/octagon/sector/README.md"
       },
       {
         "label_en": "Lean 4 · Positive.lean",
@@ -633,7 +633,7 @@
       {
         "label_en": "yingqi-z20 (hexagon/squares.zh.md)",
         "label_zh": "yingqi-z20 (hexagon/squares.zh.md)",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/hexagon/squares.zh.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/hexagon/squares.zh.md"
       },
       {
         "label_en": "Lean 4 · HexSquareFactor.lean",
@@ -691,7 +691,12 @@
       {
         "label_en": "yingqi-z20 (triangle_more/result/证明.md)",
         "label_zh": "yingqi-z20 正三角形 3 的倍数证明稿",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/triangle_more/result/%E8%AF%81%E6%98%8E.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/triangle_more/result/%E8%AF%81%E6%98%8E.md"
+      },
+      {
+        "label_en": "Libra · even multipliers",
+        "label_zh": "Libra · 偶数倍证明稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/triangle_more/result/double/%E8%AF%81%E6%98%8E.md"
       },
       {
         "label_en": "Lean 4 · Positive.lean",
@@ -947,7 +952,7 @@
       {
         "label_en": "yingqi-z20 (families/README.md)",
         "label_zh": "yingqi-z20 无穷族导读",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/families/README.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/families/README.md"
       },
       {
         "label_en": "Libra (yingqi-z20), arbitrary rational ratios",
@@ -1088,7 +1093,7 @@
       {
         "label_en": "yingqi-z20 (triangle_more/result/证明.md)",
         "label_zh": "yingqi-z20 正三角形 3 的倍数证明稿",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/main/triangle_more/result/%E8%AF%81%E6%98%8E.md"
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/triangle_more/result/%E8%AF%81%E6%98%8E.md"
       }
     ],
     "parametric_generator": null,
