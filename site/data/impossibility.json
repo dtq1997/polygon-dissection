@@ -557,8 +557,8 @@
     "id": "imp-even-angles",
     "scope": "restricted",
     "track": "ai_ladder",
-    "level": "Lv.1",
-    "covers_full_statement": false,
+    "level": "Lv.2",
+    "covers_full_statement": true,
     "predicate": {
       "type": "even_angles"
     },
@@ -571,6 +571,16 @@
         "label_zh": "奇数边正多边形偶数份分割的旋转秩上界证明稿",
         "label_en": "AI Proof Manuscript on the Rotational Rank Bound",
         "url": "https://github.com/dtq1997/polygon-dissection/blob/main/proofs/even-angles.md"
+      },
+      {
+        "label_zh": "Lean 源码 (Main29.lean)",
+        "label_en": "EvenAngles/Main29.lean",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/main/EvenAngles/Main29.lean#L45"
+      },
+      {
+        "label_zh": "Lean 源码 (Expanded29.lean)",
+        "label_en": "EvenAngles/Expanded29.lean",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/main/EvenAngles/Expanded29.lean#L7"
       }
     ],
     "title_en": "Relative Rotation Bound for Odd $n$-Gons in Even $k$ Parts",
@@ -585,7 +595,7 @@
     "restriction_zh": "只限制摆法. 正五边形六等分仍未解决.",
     "method_en": "For six parts the bound is one. The argument uses the first two moments along the sides.",
     "method_zh": "分成六份时至多剩一个独立角度. 证明比较外边上的前两个矩.",
-    "formalization_note_en": "A public AI-generated proof manuscript is available, while full Lean formalization of the theorem remains incomplete.",
-    "formalization_note_zh": "已有 AI 公开证明稿, 全定理尚未完成 Lean 形式化."
+    "formalization_note_en": "The original geometric statement has been fully verified in Lean 4 and uses only the standard axioms.",
+    "formalization_note_zh": "原几何命题已完整通过 Lean 4 检验, 仅使用标准公理."
   }
 ]
