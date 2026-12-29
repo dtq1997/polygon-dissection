@@ -331,7 +331,13 @@ function contributorNames(ids) {
 }
 
 function resultCredit(record) {
-  return pick(record, "credit", state.lang) || contributorNames(record.contributors);
+  // Keep the repository in source links and searches, but omit it from bylines.
+  return pick(record, "credit", state.lang) ||
+    contributorNames(record.contributors.filter((id) => id !== "polygon-dissection-repo"));
+}
+
+function resultMeta(record, detail = record.date) {
+  return [resultCredit(record), detail].filter(Boolean).join(" · ");
 }
 
 function tierText(tier) {
@@ -637,7 +643,7 @@ function buildUnifiedRows() {
             ? (zh ? "公开构造" : "Public construction")
             : (zh ? "公开手稿" : "Public note")
           : levelLabel(f.tier),
-      source: `${resultCredit(f)} · ${f.date}`,
+      source: resultMeta(f),
       labGen: f.parametric_generator || null,
       sortRank: f.tier === "Lv.2" ? 1 : f.tier === "peer_reviewed" ? 2 : f.tier === "exact_symbolic" ? 3 : f.tier === "human_preprint" ? 4 : f.tier === "Lv.1" ? 5 : 6,
     };
@@ -657,7 +663,7 @@ function buildUnifiedRows() {
       statement: pick(e, "statement", lang),
       statusCls: e.level === "peer_reviewed" ? "cell-lv3" : swatchClassForTier(e.level),
       statusText: levelLabel(e.level),
-      source: `${resultCredit(e)} · ${e.date}`,
+      source: resultMeta(e),
       labGen: null,
       sortRank: e.level === "Lv.2" ? 1 : e.level === "peer_reviewed" ? 2 : e.level === "Lv.1" ? 5 : 6,
     };
@@ -685,7 +691,7 @@ function buildUnifiedRows() {
           ? (zh ? "形式化证明" : "Formalized (Lean 4)")
           : (zh ? "待审不可分稿" : "Impossibility draft")
         : levelLabel(imp.level),
-      source: `${contributorNames(imp.contributors)} · ${imp.date}`,
+      source: resultMeta(imp),
     };
     if (isUncond) impUncond.push(row);
     else impRestr.push(row);
@@ -1598,7 +1604,7 @@ function renderMatrixSection(container) {
             <div class="mini-record">
               <h4><a class="mini-title-link" href="#/constructions?id=${escapeHtml(c.id)}">${escapeHtml(pick(c, "title", state.lang))}</a></h4>
               <p class="mini-desc">${pick(c, "principle", state.lang)}</p>
-              <div class="mini-meta">${escapeHtml(contributorNames(c.contributors))} · ${escapeHtml(c.date)} · ${escapeHtml(tierText(c.verification.status))}${escapeHtml(topoNote)}</div>
+              <div class="mini-meta">${escapeHtml(resultMeta(c))} · ${escapeHtml(tierText(c.verification.status))}${escapeHtml(topoNote)}</div>
               <div class="mini-links">
                 <a class="quiet-link" href="#/constructions?id=${escapeHtml(c.id)}">${escapeHtml(t("common.inspectGeometry"))} →</a>
                 ${src0 ? `<a class="quiet-link" href="${escapeHtml(src0.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(pick(src0, "label", state.lang))} ↗</a>` : ""}
@@ -1618,7 +1624,7 @@ function renderMatrixSection(container) {
               (f) => `
             <div class="mini-record">
               <h4>${pick(f, "name", state.lang)}</h4>
-              <div class="mini-meta">${escapeHtml(resultCredit(f))} · ${pick(f, "scope", state.lang)} · ${escapeHtml(tierText(f.tier))}</div>
+              <div class="mini-meta">${[escapeHtml(resultCredit(f)), pick(f, "scope", state.lang)].filter(Boolean).join(" · ")} · ${escapeHtml(tierText(f.tier))}</div>
               <div class="mini-links">
                 <button type="button" class="mini-text-btn" data-hl-th="${escapeHtml(f.id)}">${escapeHtml(t("common.highlightInMatrix"))}</button>
                 ${f.parametric_generator ? `<a class="quiet-link" href="#/families?gen=${escapeHtml(f.parametric_generator)}">${escapeHtml(t("common.openInLab"))} →</a>` : ""}
@@ -1641,7 +1647,7 @@ function renderMatrixSection(container) {
             <div class="mini-record">
               <h4>${pick(e, "title", state.lang)}</h4>
               <p class="mini-desc">${pick(e, "statement", state.lang)}</p>
-              <div class="mini-meta">${escapeHtml(resultCredit(e))} · ${escapeHtml(e.date)} · ${escapeHtml(tierText(e.level))}</div>
+              <div class="mini-meta">${escapeHtml(resultMeta(e))} · ${escapeHtml(tierText(e.level))}</div>
               ${src0 ? `<div class="mini-links"><a class="quiet-link" href="${escapeHtml(src0.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(pick(src0, "label", state.lang))} ↗</a></div>` : ""}
             </div>`;
             })
@@ -1666,7 +1672,7 @@ function renderMatrixSection(container) {
             <div class="mini-record">
               <h4>${pick(imp, "title", state.lang)}</h4>
               <p class="mini-desc">${pick(imp, "brief", state.lang) || pick(imp, imp.scope === "unconditional" ? "formalization_note" : "restriction", state.lang)}</p>
-              <div class="mini-meta">${escapeHtml(contributorNames(imp.contributors))} · ${escapeHtml(imp.date)} · ${escapeHtml(scopeTxt)} · ${escapeHtml(tierText(imp.level))}</div>
+              <div class="mini-meta">${escapeHtml(resultMeta(imp))} · ${escapeHtml(scopeTxt)} · ${escapeHtml(tierText(imp.level))}</div>
               ${src0 ? `<div class="mini-links"><a class="quiet-link" href="${escapeHtml(src0.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(pick(src0, "label", state.lang))} ↗</a></div>` : ""}
             </div>`;
             })
@@ -1960,7 +1966,7 @@ function renderConstructionsView(root) {
     </div>
 
     ${sorted.length ? `<select id="c-mobile" class="slim-select" aria-label="${escapeHtml(t("constructions.title"))}">
-      ${sorted.map(c => `<option value="${c.id}" ${c.id === cs.selectedId ? "selected" : ""}>(${c.n}, ${c.k}) · ${escapeHtml(shortTitle(c))} · ${escapeHtml(contributorNames(c.contributors))}</option>`).join("")}
+      ${sorted.map(c => `<option value="${c.id}" ${c.id === cs.selectedId ? "selected" : ""}>(${c.n}, ${c.k}) · ${escapeHtml([shortTitle(c), resultCredit(c)].filter(Boolean).join(" · "))}</option>`).join("")}
     </select>` : ""}
     <div class="constructions-layout">
       <div class="construction-list" id="c-list">
@@ -1979,7 +1985,7 @@ function renderConstructionsView(root) {
                       (c) => `
                     <button type="button" class="c-item ${c.id === cs.selectedId ? "active" : ""}" data-cid="${escapeHtml(c.id)}">
                       <div class="c-item-title">${escapeHtml(shortTitle(c))}</div>
-                      <div class="c-item-meta">${escapeHtml(contributorNames(c.contributors))} · ${escapeHtml(c.date)}</div>
+                      <div class="c-item-meta">${escapeHtml(resultMeta(c))}</div>
                     </button>`
                     )
                     .join("")}
@@ -2121,7 +2127,7 @@ async function renderConstructionDetail() {
           <div class="sync-pane-head">
             <div>
               <strong>${escapeHtml(shortTitle(c))}</strong>
-              <span class="sync-pane-meta">${escapeHtml(contributorNames(c.contributors))} · ${escapeHtml(connLabel)}${topo.edge_components ? ` · ${topo.edge_components} ${state.lang === "zh" ? "分支" : "comp."}` : ""}</span>
+              <span class="sync-pane-meta">${escapeHtml(resultMeta(c, connLabel))}${topo.edge_components ? ` · ${topo.edge_components} ${state.lang === "zh" ? "分支" : "comp."}` : ""}</span>
             </div>
           </div>
           <div class="sync-canvas-box">
@@ -2132,7 +2138,7 @@ async function renderConstructionDetail() {
           <div class="sync-pane-head">
             <div>
               <strong>${escapeHtml(shortTitle(partner))}</strong>
-              <span class="sync-pane-meta">${escapeHtml(contributorNames(partner.contributors))} · ${escapeHtml(pConnLabel)}${pTopo.raw_cells ? ` · ${pTopo.raw_cells} ${state.lang === "zh" ? "块" : "poly."}` : ""}</span>
+              <span class="sync-pane-meta">${escapeHtml(resultMeta(partner, pConnLabel))}${pTopo.raw_cells ? ` · ${pTopo.raw_cells} ${state.lang === "zh" ? "块" : "poly."}` : ""}</span>
             </div>
             <button type="button" class="mini-text-btn" data-switch-cid="${escapeHtml(partner.id)}">${state.lang === "zh" ? "切为主览" : "Focus"} →</button>
           </div>
@@ -2180,7 +2186,7 @@ async function renderConstructionDetail() {
             <span class="badge badge-neutral">${escapeHtml(orientLabel)}</span>
           </div>
           <h2 style="font-size:1.35rem">${escapeHtml(shortTitle(c))}</h2>
-          <div class="meta-line" style="margin-top:3px">${escapeHtml(contributorNames(c.contributors))} · ${escapeHtml(c.date)}</div>
+          <div class="meta-line" style="margin-top:3px">${escapeHtml(resultMeta(c))}</div>
         </div>
         <div class="tag-row">
           ${partner ? `<button type="button" class="btn btn-sm ${isCompare ? "btn-primary" : ""}" id="btn-toggle-sync">${escapeHtml(isCompare ? t("common.compareExitBtn") : t("common.compareSyncBtn"))}</button>` : ""}
@@ -2777,6 +2783,7 @@ function buildRelationshipSvg() {
 }
 
 function renderFamilyCard(f) {
+  const credit = resultCredit(f);
   const relHtml =
     f.relations && f.relations.length
       ? f.relations
@@ -2801,7 +2808,7 @@ function renderFamilyCard(f) {
         <dl class="family-meta-table">
           <dt>${escapeHtml(t("families.lblScope"))}</dt><dd>${pick(f, "scope", state.lang)}</dd>
           <dt>${escapeHtml(t("families.lblComplexity"))}</dt><dd>${pick(f, "complexity", state.lang)}</dd>
-          <dt>${escapeHtml(t("families.lblAuthors"))}</dt><dd>${escapeHtml(resultCredit(f))}</dd>
+          ${credit ? `<dt>${escapeHtml(t("families.lblAuthors"))}</dt><dd>${escapeHtml(credit)}</dd>` : ""}
           <dt>${escapeHtml(t("families.lblMethod"))}</dt><dd>${pick(f, "method", state.lang)}</dd>
           ${relHtml ? `<dt>${escapeHtml(t("families.lblRelations"))}</dt><dd>${relHtml}</dd>` : ""}
         </dl>
@@ -3000,7 +3007,7 @@ function renderTheoremsView(root) {
                       <span class="badge badge-neutral">${escapeHtml(t(`theorems.constructivity.${e.constructivity}`))}</span>
                     </div>
                     <h3>${pick(e, "title", state.lang)}</h3>
-                    <div class="meta-line" style="margin-top:3px">${escapeHtml(resultCredit(e))} · ${escapeHtml(e.date)} · ${pick(e, "scope", state.lang)}</div>
+                    <div class="meta-line" style="margin-top:3px">${escapeHtml(resultMeta(e))} · ${pick(e, "scope", state.lang)}</div>
                   </div>
                   ${e.predicate.matrix !== false && e.predicate.type !== "asymptotic_only" ? `<a class="link-pill" href="#/table?theorem=${escapeHtml(hlId)}">${escapeHtml(t("common.highlightInMatrix"))} →</a>` : ""}
                 </div>
@@ -3052,7 +3059,7 @@ function renderImpossibilityCard(imp) {
             ${tierBadgeHtml(imp.level)}
           </div>
           <h3>${pick(imp, "title", state.lang)}</h3>
-          <div class="meta-line" style="margin-top:3px">${escapeHtml(contributorNames(imp.contributors))} · ${escapeHtml(imp.date)} · ${pick(imp, "scope", state.lang)}</div>
+          <div class="meta-line" style="margin-top:3px">${escapeHtml(resultMeta(imp))} · ${pick(imp, "scope", state.lang)}</div>
         </div>
         ${imp.predicate.type !== "asymptotic_only" ? `<a class="link-pill" href="#/table?theorem=${escapeHtml(imp.id)}">${escapeHtml(t("common.highlightInMatrix"))} →</a>` : ""}
       </div>

@@ -53,9 +53,7 @@
     "method_en": "This entry provides corresponding Lean proofs. Among the related independent constructions, the $4a$-part cases ($a \\mid n$) are due to wan0201 and 4454aa, the general even-$n$ family together with even, $5$-part, and $7$-part dissections of the regular hexagon appear in Kuyanov, and the $(6t, 10t)$ five-tile construction and arbitrary multiples of $3$ for the equilateral triangle are due to Libra. The Lean proof for regular hexagons with a square factor in $k$ uses Andrew Clarke's hook tiling, while Libra gave another proof for the same part-count family. Not all of these independent constructions have been verified in Lean.",
     "method_zh": "本组条目提供了对应的 Lean 证明. 相关独立构造中, $4a$ 份 ($a \\mid n$) 见于 wan0201 与 4454aa, 偶边一般族及正六边形的偶数份与 $5, 7$ 份见于 Kuyanov, $(6t, 10t)$ 的五格构造与正三角形任意 $3$ 的倍数见于 Libra. 正六边形份数含平方因子时的 Lean 证明采用 Andrew Clarke 的钩形铺砌, Libra 对同一份数族另有证明. 上述独立构造并非全部经过 Lean 验证.",
     "formalization_note_en": "Positive.lean states the results for the polygons themselves and proves equivalence with the underlying dissection definition. The separate construction records preserve the original credits.",
-    "formalization_note_zh": "Positive.lean 给出原始几何命题及其与底层分割定义的等价证明. 具体构造沿用各自的来源署名.",
-    "credit_en": "Lean formalization completed by polygon-dissection",
-    "credit_zh": "Lean 形式化由 polygon-dissection 完成"
+    "formalization_note_zh": "Positive.lean 给出原始几何命题及其与底层分割定义的等价证明. 具体构造沿用各自的来源署名."
   },
   {
     "id": "ex-universal-four-dtq",
