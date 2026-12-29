@@ -60,8 +60,8 @@
         ]
       ]
     },
-    "formalization_note_en": "Libra published the draft on December 27 and the complete Lean 4 theorem Hepta.not_five on December 29. It covers both the rotation and reflection cases.",
-    "formalization_note_zh": "Libra 于 12 月 27 日公开反证稿, 29 日发布 Lean 4 总定理 Hepta.not_five, 覆盖旋转和反射两种情形.",
+    "formalization_note_en": "Libra published the draft on December 27 and the complete Lean 4 theorem Hepta.not_five on December 29. It covers both the rotation and reflection cases. The author supplied empty-environment replay records for the initial reduction and all 22 angle bands.",
+    "formalization_note_zh": "Libra 于 12 月 27 日公开反证稿, 29 日发布 Lean 4 总定理 Hepta.not_five, 覆盖旋转和反射两种情形. 作者已补齐从空环境重放基础归约和全部 22 个角带的记录.",
     "method_en": "Reduces any hypothetical 5-part dissection to the existence of two parts related by a non-identity symmetry of the heptagon, then splits into a rotation-partner branch (84 angle sets / 1,032 systems) and a reflection-partner branch (endpoint-matrix rank bounds plus interval-arithmetic strip exclusion).",
     "method_zh": "先将假想的五等分归约到存在由母图非恒等对称联系的两份, 再分为旋转伙伴分支 (84 组角度, 1,032 个方程组) 与反射伙伴分支 (端点矩阵秩下界结合角带区间排除).",
     "contributors": [
@@ -88,6 +88,11 @@
         "label_en": "Libra · case analysis",
         "label_zh": "Libra 的分支证明",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/oddsmall/分支总表.md"
+      },
+      {
+        "label_en": "Replay records for all 22 angle bands",
+        "label_zh": "全部 22 个角带的重放记录",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/heptagon5/checkpoint/replay/README.md"
       }
     ]
   },
@@ -172,6 +177,53 @@
         "label_en": "Verification records",
         "label_zh": "复核记录",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/fd1469c2ff08a2f87818a9af66350a460bdbe92e/%E5%A4%8D%E6%A0%B8%E8%AE%B0%E5%BD%95/%E5%8D%81%E4%B8%89%E8%BE%B9%E5%BD%A2/README.md"
+      }
+    ]
+  },
+  {
+    "id": "imp-17-5-yingqi",
+    "scope": "unconditional",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "title_en": "Five Congruent Parts in a Regular 17-Gon · Draft",
+    "title_zh": "正十七边形五等分 · 反证初稿",
+    "statement_en": "The draft argues that a regular 17-gon cannot be dissected into five congruent parts, even allowing holes, disconnected parts and reflections. The author still lists the problem as open.",
+    "statement_zh": "初稿主张即使允许不连通, 带孔和整体反射, 正十七边形也不能分成五个全等部分. 作者仍将原题列为未解.",
+    "scope_en": "$(n,k)=(17,5)$",
+    "scope_zh": "$(n,k)=(17,5)$",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          17,
+          5
+        ]
+      ]
+    },
+    "formalization_note_en": "The geometric reduction, interval bounds and remaining subdivisions await independent review. There is no complete Lean proof.",
+    "formalization_note_zh": "几何归约, 区间误差和未复算的细分仍待独立审阅. 尚无完整 Lean 证明.",
+    "method_en": "After finding a reflected pair, the draft classifies the relative angles of the other three parts. Of the 3,272 records in the seventh round of mixed cases, 3,266 were excluded directly and six after subdivision.",
+    "method_zh": "先找出一对关于母图对称轴互为镜像的部分, 再按其余三份的相对角度分类. 混合型第七轮的 3,272 条记录中, 3,266 条直接排除, 6 条经细分排除.",
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · 17-gon draft",
+        "label_zh": "Libra · 十七边形反证初稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/five/%E5%8D%81%E4%B8%83%E8%BE%B9%E5%BD%A2.md"
+      },
+      {
+        "label_en": "Checks and remaining review",
+        "label_zh": "作者复算与待审范围",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/VERIFICATION.md"
+      },
+      {
+        "label_en": "Release and data",
+        "label_zh": "发布说明和附件",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-17-2026-12-29"
       }
     ]
   },

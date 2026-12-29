@@ -691,7 +691,7 @@
 <g><title>n = 5, k = 1 · 常规构造、直接细分或正六边形的偶数等分 · 经典构造</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/README.md</desc><use xlink:href="#case-standard" data-n="5" data-k="1" x="240" y="1580"/></g>
 <g><title>n = 5, k = 2 · 常规构造、直接细分或正六边形的偶数等分 · 经典构造 · polygon-dissection</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/README.md</desc><use xlink:href="#case-standard" data-n="5" data-k="2" x="360" y="1580"/></g>
 <g><title>n = 5, k = 3 · 已证不可分, 有形式化验证 · polygon-dissection</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/RegularPolygon/Three.lean</desc><use xlink:href="#case-no" data-n="5" data-k="3" x="480" y="1580"/></g>
-<g><title>n = 5, k = 4 · 非平凡构造, 已有具体分割图 · kermanx · polygon-dissection</title><desc>https://github.com/kermanx/regular-polygon-dissections</desc><use xlink:href="#case-special" data-n="5" data-k="4" x="600" y="1580"/></g>
+<g><title>n = 5, k = 4 · 非平凡构造, 已有具体分割图 · kermanx · polygon-dissection · znhj · cat-state · OpenAI Codex and Cinna Davis</title><desc>https://github.com/kermanx/regular-polygon-dissections https://github.com/znhj/pentagon-77/blob/5322c56e022ade8c2f75e6e03005b4ffccd861b8/pentagon77.py https://github.com/cat-state/pent/blob/c09924131059a166b34f3b3ec0a70775161a073cbcbaa3a1a072ff7dd4ae54a6/beta0_1_certificate_q_sqrt5.json https://github.com/1337isnot1337/pentagon-dissection/blob/c8ba05145e2c6ae186143f6d00f59bfb7adaa40c/exact/168.json https://github.com/1337isnot1337/pentagon-dissection/blob/c8ba05145e2c6ae186143f6d00f59bfb7adaa40c/exact/170.json https://github.com/1337isnot1337/pentagon-dissection/blob/c8ba05145e2c6ae186143f6d00f59bfb7adaa40c/exact/182.json</desc><use xlink:href="#case-special" data-n="5" data-k="4" x="600" y="1580"/></g>
 <g><title>n = 5, k = 5 · 常规构造、直接细分或正六边形的偶数等分 · 经典构造 · polygon-dissection</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/README.md</desc><use xlink:href="#case-standard" data-n="5" data-k="5" x="720" y="1580"/></g>
 <g><title>n = 5, k = 6 · 原问题未定</title><use xlink:href="#case-unknown" data-n="5" data-k="6" x="840" y="1580"/></g>
 <g><title>n = 5, k = 7 · 原问题未定</title><use xlink:href="#case-unknown" data-n="5" data-k="7" x="960" y="1580"/></g>
@@ -702,7 +702,7 @@
 <g><title>n = 5, k = 12 · 原问题未定</title><use xlink:href="#case-unknown" data-n="5" data-k="12" x="1560" y="1580"/></g>
 <g><title>n = 5, k = 13 · 原问题未定</title><use xlink:href="#case-unknown" data-n="5" data-k="13" x="1680" y="1580"/></g>
 <g><title>n = 5, k = 14 · 原问题未定</title><use xlink:href="#case-unknown" data-n="5" data-k="14" x="1800" y="1580"/></g>
-<g><title>n = 5, k = 15 · 非平凡构造, 已有具体分割图 · polygon-dissection · Fedor Kuyanov · polygon-dissection · Analysis</title><desc>https://github.com/dtq1997/polygon-dissection/tree/main/triple-sides</desc><use xlink:href="#case-special" data-n="5" data-k="15" x="1920" y="1580"/></g>
+<g><title>n = 5, k = 15 · 非平凡构造, 已有具体分割图 · polygon-dissection · Fedor Kuyanov · polygon-dissection · Analysis · Konstantin Knop</title><desc>https://github.com/dtq1997/polygon-dissection/tree/main/triple-sides https://github.com/dtq1997/polygon-dissection/issues/3</desc><use xlink:href="#case-special" data-n="5" data-k="15" x="1920" y="1580"/></g>
 <g><title>n = 5, k = 16 · 原问题未定</title><use xlink:href="#case-unknown" data-n="5" data-k="16" x="2040" y="1580"/></g>
 <g><title>n = 5, k = 17 · 原问题未定</title><use xlink:href="#case-unknown" data-n="5" data-k="17" x="2160" y="1580"/></g>
 <g><title>n = 5, k = 18 · 原问题未定</title><use xlink:href="#case-unknown" data-n="5" data-k="18" x="2280" y="1580"/></g>
@@ -768,7 +768,7 @@
 <g><title>n = 7, k = 18 · 原问题未定</title><use xlink:href="#case-unknown" data-n="7" data-k="18" x="2280" y="1820"/></g>
 <g><title>n = 7, k = 19 · 原问题未定</title><use xlink:href="#case-unknown" data-n="7" data-k="19" x="2400" y="1820"/></g>
 <g><title>n = 7, k = 20 · 原问题未定</title><use xlink:href="#case-unknown" data-n="7" data-k="20" x="2520" y="1820"/></g>
-<g><title>n = 7, k = 21 · 非平凡构造, 已有具体分割图 · Fedor Kuyanov · polygon-dissection · Analysis</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md</desc><use xlink:href="#case-special" data-n="7" data-k="21" x="2640" y="1820"/></g>
+<g><title>n = 7, k = 21 · 非平凡构造, 已有具体分割图 · Fedor Kuyanov · polygon-dissection · Analysis · Konstantin Knop</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md https://github.com/dtq1997/polygon-dissection/issues/3</desc><use xlink:href="#case-special" data-n="7" data-k="21" x="2640" y="1820"/></g>
 <g><title>n = 7, k = 22 · 原问题未定</title><use xlink:href="#case-unknown" data-n="7" data-k="22" x="2760" y="1820"/></g>
 <g><title>n = 7, k = 23 · 原问题未定</title><use xlink:href="#case-unknown" data-n="7" data-k="23" x="2880" y="1820"/></g>
 <g><title>n = 7, k = 24 · 原问题未定</title><use xlink:href="#case-unknown" data-n="7" data-k="24" x="3000" y="1820"/></g>
@@ -801,7 +801,7 @@
 <g><title>n = 8, k = 21 · 原问题未定</title><use xlink:href="#case-unknown" data-n="8" data-k="21" x="2640" y="1940"/></g>
 <g><title>n = 8, k = 22 · 原问题未定</title><use xlink:href="#case-unknown" data-n="8" data-k="22" x="2760" y="1940"/></g>
 <g><title>n = 8, k = 23 · 原问题未定</title><use xlink:href="#case-unknown" data-n="8" data-k="23" x="2880" y="1940"/></g>
-<g><title>n = 8, k = 24 · 常规构造、直接细分或正六边形的偶数等分 · Analysis</title><desc>https://chaoli.club/index.php/12478/0#p104950</desc><use xlink:href="#case-standard" data-n="8" data-k="24" x="3000" y="1940"/></g>
+<g><title>n = 8, k = 24 · 常规构造、直接细分或正六边形的偶数等分 · Analysis · Konstantin Knop</title><desc>https://chaoli.club/index.php/12478/0#p104950 https://github.com/dtq1997/polygon-dissection/issues/3</desc><use xlink:href="#case-standard" data-n="8" data-k="24" x="3000" y="1940"/></g>
 <g><title>n = 8, k = 25 · 原问题未定</title><use xlink:href="#case-unknown" data-n="8" data-k="25" x="3120" y="1940"/></g>
 <g><title>n = 8, k = 26 · 原问题未定</title><use xlink:href="#case-unknown" data-n="8" data-k="26" x="3240" y="1940"/></g>
 <g><title>n = 8, k = 27 · 原问题未定</title><use xlink:href="#case-unknown" data-n="8" data-k="27" x="3360" y="1940"/></g>
@@ -834,7 +834,7 @@
 <g><title>n = 9, k = 24 · 已有 AI 给出的可分性证明稿, 待核 · Libra (yingqi-z20)</title><desc>https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/%E8%AF%81%E6%98%8E%E7%9B%AE%E5%BD%95.md</desc><use xlink:href="#case-plus" data-n="9" data-k="24" x="3000" y="2060"/></g>
 <g><title>n = 9, k = 25 · 原问题未定</title><use xlink:href="#case-unknown" data-n="9" data-k="25" x="3120" y="2060"/></g>
 <g><title>n = 9, k = 26 · 原问题未定</title><use xlink:href="#case-unknown" data-n="9" data-k="26" x="3240" y="2060"/></g>
-<g><title>n = 9, k = 27 · 非平凡构造, 已有具体分割图 · Fedor Kuyanov · polygon-dissection · Analysis · Analysis</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/gallery/9-27/rhombi.json</desc><use xlink:href="#case-special" data-n="9" data-k="27" x="3360" y="2060"/></g>
+<g><title>n = 9, k = 27 · 非平凡构造, 已有具体分割图 · Fedor Kuyanov · polygon-dissection · Analysis · Analysis · Konstantin Knop</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/gallery/9-27/rhombi.json https://github.com/dtq1997/polygon-dissection/issues/3</desc><use xlink:href="#case-special" data-n="9" data-k="27" x="3360" y="2060"/></g>
 <g><title>n = 9, k = 28 · 原问题未定</title><use xlink:href="#case-unknown" data-n="9" data-k="28" x="3480" y="2060"/></g>
 <g><title>n = 9, k = 29 · 原问题未定</title><use xlink:href="#case-unknown" data-n="9" data-k="29" x="3600" y="2060"/></g>
 <g><title>n = 9, k = 30 · 已有 AI 给出的可分性证明稿, 待核 · Libra (yingqi-z20)</title><desc>https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/%E8%AF%81%E6%98%8E%E7%9B%AE%E5%BD%95.md</desc><use xlink:href="#case-plus" data-n="9" data-k="30" x="3720" y="2060"/></g>
@@ -845,7 +845,7 @@
 <g><title>n = 10, k = 5 · 常规构造、直接细分或正六边形的偶数等分 · 经典构造 · polygon-dissection · Fedor Kuyanov</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/README.md</desc><use xlink:href="#case-standard" data-n="10" data-k="5" x="720" y="2180"/></g>
 <g><title>n = 10, k = 6 · 非平凡构造, 已有具体分割图 · polygon-dissection</title><desc>https://github.com/dtq1997/polygon-dissection/tree/main/decagon-6</desc><use xlink:href="#case-special" data-n="10" data-k="6" x="840" y="2180"/></g>
 <g><title>n = 10, k = 7 · 原问题未定</title><use xlink:href="#case-unknown" data-n="10" data-k="7" x="960" y="2180"/></g>
-<g><title>n = 10, k = 8 · 非平凡构造, 已有具体分割图 · 4454aa · kermanx · kermanx · polygon-dissection · Konstantin Knop</title><desc>https://github.com/4454aa/even-sided-regular-polygons-in-eight/tree/main/decagon</desc><use xlink:href="#case-special" data-n="10" data-k="8" x="1080" y="2180"/></g>
+<g><title>n = 10, k = 8 · 非平凡构造, 已有具体分割图 · 4454aa · kermanx · kermanx · polygon-dissection · Konstantin Knop</title><desc>https://github.com/4454aa/even-sided-regular-polygons-in-eight/tree/main/decagon https://github.com/dtq1997/polygon-dissection/issues/1#issuecomment-8169864375</desc><use xlink:href="#case-special" data-n="10" data-k="8" x="1080" y="2180"/></g>
 <g><title>n = 10, k = 9 · 原问题未定</title><use xlink:href="#case-unknown" data-n="10" data-k="9" x="1200" y="2180"/></g>
 <g><title>n = 10, k = 10 · 常规构造、直接细分或正六边形的偶数等分 · 经典构造 · polygon-dissection · Fedor Kuyanov</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/README.md</desc><use xlink:href="#case-standard" data-n="10" data-k="10" x="1320" y="2180"/></g>
 <g><title>n = 10, k = 11 · 原问题未定</title><use xlink:href="#case-unknown" data-n="10" data-k="11" x="1440" y="2180"/></g>
@@ -867,7 +867,7 @@
 <g><title>n = 10, k = 27 · 原问题未定</title><use xlink:href="#case-unknown" data-n="10" data-k="27" x="3360" y="2180"/></g>
 <g><title>n = 10, k = 28 · 原问题未定</title><use xlink:href="#case-unknown" data-n="10" data-k="28" x="3480" y="2180"/></g>
 <g><title>n = 10, k = 29 · 原问题未定</title><use xlink:href="#case-unknown" data-n="10" data-k="29" x="3600" y="2180"/></g>
-<g><title>n = 10, k = 30 · 常规构造、直接细分或正六边形的偶数等分 · 4454aa · polygon-dissection</title><desc>https://github.com/dtq1997/polygon-dissection/tree/main/triple-sides</desc><use xlink:href="#case-standard" data-n="10" data-k="30" x="3720" y="2180"/></g>
+<g><title>n = 10, k = 30 · 常规构造、直接细分或正六边形的偶数等分 · 4454aa · polygon-dissection · Konstantin Knop</title><desc>https://github.com/dtq1997/polygon-dissection/tree/main/triple-sides https://github.com/dtq1997/polygon-dissection/issues/3</desc><use xlink:href="#case-standard" data-n="10" data-k="30" x="3720" y="2180"/></g>
 <g><title>n = 11, k = 1 · 常规构造、直接细分或正六边形的偶数等分 · 经典构造</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/README.md</desc><use xlink:href="#case-standard" data-n="11" data-k="1" x="240" y="2300"/></g>
 <g><title>n = 11, k = 2 · 常规构造、直接细分或正六边形的偶数等分 · 经典构造 · polygon-dissection</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/README.md</desc><use xlink:href="#case-standard" data-n="11" data-k="2" x="360" y="2300"/></g>
 <g><title>n = 11, k = 3 · 已证不可分, 有形式化验证 · polygon-dissection</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/RegularPolygon/Three.lean</desc><use xlink:href="#case-no" data-n="11" data-k="3" x="480" y="2300"/></g>
@@ -1052,7 +1052,7 @@
 <g><title>n = 17, k = 2 · 常规构造、直接细分或正六边形的偶数等分 · 经典构造 · polygon-dissection</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/README.md</desc><use xlink:href="#case-standard" data-n="17" data-k="2" x="360" y="3020"/></g>
 <g><title>n = 17, k = 3 · 已证不可分, 有形式化验证 · polygon-dissection</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/RegularPolygon/Three.lean</desc><use xlink:href="#case-no" data-n="17" data-k="3" x="480" y="3020"/></g>
 <g><title>n = 17, k = 4 · 已有形式化存在性证明, 暂未收录具体分割图 · polygon-dissection</title><desc>https://github.com/dtq1997/polygon-dissection/blob/main/RegularPolygon/Four.lean</desc><use xlink:href="#case-proof" data-n="17" data-k="4" x="600" y="3020"/></g>
-<g><title>n = 17, k = 5 · 原问题未定</title><use xlink:href="#case-unknown" data-n="17" data-k="5" x="720" y="3020"/></g>
+<g><title>n = 17, k = 5 · 已有 AI 给出的不可分性证明稿, 待核 · Libra (yingqi-z20)</title><desc>https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/five/%E5%8D%81%E4%B8%83%E8%BE%B9%E5%BD%A2.md</desc><use xlink:href="#case-minus" data-n="17" data-k="5" x="720" y="3020"/></g>
 <g><title>n = 17, k = 6 · 原问题未定</title><use xlink:href="#case-unknown" data-n="17" data-k="6" x="840" y="3020"/></g>
 <g><title>n = 17, k = 7 · 原问题未定</title><use xlink:href="#case-unknown" data-n="17" data-k="7" x="960" y="3020"/></g>
 <g><title>n = 17, k = 8 · 原问题未定</title><use xlink:href="#case-unknown" data-n="17" data-k="8" x="1080" y="3020"/></g>

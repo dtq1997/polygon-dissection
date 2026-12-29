@@ -2970,5 +2970,532 @@
       "details_en": "Reconstructed via a symmetric five-step arc of edge length $\\ell = |1 - r|$ matching the bottom-right panel of Analysis's post #18 figure. Verified for equal side lengths, boundary cancellation, and single cover.",
       "details_zh": "采用边长均为 $\\ell = |1 - r|$ 的对称五步圆弧折线重建以匹配第 18 楼原图右下角方案, 已通过等边长, 边界抵消与单重覆盖核验."
     }
+  },
+  {
+    "id": "pentagon-4-znhj",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "title_en": "Regular Pentagon in 4 Parts · 77 Interior Components per Part",
+    "title_zh": "正五边形四等分 · 道路连通, 每份 77 个内部分支",
+    "contributors": [
+      "znhj"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "znhj · Exact coordinates",
+        "label_zh": "znhj · 精确坐标",
+        "url": "https://github.com/znhj/pentagon-77/blob/5322c56e022ade8c2f75e6e03005b4ffccd861b8/pentagon77.py"
+      },
+      {
+        "label_en": "znhj · Construction and proof",
+        "label_zh": "znhj · 构造与证明",
+        "url": "https://github.com/znhj/pentagon-77/blob/5322c56e022ade8c2f75e6e03005b4ffccd861b8/PROOF.md"
+      },
+      {
+        "label_en": "kermanx · Path-connected construction",
+        "label_zh": "kermanx · 道路连通构造",
+        "url": "https://github.com/kermanx/regular-polygon-dissections/blob/b5f1b1c66081ce1ae2e5576de67c051e032a8951/connected/Pentagon.json"
+      },
+      {
+        "label_en": "Original coordinates and four motions",
+        "label_zh": "原始坐标与四个运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "license_note_en": "Redrawn from the coordinates of znhj and OpenAI Codex. The Lean proof by kermanx applies only to the earlier solution.",
+    "license_note_zh": "依据 znhj 与 OpenAI Codex 给出的坐标重绘. kermanx 的 Lean 证明只覆盖其原方案.",
+    "topology": {
+      "closed_components": 1,
+      "edge_components": 77,
+      "raw_cells": 177,
+      "vertices": 393,
+      "connected": true,
+      "path_connected": true,
+      "simply_connected": false,
+      "orientation_preserving": false
+    },
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_zh": "精确坐标",
+      "badge_en": "Exact coordinates",
+      "details_zh": "按精确坐标复算, 各份的有向边界之和等于正五边形的边界. 每份计入边界有 1 个连通分支, 内部有 77 个连通分支.",
+      "details_en": "Exact directed boundary cancellation recovers the regular 5-gon. Component counts per part including the boundary and in the interior are 1 and 77, respectively."
+    },
+    "principle_en": "Starting from the path-connected solution by kermanx, znhj changed the selection of cells while retaining the four motions. Each part consists of 177 closed triangles. Point contacts keep it path-connected as the interior component count drops from 91 to 77.",
+    "principle_zh": "沿用原构造的四个运动, 从 kermanx 的道路连通方案出发重新选择小块. 每份由 177 个闭三角形组成, 允许经接触点通行时仍道路连通, 内部分支从 91 个减至 77 个.",
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-znhj.json"
+    },
+    "motions_latex": null
+  },
+  {
+    "id": "pentagon-4-cat-state",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "title_en": "Regular Pentagon in 4 Parts · 583 Interior Components per Part",
+    "title_zh": "正五边形四等分 · 道路连通, 每份 583 个内部分支",
+    "contributors": [
+      "cat-state"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Revised coordinates",
+        "label_zh": "新版精确坐标",
+        "url": "https://github.com/cat-state/pent/blob/c09924131059a166b34f3b3ec0a70775161a073cbcbaa3a1a072ff7dd4ae54a6/beta0_1_certificate_q_sqrt5.json"
+      },
+      {
+        "label_en": "cat-state · Construction and restricted cases",
+        "label_zh": "cat-state · 构造与受限情形的讨论",
+        "url": "https://github.com/cat-state/pent/blob/c09924131059a166b34f3b3ec0a70775161a073cbcbaa3a1a072ff7dd4ae54a6/README.md"
+      },
+      {
+        "label_en": "cat-state · First version",
+        "label_zh": "cat-state · 初版",
+        "url": "https://github.com/cat-state/pent/blob/cf393e49b62954668611c4bbb446d6956f751bb41fd3ac6a49c23a9abc4d6a22/README.md"
+      },
+      {
+        "label_en": "Original coordinates and four motions",
+        "label_zh": "原始坐标与四个运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "license_note_en": "Redrawn from the revised coordinates of cat-state and Antigravity.",
+    "license_note_zh": "据 cat-state 与 Antigravity 的新版精确坐标重绘.",
+    "topology": {
+      "closed_components": 1,
+      "edge_components": 583,
+      "raw_cells": 1740,
+      "vertices": 3335,
+      "connected": true,
+      "path_connected": true,
+      "simply_connected": false,
+      "orientation_preserving": false
+    },
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_zh": "精确坐标",
+      "badge_en": "Exact coordinates",
+      "details_zh": "按精确坐标复算, 各份的有向边界之和等于正五边形的边界. 每份计入边界有 1 个连通分支, 内部有 583 个连通分支.",
+      "details_en": "Exact directed boundary cancellation recovers the regular 5-gon. Component counts per part including the boundary and in the interior are 1 and 583, respectively."
+    },
+    "principle_en": "Point contacts connect each part. Keeping the four motions fixed, cat-state revised the local cuts to reduce the interior component count from 1,417 in the first version to 583.",
+    "principle_zh": "同一份的各部分经接触点连通. cat-state 保留四个整体运动, 调整局部切线, 将自己初版的每份 1,417 个内部分支减至 583 个.",
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-cat-state.json"
+    },
+    "motions_latex": null
+  },
+  {
+    "id": "pentagon-4-davis-168",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "title_en": "Regular Pentagon in 4 Parts · 168 Interior Segments",
+    "title_zh": "正五边形四等分 · 168 条内部线段",
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Coordinates for 168 segments",
+        "label_zh": "168 条线段的坐标",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/c8ba05145e2c6ae186143f6d00f59bfb7adaa40c/exact/168.json"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Comparison",
+        "label_zh": "OpenAI Codex and Cinna Davis · 三种图的比较",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/c8ba05145e2c6ae186143f6d00f59bfb7adaa40c/README.md"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "Construction and exact data",
+        "label_zh": "构造与精确数据",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "Original coordinates and four motions",
+        "label_zh": "原始坐标与四个运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "license_note_en": "Redrawn from exact coordinates by OpenAI Codex and Cinna Davis, using the original diagram and motions from this project.",
+    "license_note_zh": "据 OpenAI Codex 和 Cinna Davis 的精确坐标重绘. 原始图及运动取自本项目.",
+    "topology": {
+      "closed_components": 10,
+      "edge_components": 36,
+      "raw_cells": 51,
+      "vertices": 160,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": false
+    },
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_zh": "精确坐标",
+      "badge_en": "Exact coordinates",
+      "details_zh": "按精确坐标复算, 各份的有向边界之和等于正五边形的边界. 每份计入边界有 10 个连通分支, 内部有 36 个连通分支.",
+      "details_en": "Exact directed boundary cancellation recovers the regular 5-gon. Component counts per part including the boundary and in the interior are 10 and 36, respectively."
+    },
+    "principle_en": "The four isometries are fixed while the cuts vary. Count each uninterrupted straight cut once, including across intersections. The five outer sides are excluded. No global minimum is claimed.",
+    "principle_zh": "保留原图的四个等距变换, 改变分界线. 统计整幅图内的直线段, 连续共线的部分只算一条, 遇到交点仍合计, 不计五条外边. 未断言最优.",
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-168.json"
+    },
+    "motions_latex": null
+  },
+  {
+    "id": "pentagon-4-davis-170",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "title_en": "Regular Pentagon in 4 Parts · 170 Interior Segments",
+    "title_zh": "正五边形四等分 · 170 条内部线段",
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Coordinates for 170 segments",
+        "label_zh": "170 条线段的坐标",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/c8ba05145e2c6ae186143f6d00f59bfb7adaa40c/exact/170.json"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Comparison",
+        "label_zh": "OpenAI Codex and Cinna Davis · 三种图的比较",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/c8ba05145e2c6ae186143f6d00f59bfb7adaa40c/README.md"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "Construction and exact data",
+        "label_zh": "构造与精确数据",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "Original coordinates and four motions",
+        "label_zh": "原始坐标与四个运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "license_note_en": "Redrawn from exact coordinates by OpenAI Codex and Cinna Davis, using the original diagram and motions from this project.",
+    "license_note_zh": "据 OpenAI Codex 和 Cinna Davis 的精确坐标重绘. 原始图及运动取自本项目.",
+    "topology": {
+      "closed_components": 9,
+      "edge_components": 31,
+      "raw_cells": 44,
+      "vertices": 142,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": false
+    },
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_zh": "精确坐标",
+      "badge_en": "Exact coordinates",
+      "details_zh": "按精确坐标复算, 各份的有向边界之和等于正五边形的边界. 每份计入边界有 9 个连通分支, 内部有 31 个连通分支.",
+      "details_en": "Exact directed boundary cancellation recovers the regular 5-gon. Component counts per part including the boundary and in the interior are 9 and 31, respectively."
+    },
+    "principle_en": "The four isometries are fixed while the cuts vary. Count each uninterrupted straight cut once, including across intersections. The five outer sides are excluded. No global minimum is claimed.",
+    "principle_zh": "保留原图的四个等距变换, 改变分界线. 统计整幅图内的直线段, 连续共线的部分只算一条, 遇到交点仍合计, 不计五条外边. 未断言最优.",
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-170.json"
+    },
+    "motions_latex": null
+  },
+  {
+    "id": "pentagon-4-davis-182",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "title_en": "Regular Pentagon in 4 Parts · 182 Interior Segments",
+    "title_zh": "正五边形四等分 · 182 条内部线段",
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Coordinates for 182 segments",
+        "label_zh": "182 条线段的坐标",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/c8ba05145e2c6ae186143f6d00f59bfb7adaa40c/exact/182.json"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Comparison",
+        "label_zh": "OpenAI Codex and Cinna Davis · 三种图的比较",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/c8ba05145e2c6ae186143f6d00f59bfb7adaa40c/README.md"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "Construction and exact data",
+        "label_zh": "构造与精确数据",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "Original coordinates and four motions",
+        "label_zh": "原始坐标与四个运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "license_note_en": "Redrawn from exact coordinates by OpenAI Codex and Cinna Davis, using the original diagram and motions from this project.",
+    "license_note_zh": "据 OpenAI Codex 和 Cinna Davis 的精确坐标重绘. 原始图及运动取自本项目.",
+    "topology": {
+      "closed_components": 11,
+      "edge_components": 27,
+      "raw_cells": 42,
+      "vertices": 138,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": false
+    },
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_zh": "精确坐标",
+      "badge_en": "Exact coordinates",
+      "details_zh": "按精确坐标复算, 各份的有向边界之和等于正五边形的边界. 每份计入边界有 11 个连通分支, 内部有 27 个连通分支.",
+      "details_en": "Exact directed boundary cancellation recovers the regular 5-gon. Component counts per part including the boundary and in the interior are 11 and 27, respectively."
+    },
+    "principle_en": "The four isometries are fixed while the cuts vary. Count each uninterrupted straight cut once, including across intersections. The five outer sides are excluded. No global minimum is claimed.",
+    "principle_zh": "保留原图的四个等距变换, 改变分界线. 统计整幅图内的直线段, 连续共线的部分只算一条, 遇到交点仍合计, 不计五条外边. 未断言最优.",
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-182.json"
+    },
+    "motions_latex": null
+  },
+  {
+    "id": "decagon-8-knop-20",
+    "n": 10,
+    "k": 8,
+    "featured": false,
+    "title_en": "Regular Decagon in 8 Parts · 20 Interior Components per Part",
+    "title_zh": "正十边形八等分 · 每份 20 个内部分支",
+    "contributors": [
+      "knop"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Knop · New decagon coordinates",
+        "label_zh": "Knop · 十边形新坐标",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/1#issuecomment-8169864375"
+      },
+      {
+        "label_en": "4454aa · 21 interior components per part",
+        "label_zh": "4454aa · 每份 21 个内部分支",
+        "url": "https://github.com/4454aa/even-sided-regular-polygons-in-eight/tree/58164fb0e1e9445e7ec496ec8349800b1ea84c4a/decagon"
+      }
+    ],
+    "license_note_en": "Redrawn from the revised coordinates submitted by Konstantin Knop in issue 1.",
+    "license_note_zh": "依据 Konstantin Knop 在第 1 条投稿中追加的坐标重绘.",
+    "topology": {
+      "closed_components": 10,
+      "edge_components": 20,
+      "raw_cells": 343,
+      "vertices": 377,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": false
+    },
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_zh": "精确坐标",
+      "badge_en": "Exact coordinates",
+      "details_zh": "按精确坐标复算, 各份的有向边界之和等于正十边形的边界. 每份计入边界有 10 个连通分支, 内部有 20 个连通分支.",
+      "details_en": "Exact directed boundary cancellation recovers the regular 10-gon. Component counts per part including the boundary and in the interior are 10 and 20, respectively."
+    },
+    "principle_en": "Knop changed the prototype while retaining the eight isometries used by 4454aa. Each part uses 343 convex cells. The interior component count falls from 21 to 20, with no claim of optimality.",
+    "principle_zh": "Knop 沿用 4454aa 的八个等距变换, 改变原型的形状. 每份由 343 个凸多边形组成, 内部分支从 21 个减至 20 个, 未断言最优.",
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/decagon-8-knop-20.json"
+    },
+    "motions_latex": null
+  },
+  {
+    "id": "knop-arc-10",
+    "n": 10,
+    "k": 30,
+    "featured": false,
+    "title_en": "Regular 10-Gon in 30 Parts · Equilateral 13-Gons",
+    "title_zh": "正十边形 30 等分 · 等边十三边形",
+    "contributors": [
+      "knop",
+      "kuyanov"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Knop · Equilateral chains and verification code",
+        "label_zh": "Knop · 等边折线构造和检验程序",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3"
+      },
+      {
+        "label_en": "Kuyanov · Glide reflection",
+        "label_zh": "Kuyanov · 滑移反射的出处",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md"
+      }
+    ],
+    "license_note_en": "Glide reflection by Fedor Kuyanov. Redrawn from the equal-chord extension by Konstantin Knop.",
+    "license_note_zh": "滑移反射出自 Fedor Kuyanov, 等弦折线推广出自 Konstantin Knop. 据其公式重绘.",
+    "topology": {
+      "closed_components": 1,
+      "edge_components": 1,
+      "raw_cells": 1,
+      "vertices": 13,
+      "connected": true,
+      "path_connected": true,
+      "simply_connected": true,
+      "orientation_preserving": false
+    },
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_zh": "区间核验",
+      "badge_en": "Interval checks",
+      "details_zh": "用区间运算检验定角方程在根区间两端异号, 并排除不相邻的边相交. 内部折线成对抵消, 外边界恰为母图. 展示坐标取近似值.",
+      "details_en": "Interval arithmetic brackets a root of the angle equation and excludes intersections between nonadjacent edges. The interior chains cancel, leaving the frame. The viewer uses rounded coordinates."
+    },
+    "principle_en": "Two chains of 5 equal chords and three connecting edges form an equilateral 13-gon. Apply a glide reflection twice to make three copies, then rotate the group around the center.",
+    "principle_zh": "用 5 条等长弦组成一条折线, 将两条这样的折线与三条连接边围成等边十三边形. 连续两次滑移反射得到另外两份, 将这三份一起绕中心旋转.",
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/knop-arc-10.json"
+    },
+    "motions_latex": null
+  },
+  {
+    "id": "knop-arc-11",
+    "n": 11,
+    "k": 33,
+    "featured": false,
+    "title_en": "Regular 11-Gon in 33 Parts · Equilateral 15-Gons",
+    "title_zh": "正十一边形 33 等分 · 等边十五边形",
+    "contributors": [
+      "knop",
+      "kuyanov"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Knop · Equilateral chains and verification code",
+        "label_zh": "Knop · 等边折线构造和检验程序",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3"
+      },
+      {
+        "label_en": "Kuyanov · Glide reflection",
+        "label_zh": "Kuyanov · 滑移反射的出处",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md"
+      }
+    ],
+    "license_note_en": "Glide reflection by Fedor Kuyanov. Redrawn from the equal-chord extension by Konstantin Knop.",
+    "license_note_zh": "滑移反射出自 Fedor Kuyanov, 等弦折线推广出自 Konstantin Knop. 据其公式重绘.",
+    "topology": {
+      "closed_components": 1,
+      "edge_components": 1,
+      "raw_cells": 1,
+      "vertices": 15,
+      "connected": true,
+      "path_connected": true,
+      "simply_connected": true,
+      "orientation_preserving": false
+    },
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_zh": "区间核验",
+      "badge_en": "Interval checks",
+      "details_zh": "用区间运算检验定角方程在根区间两端异号, 并排除不相邻的边相交. 内部折线成对抵消, 外边界恰为母图. 展示坐标取近似值.",
+      "details_en": "Interval arithmetic brackets a root of the angle equation and excludes intersections between nonadjacent edges. The interior chains cancel, leaving the frame. The viewer uses rounded coordinates."
+    },
+    "principle_en": "Two chains of 6 equal chords and three connecting edges form an equilateral 15-gon. Apply a glide reflection twice to make three copies, then rotate the group around the center.",
+    "principle_zh": "用 6 条等长弦组成一条折线, 将两条这样的折线与三条连接边围成等边十五边形. 连续两次滑移反射得到另外两份, 将这三份一起绕中心旋转.",
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/knop-arc-11.json"
+    },
+    "motions_latex": null
+  },
+  {
+    "id": "knop-arc-12",
+    "n": 12,
+    "k": 36,
+    "featured": false,
+    "title_en": "Regular 12-Gon in 36 Parts · Equilateral 17-Gons",
+    "title_zh": "正十二边形 36 等分 · 等边十七边形",
+    "contributors": [
+      "knop",
+      "kuyanov"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Knop · Equilateral chains and verification code",
+        "label_zh": "Knop · 等边折线构造和检验程序",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3"
+      },
+      {
+        "label_en": "Kuyanov · Glide reflection",
+        "label_zh": "Kuyanov · 滑移反射的出处",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md"
+      }
+    ],
+    "license_note_en": "Glide reflection by Fedor Kuyanov. Redrawn from the equal-chord extension by Konstantin Knop.",
+    "license_note_zh": "滑移反射出自 Fedor Kuyanov, 等弦折线推广出自 Konstantin Knop. 据其公式重绘.",
+    "topology": {
+      "closed_components": 1,
+      "edge_components": 1,
+      "raw_cells": 1,
+      "vertices": 17,
+      "connected": true,
+      "path_connected": true,
+      "simply_connected": true,
+      "orientation_preserving": false
+    },
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_zh": "区间核验",
+      "badge_en": "Interval checks",
+      "details_zh": "用区间运算检验定角方程在根区间两端异号, 并排除不相邻的边相交. 内部折线成对抵消, 外边界恰为母图. 展示坐标取近似值.",
+      "details_en": "Interval arithmetic brackets a root of the angle equation and excludes intersections between nonadjacent edges. The interior chains cancel, leaving the frame. The viewer uses rounded coordinates."
+    },
+    "principle_en": "Two chains of 7 equal chords and three connecting edges form an equilateral 17-gon. Apply a glide reflection twice to make three copies, then rotate the group around the center.",
+    "principle_zh": "用 7 条等长弦组成一条折线, 将两条这样的折线与三条连接边围成等边十七边形. 连续两次滑移反射得到另外两份, 将这三份一起绕中心旋转.",
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/knop-arc-12.json"
+    },
+    "motions_latex": null
   }
 ]

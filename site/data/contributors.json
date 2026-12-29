@@ -435,13 +435,18 @@
       "generalization",
       "independent_discovery"
     ],
-    "summary_en": "The yingqi-z20 project published exact coordinates for (10,14) and (12,14), 28 existence arguments, infinite families and asymptotic bounds. For five parts it published a Lean 4 impossibility proof for the heptagon and computer-assisted proof drafts for the 11-gon and 13-gon.",
-    "summary_zh": "yingqi-z20 项目公开了 (10,14) 和 (12,14) 的精确坐标, 28 项存在性论证, 多个无穷族与渐近界. 关于五等分, 项目给出了正七边形不可分的 Lean 4 证明及正十一和十三边形不可分的计算机辅助证明稿.",
+    "summary_en": "The yingqi-z20 project published exact coordinates for (10,14) and (12,14), 28 existence arguments, infinite families and asymptotic bounds. For five parts it published a Lean 4 impossibility proof for the heptagon and computer-assisted proof drafts for the 11-gon and 13-gon. The project also released a draft obstruction for the 17-gon and still lists that case as open.",
+    "summary_zh": "yingqi-z20 项目公开了 (10,14) 和 (12,14) 的精确坐标, 28 项存在性论证, 多个无穷族与渐近界. 关于五等分, 项目给出了正七边形不可分的 Lean 4 证明及正十一和十三边形不可分的计算机辅助证明稿. 另公开正十七边形五等分的反证初稿, 作者仍列为未解.",
     "links": [
       {
         "label_en": "congruent-polygon-dissections (GitHub)",
         "label_zh": "congruent-polygon-dissections (GitHub)",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections"
+      },
+      {
+        "label_en": "Libra · 17-gon draft",
+        "label_zh": "Libra · 十七边形反证初稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/five/%E5%8D%81%E4%B8%83%E8%BE%B9%E5%BD%A2.md"
       }
     ],
     "short_en": "Libra (yingqi-z20)",
@@ -626,8 +631,8 @@
     "roles": [
       "construction"
     ],
-    "summary_en": "Contributed exact coordinates for a regular decagon in $8$ congruent parts with $54$ interior components per part (GitHub Issue #1), and shared a variation on Kuyanov’s pentagon-in-4 dissection together with an independent octagon-in-12 construction in the December 2026 Facebook discussion.",
-    "summary_zh": "提交了正十边形八等分的精确坐标 (每份 54 个内部分支, GitHub Issue #1), 并在 2026 年 12 月的 Facebook 讨论中分享了正五边形四等分的变体构造以及独立的正八边形十二等分方案.",
+    "summary_en": "Contributed exact coordinates for a regular decagon in $8$ congruent parts with 54 and later 20 interior components per part (GitHub Issue #1), and shared a variation on Kuyanov’s pentagon-in-4 dissection together with an independent octagon-in-12 construction in the December 2026 Facebook discussion. Also constructed $3n$ congruent equilateral polygons in a regular $n$-gon for 60 individually checked values of $n$.",
+    "summary_zh": "提交了正十边形八等分的精确坐标 (每份先后为 54 和 20 个内部分支, GitHub Issue #1), 并在 2026 年 12 月的 Facebook 讨论中分享了正五边形四等分的变体构造以及独立的正八边形十二等分方案. 另给出正 $n$ 边形分成 $3n$ 个全等等边多边形的构造, 已逐例检验 60 个边数.",
     "links": [
       {
         "label_en": "Knop’s exact data",
@@ -648,9 +653,102 @@
         "label_en": "Method note on octagon-12",
         "label_zh": "正八边形十二等分方法说明",
         "url": "https://www.facebook.com/61567921075211/posts/something-truly-wonderful-happened-this-christmas-eve-some-new-geometric-constru/122205450134597369/?comment_id=2453027158836504&reply_comment_id=1522258593120280"
+      },
+      {
+        "label_en": "Knop · New decagon coordinates",
+        "label_zh": "Knop · 十边形新坐标",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/1#issuecomment-8169864375"
+      },
+      {
+        "label_en": "Knop · Equilateral chains and verification code",
+        "label_zh": "Knop · 等边折线构造和检验程序",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3"
       }
     ],
     "short_en": "Konstantin Knop",
     "short_zh": "Konstantin Knop"
+  },
+  {
+    "id": "znhj",
+    "name_en": "znhj",
+    "name_zh": "znhj",
+    "handle": "znhj",
+    "period": "Dec 2026",
+    "roles": [
+      "construction"
+    ],
+    "summary_en": "Starting from the path-connected pentagon dissection by kermanx, znhj reduced the number of interior components per part from 91 to 77.",
+    "summary_zh": "从 kermanx 的正五边形道路连通四等分出发, 将每份的内部分支数从 91 减到 77.",
+    "links": [
+      {
+        "label_en": "znhj · Construction and proof",
+        "label_zh": "znhj · 构造与证明",
+        "url": "https://github.com/znhj/pentagon-77/blob/5322c56e022ade8c2f75e6e03005b4ffccd861b8/PROOF.md"
+      },
+      {
+        "label_en": "kermanx · Path-connected construction",
+        "label_zh": "kermanx · 道路连通构造",
+        "url": "https://github.com/kermanx/regular-polygon-dissections/blob/b5f1b1c66081ce1ae2e5576de67c051e032a8951/connected/Pentagon.json"
+      }
+    ],
+    "short_en": "znhj",
+    "short_zh": "znhj"
+  },
+  {
+    "id": "cat-state",
+    "name_en": "cat-state",
+    "name_zh": "cat-state",
+    "handle": "cat-state",
+    "period": "Dec 2026",
+    "roles": [
+      "construction"
+    ],
+    "summary_en": "Constructed a path-connected four-part dissection of the regular pentagon and reduced the interior component count per part from 1,417 in the first version to 583.",
+    "summary_zh": "给出正五边形的道路连通四等分, 将自己初版的每份 1,417 个内部分支减至 583 个.",
+    "links": [
+      {
+        "label_en": "cat-state · Construction and restricted cases",
+        "label_zh": "cat-state · 构造与受限情形的讨论",
+        "url": "https://github.com/cat-state/pent/blob/c09924131059a166b34f3b3ec0a70775161a073cbcbaa3a1a072ff7dd4ae54a6/README.md"
+      },
+      {
+        "label_en": "cat-state · First version",
+        "label_zh": "cat-state · 初版",
+        "url": "https://github.com/cat-state/pent/blob/cf393e49b62954668611c4bbb446d6956f751bb41fd3ac6a49c23a9abc4d6a22/README.md"
+      }
+    ],
+    "short_en": "cat-state",
+    "short_zh": "cat-state"
+  },
+  {
+    "id": "cinna-davis",
+    "name_en": "OpenAI Codex and Cinna Davis",
+    "name_zh": "OpenAI Codex and Cinna Davis",
+    "handle": "1337isnot1337",
+    "period": "Dec 2026",
+    "roles": [
+      "construction"
+    ],
+    "summary_en": "Compared the number of interior line segments and the components of each part for different pentagon dissections with the same four isometries.",
+    "summary_zh": "沿用正五边形四等分的四个等距变换, 比较不同方案所需的内部直线段数和每份的连通分支数.",
+    "links": [
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "Construction and exact data",
+        "label_zh": "构造与精确数据",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Comparison",
+        "label_zh": "OpenAI Codex and Cinna Davis · 三种图的比较",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/c8ba05145e2c6ae186143f6d00f59bfb7adaa40c/README.md"
+      }
+    ],
+    "short_en": "OpenAI Codex and Cinna Davis",
+    "short_zh": "OpenAI Codex and Cinna Davis"
   }
 ]

@@ -1422,5 +1422,292 @@
         "note_zh": "与常规菱形剖分范围 $mb$ 一致, 并将每份的连通分支数上界明确控制在 2 以内."
       }
     ]
+  },
+  {
+    "id": "fam-knop-equilateral-3n",
+    "category": "constructive",
+    "tier": "exact_symbolic",
+    "name_en": "Knop · Equilateral tiles in 60 regular polygons",
+    "name_zh": "Knop · 60 种正多边形的等边分块",
+    "statement_en": "For each listed $n$, the regular $n$-gon admits $3n$ congruent copies of a simple equilateral polygon. Only the 60 checked values are included.",
+    "statement_zh": "对所列的每个 $n$, 正 $n$ 边形可以分成 $3n$ 个全等的等边简单多边形. 仅收录逐例检验的 60 个边数.",
+    "scope_en": "$n=5,\\ 7\\le n\\le 63\\ \\text{or}\\ n\\in\\{80,100\\},\\ k=3n$",
+    "scope_zh": "$n=5$, $7\\le n\\le 63$ 或 $n\\in\\{80,100\\}$, $k=3n$",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          5,
+          15
+        ],
+        [
+          7,
+          21
+        ],
+        [
+          8,
+          24
+        ],
+        [
+          9,
+          27
+        ],
+        [
+          10,
+          30
+        ],
+        [
+          11,
+          33
+        ],
+        [
+          12,
+          36
+        ],
+        [
+          13,
+          39
+        ],
+        [
+          14,
+          42
+        ],
+        [
+          15,
+          45
+        ],
+        [
+          16,
+          48
+        ],
+        [
+          17,
+          51
+        ],
+        [
+          18,
+          54
+        ],
+        [
+          19,
+          57
+        ],
+        [
+          20,
+          60
+        ],
+        [
+          21,
+          63
+        ],
+        [
+          22,
+          66
+        ],
+        [
+          23,
+          69
+        ],
+        [
+          24,
+          72
+        ],
+        [
+          25,
+          75
+        ],
+        [
+          26,
+          78
+        ],
+        [
+          27,
+          81
+        ],
+        [
+          28,
+          84
+        ],
+        [
+          29,
+          87
+        ],
+        [
+          30,
+          90
+        ],
+        [
+          31,
+          93
+        ],
+        [
+          32,
+          96
+        ],
+        [
+          33,
+          99
+        ],
+        [
+          34,
+          102
+        ],
+        [
+          35,
+          105
+        ],
+        [
+          36,
+          108
+        ],
+        [
+          37,
+          111
+        ],
+        [
+          38,
+          114
+        ],
+        [
+          39,
+          117
+        ],
+        [
+          40,
+          120
+        ],
+        [
+          41,
+          123
+        ],
+        [
+          42,
+          126
+        ],
+        [
+          43,
+          129
+        ],
+        [
+          44,
+          132
+        ],
+        [
+          45,
+          135
+        ],
+        [
+          46,
+          138
+        ],
+        [
+          47,
+          141
+        ],
+        [
+          48,
+          144
+        ],
+        [
+          49,
+          147
+        ],
+        [
+          50,
+          150
+        ],
+        [
+          51,
+          153
+        ],
+        [
+          52,
+          156
+        ],
+        [
+          53,
+          159
+        ],
+        [
+          54,
+          162
+        ],
+        [
+          55,
+          165
+        ],
+        [
+          56,
+          168
+        ],
+        [
+          57,
+          171
+        ],
+        [
+          58,
+          174
+        ],
+        [
+          59,
+          177
+        ],
+        [
+          60,
+          180
+        ],
+        [
+          61,
+          183
+        ],
+        [
+          62,
+          186
+        ],
+        [
+          63,
+          189
+        ],
+        [
+          80,
+          240
+        ],
+        [
+          100,
+          300
+        ]
+      ]
+    },
+    "method_en": "Knop uses a chain of equal chords with Kuyanov’s glide reflection. Three placements rotate around the center. The boundary chains cancel in pairs. Interval checks isolate the angle and exclude self-intersections for each listed case. Equivalence with the general construction mentioned by Analysis remains unconfirmed.",
+    "method_zh": "Knop 取一段圆弧上的等长弦组成折线, 沿用 Kuyanov 的滑移反射, 将三份一起绕中心旋转. 共用折线逐对抵消. 各例用区间运算确定角度范围并排除自交. 与 Analysis 提到的一般构造是否等价仍待比较.",
+    "complexity_en": "For $n=10,11,12$ each tile has 13, 15 and 17 sides respectively.",
+    "complexity_zh": "当 $n=10,11,12$ 时, 每份依次有 13, 15, 17 条边.",
+    "connected": true,
+    "simply_connected": true,
+    "orientation_preserving": false,
+    "contributors": [
+      "knop",
+      "kuyanov"
+    ],
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Knop · Equilateral chains and verification code",
+        "label_zh": "Knop · 等边折线构造和检验程序",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3"
+      },
+      {
+        "label_en": "Kuyanov · Glide reflection",
+        "label_zh": "Kuyanov · 滑移反射的出处",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md"
+      },
+      {
+        "label_en": "Analysis · Chaoli post 18",
+        "label_zh": "Analysis · 超理第 18 楼",
+        "url": "https://chaoli.club/index.php/12478/0#p104950"
+      }
+    ],
+    "parametric_generator": null,
+    "relations": []
   }
 ]

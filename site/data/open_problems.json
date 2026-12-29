@@ -98,8 +98,8 @@
       "title_zh": "连通与单连通分割",
       "statement_en": "For which $(n, k)$ does a non-elementary dissection exist in which every part is path-connected, interior-connected, or simply connected? In particular, Patrakeev's 2017 question remains open: can an equilateral triangle be dissected into $5$ congruent connected open sets?",
       "statement_zh": "对哪些 $(n, k)$ 存在每份道路连通, 内部连通或单连通的非平凡分割? 特别地, Patrakeev 在 2017 年提出的问题仍未解决: 正三角形能否划分为 5 个全等的连通开集?",
-      "known_en": "Path-connected constructions are known for $(5, 4)$, $(10, 8)$, and $(12, 16)$, and simply connected non-elementary tilings exist for $(6, ts^2)$ and Kuyanov's odd-glide families. No connected interior-disjoint dissection of the triangle into $5$ parts is known.",
-      "known_zh": "已知 $(5, 4), (10, 8), (12, 16)$ 存在道路连通构造, $(6, ts^2)$ 与 Kuyanov 奇数滑移反射族存在单连通非平凡铺砌, 但正三角形的 5 个连通开集分割仍未知.",
+      "known_en": "Path-connected constructions are known for $(5, 4)$, $(10, 8)$, and $(12, 16)$, and simply connected non-elementary tilings exist for $(6, ts^2)$ and Kuyanov's odd-glide families. No connected interior-disjoint dissection of the triangle into $5$ parts is known. In the pentagon dissection by znhj each part is path-connected through point contacts and has 77 interior components. The arguments by cat-state for mirror-paired placements and for convex tiles await review. The general question of connected interiors remains open.",
+      "known_zh": "已知 $(5, 4), (10, 8), (12, 16)$ 存在道路连通构造, $(6, ts^2)$ 与 Kuyanov 奇数滑移反射族存在单连通非平凡铺砌, 但正三角形的 5 个连通开集分割仍未知. 正五边形四等分中, znhj 的方案每份可经接触点连通, 去掉边界后仍有 77 个分支. cat-state 讨论了镜像配对和凸多边形两种限制, 相关论证待核. 一般的内部连通情形仍未决.",
       "related_cells": [
         [
           3,
@@ -129,8 +129,8 @@
       "title_zh": "小份数的分类",
       "statement_en": "Which regular $n$-gons admit dissections into $k = 5$, $6$, or $7$ congruent parts? Beyond $n = 3$, can any odd $n$ not divisible by $5$ be dissected into $5$ parts? Can a regular pentagon be divided into $6$ parts, or an equilateral triangle into $7$?",
       "statement_zh": "哪些正 $n$ 边形能作 5 等分, 6 等分或 7 等分? 除 $n = 3$ 外, 是否存在不被 5 整除的奇数边正多边形能五等分? 正五边形能否六等分, 正三角形能否七等分?",
-      "known_en": "Trisection ($k = 3$) is completely classified, and $k = 4$ is possible for all $n \\geqslant 3$. For $k = 5$, $(3, 5)$ and $(6, 5)$ are known. Libra published a Lean 4 proof excluding $(7,5)$ and computer-assisted proof drafts excluding $(11,5)$ and $(13,5)$.",
-      "known_zh": "三等分已完全分类, 四等分对一切 $n \\geqslant 3$ 均成立. 五等分已知 $(3, 5)$ 与 $(6, 5)$. Libra 公开了 $(7,5)$ 不可分的 Lean 4 证明及 $(11,5)$ 和 $(13,5)$ 不可分的计算机辅助证明稿.",
+      "known_en": "Trisection ($k = 3$) is completely classified, and $k = 4$ is possible for all $n \\geqslant 3$. For $k = 5$, $(3, 5)$ and $(6, 5)$ are known. Libra published a Lean 4 proof excluding $(7,5)$ and computer-assisted proof drafts excluding $(11,5)$ and $(13,5)$. There is also a draft for $(17,5)$, which the author still lists as open.",
+      "known_zh": "三等分已完全分类, 四等分对一切 $n \\geqslant 3$ 均成立. 五等分已知 $(3, 5)$ 与 $(6, 5)$. Libra 公开了 $(7,5)$ 不可分的 Lean 4 证明及 $(11,5)$ 和 $(13,5)$ 不可分的计算机辅助证明稿. $(17,5)$ 已有反证初稿, 作者仍列为未解.",
       "related_cells": [
         [
           3,
@@ -158,6 +158,10 @@
         ],
         [
           13,
+          5
+        ],
+        [
+          17,
           5
         ]
       ]
