@@ -27,3 +27,7 @@ globs = ["Palomar.**"]
 name = "RegularDissection"
 globs = ["RegularDissection.**"]
 allowNonModules = true
+
+[[lean_lib]]
+name = "EvenAngles"
+allowNonModules = true
