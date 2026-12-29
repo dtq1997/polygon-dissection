@@ -467,6 +467,7 @@ function formatCutoffDate(iso, lang) {
 function updateChrome() {
   document.getElementById("brand-title").textContent = t("brandTitle");
   const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+  setTxt("nav-participate", state.lang === "zh" ? "参与研究" : "Participate");
   setTxt("nav-overview", t("nav.overview"));
   setTxt("nav-table", t("nav.table"));
   setTxt("nav-constructions", t("nav.constructions"));
@@ -510,7 +511,7 @@ function updateChrome() {
 function parseHash() {
   const raw = (window.location.hash || "#/overview").replace(/^#\/?/, "");
   const [routePart, queryPart] = raw.split("?");
-  const validRoutes = ["overview", "table", "constructions", "families", "theorems", "open-problems", "contributors"];
+  const validRoutes = ["overview", "table", "constructions", "families", "theorems", "open-problems", "contributors", "participate"];
   state.route = validRoutes.includes(routePart) ? routePart : "overview";
   const q = new URLSearchParams(queryPart || "");
   const qLang = q.get("lang");
@@ -875,6 +876,7 @@ function renderOverview(root, opts = {}) {
     <section class="atlas-section" id="open-problems-section">
       <div class="section-head-row compact-head">
         <h2 class="section-title">${escapeHtml(t("overview.frontierHeading"))}</h2>
+        <a class="quiet-link" href="#/participate?lang=${state.lang}">${state.lang === "zh" ? "参与研究" : "Participate"} →</a>
       </div>
       <ol class="frontier-grid-list">
         ${allOpenProblems
@@ -1753,6 +1755,7 @@ function renderMatrixSection(container) {
         </div>
         <span class="inspector-status-pill"><span class="legend-swatch cell-${cell.status}" aria-hidden="true"></span><span>${escapeHtml(statusLabel(cell.status))}</span></span>
       </div>
+      <a class="join-cell" href="#/participate?lang=${state.lang}&amp;n=${n}&amp;k=${k}">${zh ? "参与这题或查看社区进展" : "Work on this case or view community updates"} →</a>
       ${blocks.join("")}
     `;
 
@@ -3203,12 +3206,41 @@ function renderContributorsView(root) {
    App Bootstrap
    ========================================================================== */
 
+// Load community tools only on request. A failure here must not take the atlas offline.
+let leaveParticipation, renderParticipation;
+async function openParticipation(root) {
+  const slot = document.createElement("div");
+  const zh = state.lang === "zh";
+  slot.textContent = zh ? "正在读取参与说明…" : "Loading participation options…";
+  if (!renderParticipation) root.replaceChildren(slot);
+  try {
+    if (!renderParticipation) {
+      const module = await import("./participate.js");
+      if (!slot.isConnected) return;
+      renderParticipation = module.renderParticipation;
+    }
+    leaveParticipation = renderParticipation(root, state.lang, (n, k) =>
+      statusLabel(state.engine.classifyCell(n, k).status));
+  } catch (error) {
+    if (state.route !== "participate") return;
+    console.error(error);
+    const guide = document.createElement("a");
+    guide.href = "assets/participate.txt";
+    guide.textContent = zh ? "暂时无法加载, 打开参与说明" : "Unable to load. Read the participation guide.";
+    root.replaceChildren(guide);
+  }
+}
 function renderCurrentView() {
+  leaveParticipation?.();
+  leaveParticipation = null;
   cleanupViewer();
   updateChrome();
   const root = document.getElementById("app");
   if (!state.engine) return;
   switch (state.route) {
+    case "participate":
+      openParticipation(root);
+      break;
     case "table":
       renderOverview(root, { scrollToMatrix: true });
       break;
