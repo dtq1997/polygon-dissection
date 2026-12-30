@@ -38,6 +38,10 @@
 2. [正十二边形的九等分](dodecagon/README.zh-CN.md).
 3. [正八边形的六等分](octagon/README.zh-CN.md).
 
+## 猜想
+
+对 $k \geqslant 5$, 正 $n$ 边形能被 $k$ 等分当且仅当 $\gcd(n,k!) > 1$.
+
 ## 参考文献
 
 1. M. Laczkovich, *Equidecomposability and discrepancy; a solution of Tarski's circle-squaring problem*, Journal für die reine und angewandte Mathematik 404, 1990, 77–117. [DOI](https://doi.org/10.1515/crll.1990.404.77)

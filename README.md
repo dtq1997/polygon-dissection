@@ -38,6 +38,10 @@ This repository also provides explicit constructions for:
 2. [Dividing a regular dodecagon into nine congruent parts](dodecagon/README.md).
 3. [Dividing a regular octagon into six congruent parts](octagon/README.md).
 
+## Conjecture
+
+For $k \geqslant 5$, a regular $n$-gon can be dissected into $k$ congruent parts if and only if $\gcd(n,k!) > 1$.
+
 ## References
 
 1. M. Laczkovich, *Equidecomposability and discrepancy; a solution of Tarski's circle-squaring problem*, Journal für die reine und angewandte Mathematik 404, 1990, 77–117. [DOI](https://doi.org/10.1515/crll.1990.404.77)
