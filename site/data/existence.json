@@ -1214,17 +1214,37 @@
       {
         "label_en": "AI reference",
         "label_zh": "AI 参考说明",
-        "url": "https://github.com/dtq1997/polygon-dissection/blob/95f64a0cef43db1332088c23d01538104d2f10ab/proofs/pentagon-six-AI.md"
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/7415f99f85f68fb9a48e7b130dd7cbd6db3653e1/proofs/pentagon-six-AI.md"
       },
       {
         "label_en": "Candidate proof (Chinese)",
         "label_zh": "候选证明",
-        "url": "https://github.com/dtq1997/polygon-dissection/blob/95f64a0cef43db1332088c23d01538104d2f10ab/proofs/pentagon-six/README.md"
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/7415f99f85f68fb9a48e7b130dd7cbd6db3653e1/proofs/pentagon-six/README.md"
       },
       {
         "label_en": "Full argument (Chinese)",
         "label_zh": "全图论证",
-        "url": "https://github.com/dtq1997/polygon-dissection/blob/95f64a0cef43db1332088c23d01538104d2f10ab/proofs/pentagon-six/bridge.md"
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/7415f99f85f68fb9a48e7b130dd7cbd6db3653e1/proofs/pentagon-six/bridge.md"
+      },
+      {
+        "label_en": "Method sources and scope (incl. Libra)",
+        "label_zh": "方法来源与范围 (含 Libra)",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/7415f99f85f68fb9a48e7b130dd7cbd6db3653e1/proofs/pentagon-six-AI.md#来源和适用范围"
+      },
+      {
+        "label_en": "Libra's finite-order mirror condition",
+        "label_zh": "Libra 镜像有限阶必要条件",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/pent6/%E6%9C%89%E9%99%90%E8%A7%92%E5%BA%A6%E9%95%9C%E5%83%8F%E5%85%AD%E7%AD%89%E5%88%86.md#L5-L17"
+      },
+      {
+        "label_en": "Libra's triangle grid count",
+        "label_zh": "Libra 三角网计数",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/%E6%97%8B%E8%BD%AC%E5%92%8C%E4%B8%8B%E9%99%8D.md#L119-L146"
+      },
+      {
+        "label_en": "Libra's torus averaging",
+        "label_zh": "Libra 环面平均",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/%E7%B2%BE%E7%A1%AE%E9%85%8D%E5%B9%B3%E5%88%A4%E6%8D%AE.md#L29-L45"
       }
     ],
     "title_zh": "正五边形六等分候选证明",
@@ -1238,6 +1258,8 @@
     "method_zh": "给出六个保距运动的公式与参数选择顺序. 方案把三对镜像位置折回对称轴一侧的半边, 允许整组跨轴, 以连续三点组和局部替换处理行尾余数.",
     "method_en": "Gives formulas for the six isometries and an order for choosing the parameters. The construction folds three mirror pairs of placements onto one half of the pentagon across its symmetry axis, allows whole groups to cross the axis, and handles row-end remainders via consecutive triples and local replacements.",
     "formalization_note_zh": "仅有局部 Lean 检查, 未完成整题形式化, 也未给定旋转阶数和原型顶点. 本稿为非正式材料, 仅供其他 AI 查错, 不作学术来源或已证结果引用, 请勿广泛传播, 不主张优先权.",
-    "formalization_note_en": "Only local Lean checks have been completed, without a full-problem formalization or a specified rotation order and prototile vertices. This informal material is solely for error-checking by other AI systems, must not be used as an academic source or cited as a proved result, should not be circulated broadly, and claims no priority."
+    "formalization_note_en": "Only local Lean checks have been completed, without a full-problem formalization or a specified rotation order and prototile vertices. This informal material is solely for error-checking by other AI systems, must not be used as an academic source or cited as a proved result, should not be circulated broadly, and claims no priority.",
+    "credit_zh": "本站 AI 整理的候选稿, 沿用本站四等分思路与公因数稿, 并借鉴 Libra (yingqi-z20) 的方法.",
+    "credit_en": "Candidate draft compiled by this site's AI, building on the site's four-part dissection idea and common-divisor draft and drawing on methods from Libra (yingqi-z20)."
   }
 ]
