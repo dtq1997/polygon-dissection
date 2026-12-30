@@ -714,6 +714,8 @@ details[open] > summary { margin-bottom: 10px; }
 .inline-check input { margin: 0; }
 
 .siblings-bar {
+  max-height: 10rem;
+  overflow-y: auto;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -2750,6 +2752,14 @@ details[open] > summary { margin-bottom: 10px; }
   font-size: 0.84rem;
 }
 
+.frontier-progress {
+  margin-top: 5px;
+  overflow-wrap: anywhere;
+}
+.frontier-progress .tag-row, .frontier-progress .open-pairs-inline {
+  margin-top: 7px;
+  align-items: center;
+}
 .frontier-cases {
   margin-top: 16px;
   padding-top: 14px;

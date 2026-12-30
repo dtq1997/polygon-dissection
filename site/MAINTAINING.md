@@ -48,6 +48,19 @@
    ```sh
    python3 site/scripts/verify_geometry.py site/data/geometry/<id>.json
    ```
+   发布前再从仓库根目录运行:
+   ```sh
+   python3 site/scripts/verify_geometry.py --all
+   python3 -B site/scripts/verify_triangle_grid.py
+   node site/scripts/verify_table.mjs
+   ```
+   `verify_geometry.py` 检查浮点图形, 面积和采样覆盖, 不能证明全域单重覆盖. `verify_triangle_grid.py` 用 `lattice` 字段中的整数格点和整份运动核验 Ferudun 与 Mueller 的构造, 并逐顶点核对显示数据. `verify_table.mjs` (Node.js 22.7+) 逐格对照中文 SVG 和网站判定, 前两行只检查制表约定.
+
+   对 OpenAI Codex and Cinna Davis 的正五边形四等分, 从条目所引的固定版本取得原始坐标文件, 只读数据, 不运行外部代码. 例如:
+   ```sh
+   python3 site/scripts/verify_pentagon.py prototype.txt path/to/exact/Seventy/463.json
+   ```
+   该脚本在五次单位根生成的数域内验证凸单元方向和有向边相消. 分割线段统计全图连续的共线内界, 支承线可含多段. 连通分支, 内部分支, 拐角和拐角位置均按一份计算, 不把单元的人工细分计为拐角. 只验证给定实例, 不验证一般下界.
 5. **本地预览确认:**
    ```sh
    python3 -m http.server 8765 --directory site
@@ -82,8 +95,8 @@
   "verification": {
     "status": "exact_symbolic",
     "algebraic_field": "$\\mathbb{Q}(\\cos(2\\pi/7))$",
-    "details_en": "Verified by exact coordinates and verify_geometry.py.",
-    "details_zh": "经精确坐标与 verify_geometry.py 核验."
+    "details_en": "Exact boundary cancellation; viewer sampled by verify_geometry.py.",
+    "details_zh": "精确核验边界相消, 另用 verify_geometry.py 抽查显示数据."
   },
   "viewer": {
     "type": "interactive",

@@ -235,19 +235,19 @@
     "track": "human_traditional",
     "level": "peer_reviewed",
     "covers_full_statement": true,
-    "title_en": "Trisection of Regular $n$-Gons by Three Closed Discs",
-    "title_zh": "闭圆盘型三等分的必要性与旋转刚性",
-    "statement_en": "For $n = 3$ or $n \\geqslant 5$, a regular $n$-gon admits a monohedral tiling by $3$ congruent parts homeomorphic to a closed disc if and only if $3 \\mid n$, and the three parts must be cyclically permuted by a $120^\\circ$ rotation about the center.",
-    "statement_zh": "当 $n = 3$ 或 $n \\geqslant 5$ 时, 正 $n$ 边形能分成 3 个同胚于闭圆盘的全等区域当且仅当 $3 \\mid n$, 且三份必由绕中心旋转 $120^\\circ$ 彼此轮换.",
-    "restriction_en": "Requires each part to be homeomorphic to a closed topological disc (connected and simply connected).",
-    "restriction_zh": "限定每份同胚于闭圆盘, 即连通且单连通.",
-    "scope_en": "$k = 3,\\; n \\neq 4,\\; 3 \\nmid n$, closed-disc tiles only",
-    "scope_zh": "$k = 3,\\; n \\neq 4,\\; 3 \\nmid n$, 仅限闭圆盘",
+    "title_en": "Two or three disc-like tiles: symmetry and rigidity",
+    "title_zh": "闭圆盘型二等分与三等分的对称性",
+    "statement_en": "For $n=3$ or $n\\geqslant5$, a bisection into congruent topological discs is a cut along a symmetry axis for odd $n$. For even $n$ a central half-turn interchanges the tiles. Trisection is possible exactly when $3\\mid n$, and a central $120^\\circ$ rotation cycles the three tiles.",
+    "statement_zh": "当 $n=3$ 或 $n\\geqslant5$ 时, 若分成两个全等的闭圆盘型拼块, 奇数边时必沿对称轴平分, 偶数边时两份由绕中心旋转 $180^\\circ$ 互换. 三等分当且仅当 $3\\mid n$ 时可行, 此时三份由绕中心旋转 $120^\\circ$ 轮换.",
+    "restriction_en": "Each tile must be homeomorphic to a closed disc. Simple connectivity alone does not imply this.",
+    "restriction_zh": "每份须同胚于闭圆盘. 仅有单连通性不能推出这一条件.",
+    "scope_en": "$n=3$ or $n\\geqslant5$, $k=2,3$",
+    "scope_zh": "$n=3$ 或 $n\\geqslant5$, $k=2,3$",
     "predicate": {
-      "type": "trisection_impossible"
+      "type": "disc_two_three"
     },
-    "formalization_note_en": "Peer-reviewed human proof published in Aequationes mathematicae 98 (2024), 535–555.",
-    "formalization_note_zh": "传统同行评审论文, 正式发表于 Aequationes mathematicae 98 (2024), 535–555.",
+    "formalization_note_en": "Theorem 1 covers $n\\geqslant5$. Remark 5 addresses the triangle. Neither covers the square.",
+    "formalization_note_zh": "定理 1 处理 $n\\geqslant5$, 注 5 说明正三角形的情形. 两处都不含正方形.",
     "method_en": "Combines topological analysis of boundary arcs meeting the polygon perimeter with symmetry arguments on monohedral disc tilings.",
     "method_zh": "结合拼块边界弧与母图周界的拓扑交接分析及单形圆盘铺砌对称性论证.",
     "contributors": [
@@ -366,6 +366,16 @@
         "label_en": "Maldonado–Roldán-Pensado 2022",
         "label_zh": "Maldonado 等 2022 (DOI)",
         "url": "https://doi.org/10.1016/j.disc.2022.112800"
+      },
+      {
+        "label_en": "Maldonado & Roldán-Pensado · Theorem 2",
+        "label_zh": "Maldonado & Roldán-Pensado · Theorem 2",
+        "url": "https://arxiv.org/abs/2104.04940v4"
+      },
+      {
+        "label_en": "Search and proof notebooks",
+        "label_zh": "搜索和证明笔记本",
+        "url": "https://github.com/XGEu2X/TilingSquare/tree/943bdeb6a0a596fec44d0763ba66dc3b08ff4d5a"
       }
     ]
   },
@@ -710,5 +720,450 @@
     ],
     "method_en": "The draft branches by placement orientation and checks the endpoint equations and geometric compatibility conditions in each branch. The authors report ruling out every branch.",
     "method_zh": "初稿按放置方向分支, 逐一检验端点方程及几何相容条件. 作者报告所有分支均已排除."
+  },
+  {
+    "id": "imp-rrw-six-sides",
+    "scope": "restricted",
+    "track": "human_traditional",
+    "level": "peer_reviewed",
+    "covers_full_statement": true,
+    "title_en": "Convex tiles in a rectangle have at most five sides",
+    "title_zh": "矩形的全等凸拼块至多有五条边",
+    "statement_en": "A convex polygon with at least six sides cannot tile a rectangle by congruent copies.",
+    "statement_zh": "至少六条边的凸多边形不能用全等副本铺满矩形.",
+    "restriction_en": "One convex polygon per tile. Collinear subdivisions are not new sides.",
+    "restriction_zh": "每份为一个凸多边形, 不把共线细分计为新的边.",
+    "scope_en": "$n=4$, all $k$",
+    "scope_zh": "$n=4$, 任意 $k$",
+    "predicate": {
+      "type": "square_all"
+    },
+    "method_en": "Theorem 1.1 counts corners and their angles in the subdivision.",
+    "method_zh": "定理 1.1 统计分割中的顶点及其角度.",
+    "formalization_note_en": "Refereed paper, DMTCS 22:1 (2020), article 21.",
+    "formalization_note_zh": "同行评审论文, DMTCS 22:1 (2020), 第 21 篇.",
+    "contributors": [
+      "rao-ren-wang"
+    ],
+    "date": "2020",
+    "sources": [
+      {
+        "label_en": "Rao, Ren & Wang · DMTCS 22:1 #21",
+        "label_zh": "Rao, Ren & Wang · DMTCS 22:1 #21",
+        "url": "https://doi.org/10.23638/DMTCS-22-1-21"
+      },
+      {
+        "label_en": "arXiv:2001.03289v3 · Thm. 1.1–1.2",
+        "label_zh": "arXiv:2001.03289v3 · Thm. 1.1–1.2",
+        "url": "https://arxiv.org/abs/2001.03289v3"
+      }
+    ]
+  },
+  {
+    "id": "imp-rrw-trapezoids",
+    "scope": "restricted",
+    "track": "human_traditional",
+    "level": "peer_reviewed",
+    "covers_full_statement": true,
+    "title_en": "Right trapezoids in a square require even order",
+    "title_zh": "正方形的全等非矩形直角梯形分割必须有偶数份",
+    "statement_en": "If congruent nonrectangular right trapezoids tile a square, their number is even.",
+    "statement_zh": "用全等的非矩形直角梯形铺满正方形, 份数必为偶数.",
+    "restriction_en": "Two adjacent right angles and one acute angle. Not a restriction on rectangular strips.",
+    "restriction_zh": "两个直角相邻, 另有一个锐角. 不限制矩形条带.",
+    "scope_en": "$n=4$, odd $k$",
+    "scope_zh": "$n=4$, 奇数 $k$",
+    "predicate": {
+      "type": "square_odd"
+    },
+    "method_en": "Theorem 1.2 uses a graph of the sloping sides and a separate argument for the 60° case.",
+    "method_zh": "定理 1.2 利用斜腰构成的图, 单独讨论锐角为 60° 的情形.",
+    "formalization_note_en": "Refereed paper, DMTCS 22:1 (2020), article 21.",
+    "formalization_note_zh": "同行评审论文, DMTCS 22:1 (2020), 第 21 篇.",
+    "contributors": [
+      "rao-ren-wang"
+    ],
+    "date": "2020",
+    "sources": [
+      {
+        "label_en": "Rao, Ren & Wang · DMTCS 22:1 #21",
+        "label_zh": "Rao, Ren & Wang · DMTCS 22:1 #21",
+        "url": "https://doi.org/10.23638/DMTCS-22-1-21"
+      },
+      {
+        "label_en": "arXiv:2001.03289v3 · Thm. 1.1–1.2",
+        "label_zh": "arXiv:2001.03289v3 · Thm. 1.1–1.2",
+        "url": "https://arxiv.org/abs/2001.03289v3"
+      }
+    ]
+  },
+  {
+    "id": "imp-wuyou-odd",
+    "scope": "restricted",
+    "track": "human_traditional",
+    "level": "human_preprint",
+    "covers_full_statement": true,
+    "title_en": "Odd numbers of congruent convex tiles in a rectangle",
+    "title_zh": "矩形分成奇数个全等凸拼块时的刚性",
+    "statement_en": "Wuyouqwq’s Theorem 1 states that all tiles must be rectangles parallel to the frame. The shapes need not be strips: nine small squares also work.",
+    "statement_zh": "Wuyouqwq 的定理 1 主张每份都是边与母图边平行的矩形. 不必都是条带, 例如可用九个小正方形.",
+    "restriction_en": "Compact convex tiles. Reflections and partial side contacts are allowed.",
+    "restriction_zh": "限定紧凸拼块, 允许反射和部分边接触.",
+    "scope_en": "$n=4$, odd $k$",
+    "scope_zh": "$n=4$, 奇数 $k$",
+    "predicate": {
+      "type": "square_odd"
+    },
+    "method_en": "Two proofs use direction labels, cancellation of signed lengths and the odd number of copies. Compare Rao, Ren and Wang’s Conjecture 1 and Question 2.",
+    "method_zh": "两种证明利用方向标记, 有向长度相消和份数的奇偶性. 参见 Rao, Ren 与 Wang 的猜想 1 和问题 2.",
+    "formalization_note_en": "Public manuscript, not presented here as peer reviewed or formally verified.",
+    "formalization_note_zh": "公开手稿, 本站不标为同行评审或形式化证明.",
+    "contributors": [
+      "wuyouqwq"
+    ],
+    "date": "2026-12-27",
+    "sources": [
+      {
+        "label_en": "Wuyouqwq · odd-rigidity",
+        "label_zh": "Wuyouqwq · odd-rigidity",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Paper/Odd-Congruent-Tilings/odd-rigidity.md"
+      },
+      {
+        "label_en": "arXiv:2001.03289v3 · Thm. 1.1–1.2",
+        "label_zh": "arXiv:2001.03289v3 · Thm. 1.1–1.2",
+        "url": "https://arxiv.org/abs/2001.03289v3"
+      }
+    ]
+  },
+  {
+    "id": "imp-wuyou-square-space",
+    "scope": "restricted",
+    "track": "human_traditional",
+    "level": "human_preprint",
+    "covers_full_statement": true,
+    "title_en": "Convex tile shapes in a square at fixed order",
+    "title_zh": "固定份数时正方形的凸拼块形状空间",
+    "statement_en": "Write $k=2^e M$ with $M$ odd. Let $c$ count unordered positive factor pairs of $M$. Theorem 2 describes $c$ rectangular shapes for $e=0$, and $c$ disjoint closed arcs plus finitely many isolated shapes for $e>0$.",
+    "statement_zh": "写 $k=2^e M$, 其中 $M$ 为奇数. 记 $M$ 的无序正因数对数为 $c$. 定理 2 称, 当 $e=0$ 时只有 $c$ 种矩形, 当 $e>0$ 时形状空间由 $c$ 条不交的闭弧和有限个孤立点组成.",
+    "restriction_en": "Unit square, compact convex tiles up to isometry, Hausdorff distance minimized over isometries. This counts shapes, not layouts.",
+    "restriction_zh": "单位正方形, 紧凸拼块按保距变换等同, 距离取保距变换下的最小 Hausdorff 距离. 统计形状, 不统计摆法.",
+    "scope_en": "$n=4$, all $k$",
+    "scope_zh": "$n=4$, 任意 $k$",
+    "predicate": {
+      "type": "square_all"
+    },
+    "method_en": "The chapter studies paths of whole edges, triangle and quadrilateral shapes, and the identifications at arc endpoints.",
+    "method_zh": "按完整边组成的路径分析三角形和四边形拼块, 以及各段曲线端点的重合关系.",
+    "formalization_note_en": "Public manuscript, not presented here as peer reviewed or formally verified.",
+    "formalization_note_zh": "公开手稿, 本站不标为同行评审或形式化证明.",
+    "contributors": [
+      "wuyouqwq"
+    ],
+    "date": "2026-12-27",
+    "sources": [
+      {
+        "label_en": "Wuyouqwq · square-space",
+        "label_zh": "Wuyouqwq · square-space",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Paper/Odd-Congruent-Tilings/square-space.md"
+      },
+      {
+        "label_en": "Wuyouqwq · README",
+        "label_zh": "Wuyouqwq · README",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Paper/Odd-Congruent-Tilings/README.md"
+      }
+    ]
+  },
+  {
+    "id": "imp-wuyou-discs",
+    "scope": "restricted",
+    "track": "human_traditional",
+    "level": "human_preprint",
+    "covers_full_statement": true,
+    "title_en": "Five polygonal discs or seven orthogonal ones",
+    "title_zh": "正方形分成五个简单多边形或七个正交简单多边形",
+    "statement_en": "The manuscript gives parallel strips of width $1/k$ as the only tiling of the unit square in these two cases. For seven nonorthogonal tiles it reduces the uncancelled angles to four lists, not a full exclusion.",
+    "statement_zh": "手稿主张这两种限制下单位正方形只能分成宽 $1/k$ 的平行条带. 七份但非正交时, 只把未消去的角归为四组候选, 未全部排除.",
+    "restriction_en": "Simple polygonal boundaries, including nonconvex tiles. At seven, the strip conclusion requires all edges parallel to two perpendicular lines.",
+    "restriction_zh": "每份由简单闭折线围成, 可以非凸. 七份的条带结论要求每条边平行于两条互相垂直的直线之一.",
+    "scope_en": "$n=4$, $k=5,7$",
+    "scope_zh": "$n=4$, $k=5,7$",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ]
+      ]
+    },
+    "method_en": "Angle cancellation, wall contacts and an integral grid reduction for orthogonal tiles.",
+    "method_zh": "消去成对的角, 分析与正方形各边的接触, 把正交情形化到整数格.",
+    "formalization_note_en": "Public manuscript, not presented here as peer reviewed or formally verified.",
+    "formalization_note_zh": "公开手稿, 本站不标为同行评审或形式化证明.",
+    "contributors": [
+      "wuyouqwq"
+    ],
+    "date": "2026-12-27",
+    "sources": [
+      {
+        "label_en": "Wuyouqwq · Foundations",
+        "label_zh": "Wuyouqwq · Foundations",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Proofs/Small-Counts/Foundations.md"
+      },
+      {
+        "label_en": "Wuyouqwq · Five",
+        "label_zh": "Wuyouqwq · Five",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Proofs/Small-Counts/Five.md"
+      },
+      {
+        "label_en": "Wuyouqwq · Orthogonal",
+        "label_zh": "Wuyouqwq · Orthogonal",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Proofs/Small-Counts/Orthogonal.md"
+      },
+      {
+        "label_en": "Wuyouqwq · Seven",
+        "label_zh": "Wuyouqwq · Seven",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Proofs/Small-Counts/Seven.md"
+      },
+      {
+        "label_en": "Wuyouqwq · Seven-Angles",
+        "label_zh": "Wuyouqwq · Seven-Angles",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Proofs/Small-Counts/Seven-Angles.md"
+      }
+    ]
+  },
+  {
+    "id": "imp-hughes-grid",
+    "scope": "restricted",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "title_en": "Five congruent polyominoes in a rectangle",
+    "title_zh": "矩形分成五个全等多连方拼块",
+    "statement_en": "Five congruent copies of a finite edge-connected polyomino can tile a rectangle of cells only if the polyomino itself is rectangular.",
+    "statement_zh": "若五个全等的有限共边连通多连方拼块铺满一个方格矩形, 则拼块本身必为矩形.",
+    "restriction_en": "Integer cells, grid isometries including reflections. This is not a classification of arbitrary polygonal unions.",
+    "restriction_zh": "整数方格, 允许含反射的格点保距变换. 不涵盖任意多边形并.",
+    "scope_en": "$(4,5)$, square grid",
+    "scope_zh": "$(4,5)$, 方格模型",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    "method_en": "Separates the case of four distinct corner tiles from that of a repeated corner tile. The theorem has no cell-count cutoff.",
+    "method_zh": "区分四个角由不同拼块占据和一块占据多个角两种情形. 定理不设格数上限.",
+    "formalization_note_en": "AI manuscript with Lean code for the grid theorem only. The source receipt for corollaryA19_no_five_copy_tiling lists propext, Classical.choice and Quot.sound. The proof does not import the Challenge placeholders. No independent rebuild here.",
+    "formalization_note_zh": "AI 证明稿附方格命题的 Lean 证明. 来源记录中 corollaryA19_no_five_copy_tiling 的公理为 propext, Classical.choice 和 Quot.sound. 证明不依赖 Challenge 的占位声明. 本站未独立复编.",
+    "contributors": [
+      "tyler-hughes"
+    ],
+    "date": "2026-11-25",
+    "sources": [
+      {
+        "label_en": "Tyler B. Hughes · Math Discoveries",
+        "label_zh": "Tyler B. Hughes · Math Discoveries",
+        "url": "https://mathdiscoveries.org/results/polyomino-odd-order"
+      },
+      {
+        "label_en": "Definitions",
+        "label_zh": "Definitions",
+        "url": "https://github.com/mathdiscoveries/polyomino-odd-order/blob/768b42e5451fa6d31521927501d99768ebf9aa80/PolyominoOddOrder/Defs.lean"
+      },
+      {
+        "label_en": "Main.lean",
+        "label_zh": "Main.lean",
+        "url": "https://github.com/mathdiscoveries/polyomino-odd-order/blob/768b42e5451fa6d31521927501d99768ebf9aa80/PolyominoOddOrder/Main.lean#L171"
+      },
+      {
+        "label_en": "Solution.lean",
+        "label_zh": "Solution.lean",
+        "url": "https://github.com/mathdiscoveries/polyomino-odd-order/blob/768b42e5451fa6d31521927501d99768ebf9aa80/Solution.lean"
+      },
+      {
+        "label_en": "receipt.json",
+        "label_zh": "receipt.json",
+        "url": "https://github.com/mathdiscoveries/polyomino-odd-order/blob/768b42e5451fa6d31521927501d99768ebf9aa80/PolyominoOddOrder/receipt.json"
+      }
+    ]
+  },
+  {
+    "id": "imp-vule-angles",
+    "scope": "restricted",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "title_en": "Which triangle shapes tile a regular polygon?",
+    "title_zh": "哪些三角形能用全等副本铺满正多边形?",
+    "statement_en": "In units of $\\pi$, put $h=1/2-1/n$. The manuscript gives exactly two angle triples up to permutation: $(h,h,2/n)$ and $(h,1/n,1/2)$. The central fan and its bisection realize them with $n$ and $2n$ tiles.",
+    "statement_zh": "以 $\\pi$ 为角度单位, 令 $h=1/2-1/n$. 证明稿给出的三角形角度组不计顺序只有 $(h,h,2/n)$ 与 $(h,1/n,1/2)$. 连接中心与各顶点, 再平分各扇区, 分别用 $n$ 份和 $2n$ 份实现.",
+    "restriction_en": "Each part is one nondegenerate triangle. The count is existential, not prescribed. This classifies shapes, not the possible values of $k$.",
+    "restriction_zh": "每份为一个非退化三角形. 份数为存在量词, 不预先指定. 分类对象是形状而不是可行的 $k$.",
+    "scope_en": "$n\\geqslant5$, $n\\ne6$, necessary triangle angles for any $k$",
+    "scope_zh": "$n\\geqslant5$, $n\\ne6$, 任意 $k$ 的三角形角度必要条件",
+    "predicate": {
+      "type": "triangle_tile_angles"
+    },
+    "method_en": "The proof uses vertex equations, side lengths and a finite range up to 420. The final Lean theorem discharges the large-order premise by a conjugate-corner argument.",
+    "method_zh": "论证使用顶点方程, 边长和不超过 420 的有限情形. 最终 Lean 定理用共轭后的顶点关系消去了大边数情形的前提.",
+    "formalization_note_en": "The authors publish a Lean proof of the triangle-shape classification. The cited CI includes the standard-axiom audit. No independent rebuild here or grade change for unrestricted dissections.",
+    "formalization_note_zh": "来源公开了三角形形状分类的 Lean 证明, 所引 CI 包括标准公理检查. 本站未独立复编, 不据此改变原问题的证明等级.",
+    "contributors": [
+      "vltanh",
+      "laczkovich"
+    ],
+    "date": "2026-12-08",
+    "sources": [
+      {
+        "label_en": "The-Anh Vu-Le · Theorem 1",
+        "label_zh": "The-Anh Vu-Le · Theorem 1",
+        "url": "https://github.com/vltanh/lean4-regular-polygon-tiling/blob/a94a15adbfae1db60ea16042eb990451b94a724b/docs/paper/main.pdf"
+      },
+      {
+        "label_en": "Project credits",
+        "label_zh": "项目分工",
+        "url": "https://github.com/vltanh/lean4-regular-polygon-tiling/blob/a94a15adbfae1db60ea16042eb990451b94a724b/docs/CREDITS.md"
+      },
+      {
+        "label_en": "Defs.lean",
+        "label_zh": "Defs.lean",
+        "url": "https://github.com/vltanh/lean4-regular-polygon-tiling/blob/a94a15adbfae1db60ea16042eb990451b94a724b/RegularPolygonTiling/Defs.lean#L143-L178"
+      },
+      {
+        "label_en": "regular_polygon_classification",
+        "label_zh": "regular_polygon_classification",
+        "url": "https://github.com/vltanh/lean4-regular-polygon-tiling/blob/a94a15adbfae1db60ea16042eb990451b94a724b/Palomar/Solution.lean#L382-L388"
+      },
+      {
+        "label_en": "Audit.lean",
+        "label_zh": "Audit.lean",
+        "url": "https://github.com/vltanh/lean4-regular-polygon-tiling/blob/a94a15adbfae1db60ea16042eb990451b94a724b/scripts/Audit.lean"
+      },
+      {
+        "label_en": "Lean Action CI",
+        "label_zh": "Lean Action CI",
+        "url": "https://github.com/vltanh/lean4-regular-polygon-tiling/actions/runs/48477959691"
+      },
+      {
+        "label_en": "M. Laczkovich · §3 (2012)",
+        "label_zh": "M. Laczkovich · §3 (2012)",
+        "url": "https://doi.org/10.1007/s00454-012-9404-x"
+      }
+    ],
+    "credit_roles": {
+      "vltanh": {
+        "role_en": "Classification and Lean proof",
+        "role_zh": "分类与 Lean 证明"
+      },
+      "laczkovich": {
+        "role_en": "Conjecture and earlier cases",
+        "role_zh": "猜想和先前情形"
+      }
+    }
+  },
+  {
+    "id": "imp-ferudun-parity",
+    "scope": "restricted",
+    "track": "human_traditional",
+    "level": "human_preprint",
+    "covers_full_statement": true,
+    "title_en": "A parity obstruction on the triangular grid",
+    "title_zh": "三角格上的奇偶性限制",
+    "statement_en": "An equilateral triangle of side $k$ cannot be partitioned into $k$ congruent $k$-cell polyiamonds when $k$ is 2 modulo 4.",
+    "statement_zh": "若 $k$ 模 4 余 2, 边长为 $k$ 的正三角形不能分成 $k$ 个全等的 $k$ 格多连三角拼块.",
+    "restriction_en": "Each cell is a unit equilateral triangle. This fixes the mesh, not just the number of tiles.",
+    "restriction_zh": "每个单位格是边长为 1 的正三角形. 除份数外还固定了网格尺度.",
+    "scope_en": "$n=3$, $k\\equiv2\\pmod4$, side $k$",
+    "scope_zh": "$n=3$, $k\\equiv2\\pmod4$, 边长 $k$",
+    "predicate": {
+      "type": "triangle_grid_parity"
+    },
+    "method_en": "Let $e$ be the absolute imbalance of upward and downward cells in one tile. If $a$ copies have positive imbalance then $(2a-k)e=k$. For even $k$ both factors are even, so $4\\mid k$. The count does not need connectivity.",
+    "method_zh": "设每份中朝上和朝下的格数之差的绝对值为 $e$, 有 $a$ 份朝上格较多, 则 $(2a-k)e=k$. 当 $k$ 为偶数时两个因子都是偶数, 故 $4\\mid k$. 计数本身不需要连通性.",
+    "formalization_note_en": "Ferudun gives the counting proof. The linked Lean target assumes edge connectivity and is confined to the cell model. Not independently rebuilt.",
+    "formalization_note_zh": "Ferudun 给出计数证明. 所引 Lean 命题假设共边连通, 仅涉及格子模型. 本站未独立复编.",
+    "contributors": [
+      "ferudun",
+      "alyciabhz"
+    ],
+    "date": "2026-09-29",
+    "sources": [
+      {
+        "label_en": "Alper Ferudun · OEIS A397706",
+        "label_zh": "Alper Ferudun · OEIS A397706",
+        "url": "https://oeis.org/A397706"
+      },
+      {
+        "label_en": "Lean · imbalance · Target",
+        "label_zh": "Lean · imbalance · Target",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE4-FerudunPolyiamondImbalance/blob/db1d2e1a51e5c7f752fd13beac8cf5bb19d2aee2/lean/targets/proposition/Target.lean"
+      },
+      {
+        "label_en": "Lean · imbalance · Solution",
+        "label_zh": "Lean · imbalance · Solution",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE4-FerudunPolyiamondImbalance/blob/db1d2e1a51e5c7f752fd13beac8cf5bb19d2aee2/lean/proofs/proposition/Solution.lean"
+      },
+      {
+        "label_en": "AlyciaBHZ · PR #3",
+        "label_zh": "AlyciaBHZ · PR #3",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE4-FerudunPolyiamondImbalance/pull/3"
+      }
+    ],
+    "credit_roles": {
+      "ferudun": {
+        "role_en": "Counting proof",
+        "role_zh": "计数证明"
+      },
+      "alyciabhz": {
+        "role_en": "Lean proof for the grid model",
+        "role_zh": "格子模型的 Lean 证明"
+      }
+    }
+  },
+  {
+    "id": "imp-wuyou-prime",
+    "scope": "restricted",
+    "track": "human_traditional",
+    "level": "human_preprint",
+    "covers_full_statement": true,
+    "title_en": "Relative rotations at odd prime order",
+    "title_zh": "正方形分成奇素数份时的相对转角",
+    "statement_en": "For a square tiled by an odd prime number of congruent polygonal discs, the manuscript claims that the relative rotation between any two placements of the same orientation is a rational multiple of a full turn.",
+    "statement_zh": "正方形分成奇素数个全等的简单多边形时, 手稿主张任意两次同向放置间的相对转角都是整圈的有理倍数.",
+    "restriction_en": "Simple polygonal boundaries. The offset between opposite orientation classes is not asserted to be rational.",
+    "restriction_zh": "每份由简单闭折线围成. 不要求保向与反向两类之间的角度差是整圈的有理倍数.",
+    "scope_en": "$n=4$, odd prime $k$",
+    "scope_zh": "$n=4$, $k$ 为奇素数",
+    "predicate": {
+      "type": "square_odd_prime"
+    },
+    "method_en": "Record edge directions modulo rational turns, then use cancellation and a parity argument on the shifts of each orientation class.",
+    "method_zh": "把边的方向按整圈的有理倍数取模, 利用有向边相消和两类放置的奇偶性.",
+    "formalization_note_en": "Public manuscript, not presented here as peer reviewed or formally verified.",
+    "formalization_note_zh": "公开手稿, 本站不标为同行评审或形式化证明.",
+    "contributors": [
+      "wuyouqwq"
+    ],
+    "date": "2026-12-27",
+    "sources": [
+      {
+        "label_en": "Wuyouqwq · Obstructions",
+        "label_zh": "Wuyouqwq · Obstructions",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Proofs/Small-Counts/Obstructions.md"
+      },
+      {
+        "label_en": "Wuyouqwq · Foundations",
+        "label_zh": "Wuyouqwq · Foundations",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Proofs/Small-Counts/Foundations.md"
+      }
+    ]
   }
 ]

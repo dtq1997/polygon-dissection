@@ -41,6 +41,13 @@ const TIMELINE_EVENTS = [
     desc_zh: "2018 年 Beeson 排除素数 $p > 3$ 个全等三角形剖分. 2020 年 Laczkovich 以椭圆曲线刻画 $kt^2$ 剖分并排除模 24 余 7 的素数. 同年 Kvantik 第 8 期发表 Garkavy 的 10 等分与 Guzenko 的 15, 30 等分.",
   },
   {
+    date: "2021-11",
+    title_en: "Peter Mueller · A trapezoid containing the hexagon center",
+    title_zh: "Peter Mueller · 正六边形中心在一个梯形内部",
+    desc_en: "Answering Fedor Nilov’s question for the hexagon, Peter Mueller used the tile proposed by Matt F. to construct a 108-part dissection on MathOverflow.",
+    desc_zh: "Peter Mueller 在 MathOverflow 用 Matt F. 提议的梯形构造了正六边形 108 等分, 回答了 Fedor Nilov 问题的正六边形情形.",
+  },
+  {
     date: "2022–2024",
     title_en: "Maldonado–Roldán-Pensado, Basit–Lángi & Kuyanov's SAT Discoveries",
     title_zh: "Maldonado–Roldán-Pensado, Basit–Lángi 与 Kuyanov 的 SAT 发现",
@@ -69,6 +76,13 @@ const TIMELINE_EVENTS = [
     desc_zh: "在 arXiv:2512.22696 中针对满足 $c^2 = p^2 \\pm pq + q^2$ 的情形构造了正三角形的 $pqt^2$ 全等三角形剖分族.",
   },
   {
+    date: "2026-09",
+    title_en: "Alper Ferudun · Congruent polyiamonds on a triangular grid",
+    title_zh: "Alper Ferudun · 三角格上的全等多连三角拼块",
+    desc_en: "OEIS A397706 records examples and a parity obstruction for $k$ congruent polyiamonds in an equilateral triangle of side $k$. The grid restriction is essential.",
+    desc_zh: "OEIS A397706 给出边长为 $k$ 的正三角形分成 $k$ 份的图例和奇偶性限制. 该限制只适用于指定尺度的三角格.",
+  },
+  {
     date: "2026-11",
     title_en: "Chris Cain · Equilateral Triangle $7t^2$ and $14t^2$ Trapezoid Tilings",
     title_zh: "Chris Cain · 正三角形 $7t^2$ 与 $14t^2$ 梯形铺砌",
@@ -79,8 +93,8 @@ const TIMELINE_EVENTS = [
     date: "2026-12",
     title_en: "Open Collaborative Wave across Facebook, GitHub, Chaoli & Lean 4",
     title_zh: "2026 年 12 月开源协作进展",
-    desc_en: "Kuyanov shared glide reflections and strip constructions. Analysis contributed the odd $(2b, 3b)$ triangle-and-hexagon family and single equilateral-polygon $(n, 3n)$ constructions for $(5, 15)$, $(7, 21)$, $(8, 24)$, and $(9, 27)$. 4454aa and kermanx contributed board families and path-connected Lean-verified constructions. Libra published 28 existence arguments, the $ts^2$ hexagon slicing writeup, and two coordinate constructions. For five parts, Libra published a Lean 4 impossibility proof for the heptagon and computer-assisted proof drafts for the 11-gon and 13-gon. The open Lean 4 repository formalized trisection, universal four-part dissection, and six general positive conditions.",
-    desc_zh: "Kuyanov 在 Facebook 分享了滑移反射与条带拼法. Analysis 在超理论坛给出奇数 $(2b, 3b)$ 两块构造族, 并给出 $(5, 15)$, $(7, 21)$, $(8, 24)$ 与 $(9, 27)$ 的单块等边多边形 $(n, 3n)$ 构造. 4454aa 与 kermanx 贡献了扇区棋盘族和经 Lean 复验的道路连通构造. Libra 公开了 28 项存在性论证与正六边形 $ts^2$ 切分证明, 并给出两套具体坐标. 关于五等分, Libra 公开了正七边形不可分的 Lean 4 证明及正十一和十三边形不可分的计算机辅助证明稿. 开源 Lean 4 仓库完成了三等分, 普遍四等分及六条一般充分条件的形式化证明.",
+    desc_en: "Kuyanov shared glide reflections and strip constructions. Analysis contributed the odd $(2b, 3b)$ triangle-and-hexagon family and single equilateral-polygon $(n, 3n)$ constructions for $(5, 15)$, $(7, 21)$, $(8, 24)$, and $(9, 27)$. 4454aa and kermanx contributed board families and path-connected Lean-verified constructions. Libra published 33 existence drafts, the $ts^2$ hexagon slicing writeup, and two coordinate constructions. For five parts, Libra published a Lean 4 impossibility proof for the heptagon and computer-assisted proof drafts for the 11-, 13- and 17-gons. Libra still lists the 19-gon as open despite a preliminary draft. The open Lean 4 repository formalized trisection, universal four-part dissection, and six general positive conditions.",
+    desc_zh: "Kuyanov 在 Facebook 分享了滑移反射与条带拼法. Analysis 在超理论坛给出奇数 $(2b, 3b)$ 两块构造族, 并给出 $(5, 15)$, $(7, 21)$, $(8, 24)$ 与 $(9, 27)$ 的单块等边多边形 $(n, 3n)$ 构造. 4454aa 与 kermanx 贡献了扇区棋盘族和经 Lean 复验的道路连通构造. Libra 公开了 33 项存在性证明稿与正六边形 $ts^2$ 切分证明, 并给出两套具体坐标. 关于五等分, Libra 公开了正七边形不可分的 Lean 4 证明及正十一, 十三和十七边形不可分的计算机辅助证明稿. 正十九边形虽有反证初稿, Libra 仍列为未解. 开源 Lean 4 仓库完成了三等分, 普遍四等分及六条一般充分条件的形式化证明.",
   },
 ];
 
@@ -553,6 +567,18 @@ function updateChrome() {
   }
 }
 
+// A contributor's only drawing may lie beyond the current grid (e.g. 6,108).
+function revealOutsideDrawing(mx) {
+  const drawings = state.engine?.constructions.filter(c => c.contributors.includes(mx.contributor)) || [];
+  if (drawings.some(c => c.n <= mx.maxN && c.k <= mx.maxK)) return false;
+  const hit = drawings.find(c => c.n <= 200 && c.k <= 200);
+  if (!hit) return false;
+  mx.maxN = Math.max(mx.maxN, hit.n);
+  mx.maxK = Math.max(mx.maxK, hit.k);
+  mx.selectedCell = [hit.n, hit.k];
+  return true;
+}
+
 function parseHash() {
   const raw = (window.location.hash || "#/overview").replace(/^#\/?/, "");
   const [routePart, queryPart] = raw.split("?");
@@ -575,7 +601,13 @@ function parseHash() {
     if (qn >= 3 && qk >= 1) {
       state.matrix.selectedCell = [qn, qk];
       const size = [30, 50, 80, 100].find((x) => x >= Math.max(qn, qk));
-      if (size && size > state.matrix.maxN) state.matrix.maxN = state.matrix.maxK = size;
+      if (size) {
+        state.matrix.maxN = Math.max(state.matrix.maxN, size);
+        state.matrix.maxK = Math.max(state.matrix.maxK, size);
+      } else if (Math.max(qn, qk) <= 200) {
+        state.matrix.maxN = Math.max(state.matrix.maxN, qn);
+        state.matrix.maxK = Math.max(state.matrix.maxK, qk);
+      }
     }
     const th = q.get("theorem");
     if (th && state.engine?.theoremMap.has(th)) {
@@ -585,6 +617,7 @@ function parseHash() {
     const contrib = q.get("contributor");
     if (contrib) {
       state.matrix.contributor = contrib;
+      if (!(qn >= 3 && qk >= 1)) revealOutsideDrawing(state.matrix);
       state.matrix.filtersOpen = true;
     }
     const tier = q.get("tier");
@@ -930,7 +963,15 @@ function renderOverview(root, opts = {}) {
           <li>
             <strong>${pick(p, "title", state.lang)}</strong>
             <div class="frontier-stmt">${pick(p, "statement", state.lang)}</div>
-            ${p.id === "op-scale" || p.id === "op-decidability" ? `<div class="frontier-stmt">${pick(p, "known", state.lang)} ${renderSourceLinks(p.sources)}</div>` : ""}
+            <details class="frontier-progress"${p.id === "op-scale" || p.id === "op-decidability" ? " open" : ""}>
+              <summary>${escapeHtml(t("openProblems.knownLabel"))}</summary>
+              <div class="frontier-stmt">${pick(p, "known", state.lang)}</div>
+              <div class="tag-row">${renderSourceLinks(p.sources)}</div>
+              <div class="open-pairs-inline">
+                ${escapeHtml(t("openProblems.relatedLabel"))}:
+                ${p.related_cells.map(([n, k]) => `<a class="open-pair-chip" href="#/table?n=${n}&amp;k=${k}">$(${n}, ${k})$</a>`).join("")}
+              </div>
+            </details>
           </li>`
           )
           .join("")}
@@ -1836,7 +1877,14 @@ function renderMatrixSection(container) {
   });
   container.querySelector("#mx-contributor").addEventListener("change", (e) => {
     mx.contributor = e.target.value;
-    syncFilterStatesInPlace(false);
+    if (revealOutsideDrawing(mx)) {
+      syncPresetSelect();
+      updateInlineStats();
+      rebuildGrid();
+      selectedEl?.scrollIntoView({ block: "nearest", inline: "nearest" });
+    } else {
+      syncFilterStatesInPlace(false);
+    }
     renderInspector();
     container.querySelector("#mx-inspector").scrollTop = 0;
   });
@@ -2249,7 +2297,7 @@ async function renderConstructionDetail() {
         </div>
         <div class="tag-row">
           ${partner ? `<button type="button" class="btn btn-sm ${isCompare ? "btn-primary" : ""}" id="btn-toggle-sync">${escapeHtml(isCompare ? t("common.compareExitBtn") : t("common.compareSyncBtn"))}</button>` : ""}
-          ${Math.max(c.n, c.k) <= 100 ? `<a class="link-pill" href="#/table?n=${c.n}&k=${c.k}">${escapeHtml(t("common.highlightInMatrix"))} →</a>` : ""}
+          ${Math.max(c.n, c.k) <= 200 ? `<a class="link-pill" href="#/table?n=${c.n}&k=${c.k}">${escapeHtml(t("common.highlightInMatrix"))} →</a>` : ""}
         </div>
       </div>
 

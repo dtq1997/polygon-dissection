@@ -3988,6 +3988,11 @@
         "label_en": "dtq1997 · Original diagram and motions",
         "label_zh": "dtq1997 · 原图与整体运动",
         "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      },
+      {
+        "label_en": "Antigravity and cat-state · Starting tile for the earlier variants",
+        "label_zh": "Antigravity 与 cat-state · 早期变体所用原型",
+        "url": "https://github.com/cat-state/pent/blob/6e99a58a2b530220a2090ff0e76f3cf5bb8d43917526af60636f25102a1bffb3/beta0_1_certificate_q_sqrt5.json"
       }
     ],
     "title_en": "Regular pentagon in four parts · 327 internal segments",
@@ -4055,6 +4060,11 @@
         "label_en": "dtq1997 · Original diagram and motions",
         "label_zh": "dtq1997 · 原图与整体运动",
         "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      },
+      {
+        "label_en": "Antigravity and cat-state · Starting tile for the earlier variants",
+        "label_zh": "Antigravity 与 cat-state · 早期变体所用原型",
+        "url": "https://github.com/cat-state/pent/blob/6e99a58a2b530220a2090ff0e76f3cf5bb8d43917526af60636f25102a1bffb3/beta0_1_certificate_q_sqrt5.json"
       }
     ],
     "title_en": "Regular pentagon in four parts · 363 internal segments",
@@ -4226,6 +4236,1810 @@
       "cinna-davis": {
         "role_en": "Supporting lines",
         "role_zh": "支承线"
+      }
+    }
+  },
+  {
+    "id": "triangle-3-ferudun",
+    "n": 3,
+    "k": 3,
+    "featured": false,
+    "contributors": [
+      "ferudun"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-09-29",
+    "sources": [
+      {
+        "label_en": "Alper Ferudun · OEIS A397706",
+        "label_zh": "Alper Ferudun · OEIS A397706",
+        "url": "https://oeis.org/A397706"
+      },
+      {
+        "label_en": "Alper Ferudun · Example tilings",
+        "label_zh": "Alper Ferudun · 铺砌图例",
+        "url": "https://oeis.org/A397706/a397706.png"
+      }
+    ],
+    "title_en": "Equilateral triangle in 3 parts · 4-sided tile on the triangular grid",
+    "title_zh": "正三角形 3 等分 · 三角格上的 4 边形",
+    "principle_en": "In Alper Ferudun’s example the triangle of side 3 contains $3^2$ unit triangles. Each part is a simple 4-gon of 3 edge-connected cells. A central rotation by $120^\\circ$ cycles the parts.",
+    "principle_zh": "Alper Ferudun 的图例中, 边长为 3 的正三角形由 $3^2$ 个单位正三角形组成. 每份是 3 格共边连成的简单 4 边形. 三份绕中心依次旋转 $120^\\circ$ 就能重合.",
+    "license_note_en": "Redrawn from integer lattice coordinates and whole-tile motions reconstructed from the public figure.",
+    "license_note_zh": "按公开图例重建整数格点和整份运动, 本站重绘.",
+    "topology": {
+      "raw_cells": 1,
+      "merged_polygons": 1,
+      "closed_components": 1,
+      "edge_components": 1,
+      "total_vertices": 4,
+      "vertices": 4,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": true,
+      "simply_connected": true,
+      "holes": 0
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/triangle-3-ferudun.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "In the basis $1,e^{i\\pi/3}$ the integer boundary and motions are stored under lattice in the viewer data. The images partition all unit cells exactly. The prototype has a single simple boundary.",
+      "details_zh": "交互数据的 lattice 字段给出基底 $1,e^{i\\pi/3}$ 下的整数边界与运动. 各像不重不漏地分配所有单位格, 原型边界是一条简单闭折线."
+    }
+  },
+  {
+    "id": "triangle-12-ferudun",
+    "n": 3,
+    "k": 12,
+    "featured": false,
+    "contributors": [
+      "ferudun"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-09-29",
+    "sources": [
+      {
+        "label_en": "Alper Ferudun · OEIS A397706",
+        "label_zh": "Alper Ferudun · OEIS A397706",
+        "url": "https://oeis.org/A397706"
+      },
+      {
+        "label_en": "Alper Ferudun · Example tilings",
+        "label_zh": "Alper Ferudun · 铺砌图例",
+        "url": "https://oeis.org/A397706/a397706.png"
+      }
+    ],
+    "title_en": "Equilateral triangle in 12 parts · 6-sided tile on the triangular grid",
+    "title_zh": "正三角形 12 等分 · 三角格上的 6 边形",
+    "principle_en": "In Alper Ferudun’s example the triangle of side 12 contains $12^2$ unit triangles. Each part is a simple 6-gon of 12 edge-connected cells. This placement uses reflections.",
+    "principle_zh": "Alper Ferudun 的图例中, 边长为 12 的正三角形由 $12^2$ 个单位正三角形组成. 每份是 12 格共边连成的简单 6 边形. 图示摆法包含反射.",
+    "license_note_en": "Redrawn from integer lattice coordinates and whole-tile motions reconstructed from the public figure.",
+    "license_note_zh": "按公开图例重建整数格点和整份运动, 本站重绘.",
+    "topology": {
+      "raw_cells": 1,
+      "merged_polygons": 1,
+      "closed_components": 1,
+      "edge_components": 1,
+      "total_vertices": 6,
+      "vertices": 6,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": true,
+      "holes": 0
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/triangle-12-ferudun.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "In the basis $1,e^{i\\pi/3}$ the integer boundary and motions are stored under lattice in the viewer data. The images partition all unit cells exactly. The prototype has a single simple boundary.",
+      "details_zh": "交互数据的 lattice 字段给出基底 $1,e^{i\\pi/3}$ 下的整数边界与运动. 各像不重不漏地分配所有单位格, 原型边界是一条简单闭折线."
+    }
+  },
+  {
+    "id": "triangle-24-ferudun",
+    "n": 3,
+    "k": 24,
+    "featured": false,
+    "contributors": [
+      "ferudun"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-09-29",
+    "sources": [
+      {
+        "label_en": "Alper Ferudun · OEIS A397706",
+        "label_zh": "Alper Ferudun · OEIS A397706",
+        "url": "https://oeis.org/A397706"
+      },
+      {
+        "label_en": "Alper Ferudun · Example tilings",
+        "label_zh": "Alper Ferudun · 铺砌图例",
+        "url": "https://oeis.org/A397706/a397706.png"
+      }
+    ],
+    "title_en": "Equilateral triangle in 24 parts · 5-sided tile on the triangular grid",
+    "title_zh": "正三角形 24 等分 · 三角格上的 5 边形",
+    "principle_en": "In Alper Ferudun’s example the triangle of side 24 contains $24^2$ unit triangles. Each part is a simple 5-gon of 24 edge-connected cells. This placement uses reflections.",
+    "principle_zh": "Alper Ferudun 的图例中, 边长为 24 的正三角形由 $24^2$ 个单位正三角形组成. 每份是 24 格共边连成的简单 5 边形. 图示摆法包含反射.",
+    "license_note_en": "Redrawn from integer lattice coordinates and whole-tile motions reconstructed from the public figure.",
+    "license_note_zh": "按公开图例重建整数格点和整份运动, 本站重绘.",
+    "topology": {
+      "raw_cells": 1,
+      "merged_polygons": 1,
+      "closed_components": 1,
+      "edge_components": 1,
+      "total_vertices": 5,
+      "vertices": 5,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": true,
+      "holes": 0
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/triangle-24-ferudun.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "In the basis $1,e^{i\\pi/3}$ the integer boundary and motions are stored under lattice in the viewer data. The images partition all unit cells exactly. The prototype has a single simple boundary.",
+      "details_zh": "交互数据的 lattice 字段给出基底 $1,e^{i\\pi/3}$ 下的整数边界与运动. 各像不重不漏地分配所有单位格, 原型边界是一条简单闭折线."
+    }
+  },
+  {
+    "id": "triangle-27-ferudun",
+    "n": 3,
+    "k": 27,
+    "featured": false,
+    "contributors": [
+      "ferudun"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-09-29",
+    "sources": [
+      {
+        "label_en": "Alper Ferudun · OEIS A397706",
+        "label_zh": "Alper Ferudun · OEIS A397706",
+        "url": "https://oeis.org/A397706"
+      },
+      {
+        "label_en": "Alper Ferudun · Example tilings",
+        "label_zh": "Alper Ferudun · 铺砌图例",
+        "url": "https://oeis.org/A397706/a397706.png"
+      }
+    ],
+    "title_en": "Equilateral triangle in 27 parts · 20-sided tile on the triangular grid",
+    "title_zh": "正三角形 27 等分 · 三角格上的 20 边形",
+    "principle_en": "In Alper Ferudun’s example the triangle of side 27 contains $27^2$ unit triangles. Each part is a simple 20-gon of 27 edge-connected cells. This placement uses reflections.",
+    "principle_zh": "Alper Ferudun 的图例中, 边长为 27 的正三角形由 $27^2$ 个单位正三角形组成. 每份是 27 格共边连成的简单 20 边形. 图示摆法包含反射.",
+    "license_note_en": "Redrawn from integer lattice coordinates and whole-tile motions reconstructed from the public figure.",
+    "license_note_zh": "按公开图例重建整数格点和整份运动, 本站重绘.",
+    "topology": {
+      "raw_cells": 1,
+      "merged_polygons": 1,
+      "closed_components": 1,
+      "edge_components": 1,
+      "total_vertices": 20,
+      "vertices": 20,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": true,
+      "holes": 0
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/triangle-27-ferudun.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "In the basis $1,e^{i\\pi/3}$ the integer boundary and motions are stored under lattice in the viewer data. The images partition all unit cells exactly. The prototype has a single simple boundary.",
+      "details_zh": "交互数据的 lattice 字段给出基底 $1,e^{i\\pi/3}$ 下的整数边界与运动. 各像不重不漏地分配所有单位格, 原型边界是一条简单闭折线."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-170b",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · README.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · README.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/README.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/170b.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/170b.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/170b.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 170 internal segments · 170b",
+    "title_zh": "正五边形四等分 · 170 条内部线段 · 170b",
+    "principle_en": "Unlike the 170-segment layout with 31 interior components, variant 170b has 35. The two cannot differ only by relabelling, subdivision or a symmetry.",
+    "principle_zh": "同为 170 条线段, 170b 每份内部有 35 个分支, 另一例为 31 个. 两图的差异不能仅由重编号, 内部细分或对称变换产生.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 50,
+      "merged_polygons": 50,
+      "closed_components": 10,
+      "edge_components": 35,
+      "total_vertices": 172,
+      "vertices": 172,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 11
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-170b.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 170 segments lie on 78 lines. Per part: 149 boundary corners at 116 locations, 11 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 170 条线段分布在 78 条直线上. 每份有 149 个边界拐角, 分布在 116 个位置, 补集有 11 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-172",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · README.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · README.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/README.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/172.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/172.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/172.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 172 internal segments",
+    "title_zh": "正五边形四等分 · 172 条内部线段",
+    "principle_en": "The authors report that 56 straight strokes on a reusable template yield all 172 interior segments when the template is placed by the four original motions. The two counts measure different things.",
+    "principle_zh": "沿用原图的四个运动. 据作者报告, 在可重复使用的模板上画 56 条线段, 用这四个运动放置模板就能画出全图的 172 条内部线段. 两种计数不同.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 57,
+      "merged_polygons": 57,
+      "closed_components": 9,
+      "edge_components": 40,
+      "total_vertices": 205,
+      "vertices": 205,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 15
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-172.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 172 segments lie on 87 lines. Per part: 182 boundary corners at 137 locations, 15 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 172 条线段分布在 87 条直线上. 每份有 182 个边界拐角, 分布在 137 个位置, 补集有 15 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-180",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · README.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · README.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/README.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/180.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/180.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/180.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 180 internal segments",
+    "title_zh": "正五边形四等分 · 180 条内部线段",
+    "principle_en": "The authors report that 55 straight strokes on a reusable template yield all 180 interior segments when the template is placed by the four original motions. The two counts measure different things.",
+    "principle_zh": "沿用原图的四个运动. 据作者报告, 在可重复使用的模板上画 55 条线段, 用这四个运动放置模板就能画出全图的 180 条内部线段. 两种计数不同.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 51,
+      "merged_polygons": 51,
+      "closed_components": 9,
+      "edge_components": 31,
+      "total_vertices": 185,
+      "vertices": 185,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 8
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-180.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 180 segments lie on 87 lines. Per part: 157 boundary corners at 128 locations, 8 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 180 条线段分布在 87 条直线上. 每份有 157 个边界拐角, 分布在 128 个位置, 补集有 8 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-185",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · README.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · README.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/README.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/185.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/185.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/185.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 185 internal segments",
+    "title_zh": "正五边形四等分 · 185 条内部线段",
+    "principle_en": "The authors report that 58 straight strokes on a reusable template yield all 185 interior segments when the template is placed by the four original motions. The two counts measure different things.",
+    "principle_zh": "沿用原图的四个运动. 据作者报告, 在可重复使用的模板上画 58 条线段, 用这四个运动放置模板就能画出全图的 185 条内部线段. 两种计数不同.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 58,
+      "merged_polygons": 58,
+      "closed_components": 9,
+      "edge_components": 46,
+      "total_vertices": 201,
+      "vertices": 201,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 10
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-185.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 185 segments lie on 90 lines. Per part: 186 boundary corners at 140 locations, 10 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 185 条线段分布在 90 条直线上. 每份有 186 个边界拐角, 分布在 140 个位置, 补集有 10 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-198",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Exchange.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Exchange.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Exchange.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/198.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/198.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/198.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 198 internal segments",
+    "title_zh": "正五边形四等分 · 198 条内部线段",
+    "principle_en": "Exchanging four triangles per part reduces the original 208 segments to 198. The authors credit Gemini 4 Neon research assistants for the four-map identity and the new-direction construction, and OpenAI Codex for identifying and checking the exact patches.",
+    "principle_zh": "每份替换四个三角形, 将原图的 208 条线段减为 198 条. 据作者说明, Gemini 4 Neon 研究助手提出四个映射的恒等式和引入新方向的构造, OpenAI Codex 找到精确替换区域并核验.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 50,
+      "merged_polygons": 50,
+      "closed_components": 15,
+      "edge_components": 30,
+      "total_vertices": 178,
+      "vertices": 178,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 4
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-198.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 198 segments lie on 86 lines. Per part: 149 boundary corners at 131 locations, 4 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 198 条线段分布在 86 条直线上. 每份有 149 个边界拐角, 分布在 131 个位置, 补集有 4 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-396",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Connected.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Connected.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Connected.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Examples/connected-396.txt",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Examples/connected-396.txt",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Examples/connected-396.txt"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      },
+      {
+        "label_en": "Antigravity and cat-state · Starting tile for the earlier variants",
+        "label_zh": "Antigravity 与 cat-state · 早期变体所用原型",
+        "url": "https://github.com/cat-state/pent/blob/6e99a58a2b530220a2090ff0e76f3cf5bb8d43917526af60636f25102a1bffb3/beta0_1_certificate_q_sqrt5.json"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 396 internal segments · Path connected",
+    "title_zh": "正五边形四等分 · 396 条内部线段 · 道路连通",
+    "principle_en": "Point contacts join all the interior components into one path-connected part. The interior itself is disconnected.",
+    "principle_zh": "各内部分支借接触点连成道路连通的一份, 内部本身不连通.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 213,
+      "merged_polygons": 213,
+      "closed_components": 1,
+      "edge_components": 90,
+      "total_vertices": 780,
+      "vertices": 780,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 30
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-396.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 396 segments lie on 154 lines. Per part: 366 boundary corners at 252 locations, 30 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 396 条线段分布在 154 条直线上. 每份有 366 个边界拐角, 分布在 252 个位置, 补集有 30 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-399",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Connected.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Connected.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Connected.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Examples/connected-399.txt",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Examples/connected-399.txt",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Examples/connected-399.txt"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      },
+      {
+        "label_en": "Antigravity and cat-state · Starting tile for the earlier variants",
+        "label_zh": "Antigravity 与 cat-state · 早期变体所用原型",
+        "url": "https://github.com/cat-state/pent/blob/6e99a58a2b530220a2090ff0e76f3cf5bb8d43917526af60636f25102a1bffb3/beta0_1_certificate_q_sqrt5.json"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 399 internal segments · Path connected",
+    "title_zh": "正五边形四等分 · 399 条内部线段 · 道路连通",
+    "principle_en": "Point contacts join all the interior components into one path-connected part. The interior itself is disconnected.",
+    "principle_zh": "各内部分支借接触点连成道路连通的一份, 内部本身不连通.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 212,
+      "merged_polygons": 212,
+      "closed_components": 1,
+      "edge_components": 84,
+      "total_vertices": 776,
+      "vertices": 776,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 27
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-399.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 399 segments lie on 145 lines. Per part: 352 boundary corners at 247 locations, 27 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 399 条线段分布在 145 条直线上. 每份有 352 个边界拐角, 分布在 247 个位置, 补集有 27 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-588",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis",
+      "cat-state"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Connected.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Connected.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Connected.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Examples/connected-588.txt",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Examples/connected-588.txt",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Examples/connected-588.txt"
+      },
+      {
+        "label_en": "Antigravity and cat-state · Starting point",
+        "label_zh": "Antigravity 与 cat-state · 起点",
+        "url": "https://github.com/cat-state/pent/blob/6e99a58a2b530220a2090ff0e76f3cf5bb8d43917526af60636f25102a1bffb3/beta0_1_certificate_q_sqrt5.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 588 internal segments · Path connected",
+    "title_zh": "正五边形四等分 · 588 条内部线段 · 道路连通",
+    "principle_en": "Point contacts join all the interior components into one path-connected part. The interior itself is disconnected.",
+    "principle_zh": "各内部分支借接触点连成道路连通的一份, 内部本身不连通.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 221,
+      "merged_polygons": 221,
+      "closed_components": 1,
+      "edge_components": 166,
+      "total_vertices": 729,
+      "vertices": 729,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 62
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-588.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 588 segments lie on 165 lines. Per part: 657 boundary corners at 435 locations, 62 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 588 条线段分布在 165 条直线上. 每份有 657 个边界拐角, 分布在 435 个位置, 补集有 62 个有界连通分支. 单元顶点数另计."
+    },
+    "credit_roles": {
+      "cinna-davis": {
+        "role_en": "Modified construction",
+        "role_zh": "变体构造"
+      },
+      "cat-state": {
+        "name_en": "Antigravity and cat-state",
+        "name_zh": "Antigravity 与 cat-state",
+        "role_en": "151-region starting point",
+        "role_zh": "151 个内部分支的原型"
+      }
+    }
+  },
+  {
+    "id": "pentagon-4-davis-603",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis",
+      "cat-state"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Connected.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Connected.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Connected.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Examples/connected-603.txt",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Examples/connected-603.txt",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Examples/connected-603.txt"
+      },
+      {
+        "label_en": "Antigravity and cat-state · Starting point",
+        "label_zh": "Antigravity 与 cat-state · 起点",
+        "url": "https://github.com/cat-state/pent/blob/6e99a58a2b530220a2090ff0e76f3cf5bb8d43917526af60636f25102a1bffb3/beta0_1_certificate_q_sqrt5.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 603 internal segments · Path connected",
+    "title_zh": "正五边形四等分 · 603 条内部线段 · 道路连通",
+    "principle_en": "Point contacts join all the interior components into one path-connected part. The interior itself is disconnected.",
+    "principle_zh": "各内部分支借接触点连成道路连通的一份, 内部本身不连通.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 207,
+      "merged_polygons": 207,
+      "closed_components": 1,
+      "edge_components": 149,
+      "total_vertices": 688,
+      "vertices": 688,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 52
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-603.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 603 segments lie on 176 lines. Per part: 612 boundary corners at 417 locations, 52 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 603 条线段分布在 176 条直线上. 每份有 612 个边界拐角, 分布在 417 个位置, 补集有 52 个有界连通分支. 单元顶点数另计."
+    },
+    "credit_roles": {
+      "cinna-davis": {
+        "role_en": "Modified construction",
+        "role_zh": "变体构造"
+      },
+      "cat-state": {
+        "name_en": "Antigravity and cat-state",
+        "name_zh": "Antigravity 与 cat-state",
+        "role_en": "151-region starting point",
+        "role_zh": "151 个内部分支的原型"
+      }
+    }
+  },
+  {
+    "id": "pentagon-4-davis-619",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis",
+      "cat-state"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Connected.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Connected.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Connected.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Examples/connected-619.txt",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Examples/connected-619.txt",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Examples/connected-619.txt"
+      },
+      {
+        "label_en": "Antigravity and cat-state · Starting point",
+        "label_zh": "Antigravity 与 cat-state · 起点",
+        "url": "https://github.com/cat-state/pent/blob/6e99a58a2b530220a2090ff0e76f3cf5bb8d43917526af60636f25102a1bffb3/beta0_1_certificate_q_sqrt5.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 619 internal segments · Path connected",
+    "title_zh": "正五边形四等分 · 619 条内部线段 · 道路连通",
+    "principle_en": "Point contacts join all the interior components into one path-connected part. The interior itself is disconnected.",
+    "principle_zh": "各内部分支借接触点连成道路连通的一份, 内部本身不连通.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 207,
+      "merged_polygons": 207,
+      "closed_components": 1,
+      "edge_components": 147,
+      "total_vertices": 685,
+      "vertices": 685,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 46
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-619.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 619 segments lie on 173 lines. Per part: 607 boundary corners at 420 locations, 46 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 619 条线段分布在 173 条直线上. 每份有 607 个边界拐角, 分布在 420 个位置, 补集有 46 个有界连通分支. 单元顶点数另计."
+    },
+    "credit_roles": {
+      "cinna-davis": {
+        "role_en": "Modified construction",
+        "role_zh": "变体构造"
+      },
+      "cat-state": {
+        "name_en": "Antigravity and cat-state",
+        "name_zh": "Antigravity 与 cat-state",
+        "role_en": "151-region starting point",
+        "role_zh": "151 个内部分支的原型"
+      }
+    }
+  },
+  {
+    "id": "pentagon-4-davis-438",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Bounds.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Bounds.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Bounds.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Examples/three-types.txt",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Examples/three-types.txt",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Examples/three-types.txt"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 438 internal segments",
+    "title_zh": "正五边形四等分 · 438 条内部线段",
+    "principle_en": "Sort interior points by which side of the mirror they lie on before and after the turn. This construction uses three of the four possible sign pairs.",
+    "principle_zh": "按旋转前后内点在镜轴的哪一侧分类, 本例只用四种符号组合中的三种.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 135,
+      "merged_polygons": 135,
+      "closed_components": 23,
+      "edge_components": 80,
+      "total_vertices": 453,
+      "vertices": 453,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 24
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-438.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 438 segments lie on 113 lines. Per part: 375 boundary corners at 301 locations, 24 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 438 条线段分布在 113 条直线上. 每份有 375 个边界拐角, 分布在 301 个位置, 补集有 24 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-259",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Bounds.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Bounds.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Bounds.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Examples/two-closed.txt",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Examples/two-closed.txt",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Examples/two-closed.txt"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 259 internal segments",
+    "title_zh": "正五边形四等分 · 259 条内部线段",
+    "principle_en": "Point contacts join 66 interior components. One triangle remains separate.",
+    "principle_zh": "66 个内部分支经接触点连成一块, 另有一个分离的三角形.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 95,
+      "merged_polygons": 95,
+      "closed_components": 2,
+      "edge_components": 67,
+      "total_vertices": 317,
+      "vertices": 317,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 14
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-259.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 259 segments lie on 115 lines. Per part: 282 boundary corners at 205 locations, 14 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 259 条线段分布在 115 条直线上. 每份有 282 个边界拐角, 分布在 205 个位置, 补集有 14 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-187",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Appearance.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Appearance.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Appearance.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Examples/visual-187.txt",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Examples/visual-187.txt",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Examples/visual-187.txt"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 187 internal segments",
+    "title_zh": "正五边形四等分 · 187 条内部线段",
+    "principle_en": "One of the seven layouts compared by seam length and the number of small regions. The comparison is not a global minimum.",
+    "principle_zh": "作者按分割线总长和小区域数比较的七种方案之一. 组内比较不代表全局最优.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 67,
+      "merged_polygons": 67,
+      "closed_components": 10,
+      "edge_components": 27,
+      "total_vertices": 251,
+      "vertices": 251,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 3
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-187.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 187 segments lie on 84 lines. Per part: 141 boundary corners at 122 locations, 3 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 187 条线段分布在 84 条直线上. 每份有 141 个边界拐角, 分布在 122 个位置, 补集有 3 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-200",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Appearance.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Appearance.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Appearance.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Examples/visual-200.txt",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Examples/visual-200.txt",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Examples/visual-200.txt"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 200 internal segments",
+    "title_zh": "正五边形四等分 · 200 条内部线段",
+    "principle_en": "One of the seven layouts compared by seam length and the number of small regions. The comparison is not a global minimum.",
+    "principle_zh": "作者按分割线总长和小区域数比较的七种方案之一. 组内比较不代表全局最优.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 61,
+      "merged_polygons": 61,
+      "closed_components": 13,
+      "edge_components": 28,
+      "total_vertices": 226,
+      "vertices": 226,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 4
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-200.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 200 segments lie on 86 lines. Per part: 147 boundary corners at 128 locations, 4 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 200 条线段分布在 86 条直线上. 每份有 147 个边界拐角, 分布在 128 个位置, 补集有 4 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-2815",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Radii.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Radii.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Radii.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Radii/2815.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Radii/2815.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Radii/2815.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 144° turn, 2815 internal segments",
+    "title_zh": "正五边形四等分 · 旋转 144°, 2815 条内部线段",
+    "principle_en": "Before turning the diagram upright, take the fifth roots of unity as vertices. Rotate one part by $144^\\circ$ about $C$, then reflect both parts across the real axis.",
+    "principle_zh": "转正展示前, 以五次单位根为顶点. 把一份绕 $C$ 旋转 $144^\\circ$, 再把这两份关于实轴反射.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 2886,
+      "merged_polygons": 2886,
+      "closed_components": 169,
+      "edge_components": 628,
+      "total_vertices": 9779,
+      "vertices": 9779,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 146
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-2815.json"
+    },
+    "motions_latex": "z=e^{2\\pi i/5},\\quad \\tau=\\frac{\\sqrt5-1}{2},\\quad C=z/8",
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 2815 segments lie on 263 lines. Per part: 2938 boundary corners at 2374 locations, 146 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 2815 条线段分布在 263 条直线上. 每份有 2938 个边界拐角, 分布在 2374 个位置, 补集有 146 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-397",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Radii.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Radii.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Radii.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Radii/397.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Radii/397.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Radii/397.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 144° turn, 397 internal segments",
+    "title_zh": "正五边形四等分 · 旋转 144°, 397 条内部线段",
+    "principle_en": "Before turning the diagram upright, take the fifth roots of unity as vertices. Rotate one part by $144^\\circ$ about $C$, then reflect both parts across the real axis.",
+    "principle_zh": "转正展示前, 以五次单位根为顶点. 把一份绕 $C$ 旋转 $144^\\circ$, 再把这两份关于实轴反射.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 493,
+      "merged_polygons": 493,
+      "closed_components": 28,
+      "edge_components": 90,
+      "total_vertices": 1745,
+      "vertices": 1745,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 14
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-397.json"
+    },
+    "motions_latex": "z=e^{2\\pi i/5},\\quad \\tau=\\frac{\\sqrt5-1}{2},\\quad C=\\tau^2 z/4",
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 397 segments lie on 98 lines. Per part: 407 boundary corners at 336 locations, 14 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 397 条线段分布在 98 条直线上. 每份有 407 个边界拐角, 分布在 336 个位置, 补集有 14 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-4383",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Radii.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Radii.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Radii.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Radii/4383.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Radii/4383.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Radii/4383.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 144° turn, 4383 internal segments",
+    "title_zh": "正五边形四等分 · 旋转 144°, 4383 条内部线段",
+    "principle_en": "Before turning the diagram upright, take the fifth roots of unity as vertices. Rotate one part by $144^\\circ$ about $C$, then reflect both parts across the real axis.",
+    "principle_zh": "转正展示前, 以五次单位根为顶点. 把一份绕 $C$ 旋转 $144^\\circ$, 再把这两份关于实轴反射.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 3741,
+      "merged_polygons": 3741,
+      "closed_components": 273,
+      "edge_components": 986,
+      "total_vertices": 12826,
+      "vertices": 12826,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 219
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-4383.json"
+    },
+    "motions_latex": "z=e^{2\\pi i/5},\\quad \\tau=\\frac{\\sqrt5-1}{2},\\quad C=\\sqrt5\\,z/20",
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 4383 segments lie on 302 lines. Per part: 4649 boundary corners at 3781 locations, 219 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 4383 条线段分布在 302 条直线上. 每份有 4649 个边界拐角, 分布在 3781 个位置, 补集有 219 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-9343",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Radii.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Radii.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Radii.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Radii/9343.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Radii/9343.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Radii/9343.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 144° turn, 9343 internal segments",
+    "title_zh": "正五边形四等分 · 旋转 144°, 9343 条内部线段",
+    "principle_en": "Before turning the diagram upright, take the fifth roots of unity as vertices. Rotate one part by $144^\\circ$ about $C$, then reflect both parts across the real axis.",
+    "principle_zh": "转正展示前, 以五次单位根为顶点. 把一份绕 $C$ 旋转 $144^\\circ$, 再把这两份关于实轴反射.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 7191,
+      "merged_polygons": 7191,
+      "closed_components": 528,
+      "edge_components": 2375,
+      "total_vertices": 24132,
+      "vertices": 24132,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 419
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-9343.json"
+    },
+    "motions_latex": "z=e^{2\\pi i/5},\\quad \\tau=\\frac{\\sqrt5-1}{2},\\quad C=\\tau z/8",
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 9343 segments lie on 446 lines. Per part: 10333 boundary corners at 8163 locations, 419 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 9343 条线段分布在 446 条直线上. 每份有 10333 个边界拐角, 分布在 8163 个位置, 补集有 419 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-2235",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Seventy.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Seventy.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Seventy.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Seventy/2235.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Seventy/2235.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Seventy/2235.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 72° turn, 2235 internal segments",
+    "title_zh": "正五边形四等分 · 旋转 72°, 2235 条内部线段",
+    "principle_en": "Before turning the diagram upright, take the fifth roots of unity as vertices. Rotate one part by $72^\\circ$ about $C$, then reflect both parts across the real axis.",
+    "principle_zh": "转正展示前, 以五次单位根为顶点. 把一份绕 $C$ 旋转 $72^\\circ$, 再把这两份关于实轴反射.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 1368,
+      "merged_polygons": 1368,
+      "closed_components": 187,
+      "edge_components": 484,
+      "total_vertices": 4104,
+      "vertices": 4104,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 28
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-2235.json"
+    },
+    "motions_latex": "z=e^{2\\pi i/5},\\quad \\tau=\\frac{\\sqrt5-1}{2},\\quad C=-z^3/(4(2-\\tau))",
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 2235 segments lie on 195 lines. Per part: 2332 boundary corners at 2025 locations, 28 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 2235 条线段分布在 195 条直线上. 每份有 2332 个边界拐角, 分布在 2025 个位置, 补集有 28 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-463",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Seventy.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Seventy.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Seventy.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Seventy/463.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Seventy/463.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Seventy/463.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 72° turn, 463 internal segments",
+    "title_zh": "正五边形四等分 · 旋转 72°, 463 条内部线段",
+    "principle_en": "Before turning the diagram upright, take the fifth roots of unity as vertices. Rotate one part by $72^\\circ$ about $C$, then reflect both parts across the real axis.",
+    "principle_zh": "转正展示前, 以五次单位根为顶点. 把一份绕 $C$ 旋转 $72^\\circ$, 再把这两份关于实轴反射.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 128,
+      "merged_polygons": 128,
+      "closed_components": 28,
+      "edge_components": 77,
+      "total_vertices": 465,
+      "vertices": 465,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 8
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-463.json"
+    },
+    "motions_latex": "z=e^{2\\pi i/5},\\quad \\tau=\\frac{\\sqrt5-1}{2},\\quad C=(1-2\\tau+z)/4",
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 463 segments lie on 122 lines. Per part: 394 boundary corners at 339 locations, 8 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 463 条线段分布在 122 条直线上. 每份有 394 个边界拐角, 分布在 339 个位置, 补集有 8 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-517",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Seventy.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Seventy.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Seventy.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Seventy/517.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Seventy/517.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/exact/Seventy/517.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 72° turn, 517 internal segments",
+    "title_zh": "正五边形四等分 · 旋转 72°, 517 条内部线段",
+    "principle_en": "Before turning the diagram upright, take the fifth roots of unity as vertices. Rotate one part by $72^\\circ$ about $C$, then reflect both parts across the real axis.",
+    "principle_zh": "转正展示前, 以五次单位根为顶点. 把一份绕 $C$ 旋转 $72^\\circ$, 再把这两份关于实轴反射.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 130,
+      "merged_polygons": 130,
+      "closed_components": 31,
+      "edge_components": 72,
+      "total_vertices": 478,
+      "vertices": 478,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 4
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-517.json"
+    },
+    "motions_latex": "z=e^{2\\pi i/5},\\quad \\tau=\\frac{\\sqrt5-1}{2},\\quad C=\\tau z/4",
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed edges cancel to the pentagon boundary. The 517 segments lie on 106 lines. Per part: 393 boundary corners at 350 locations, 4 bounded components of the complement. Cell vertices are counted separately.",
+      "details_zh": "精确有向边相消后只余正五边形边界. 517 条线段分布在 106 条直线上. 每份有 393 个边界拐角, 分布在 350 个位置, 补集有 4 个有界连通分支. 单元顶点数另计."
+    }
+  },
+  {
+    "id": "hexagon-108-mueller",
+    "n": 6,
+    "k": 108,
+    "featured": false,
+    "contributors": [
+      "peter-mueller",
+      "matt-f",
+      "fedor-nilov"
+    ],
+    "contribution_type": "construction",
+    "date": "2021-11-03",
+    "sources": [
+      {
+        "label_en": "Peter Mueller · Hexagon",
+        "label_zh": "Peter Mueller · 正六边形构造",
+        "url": "https://mathoverflow.net/a/407647"
+      },
+      {
+        "label_en": "Matt F. · Trapezoid",
+        "label_zh": "Matt F. · 梯形",
+        "url": "https://mathoverflow.net/a/397758"
+      },
+      {
+        "label_en": "Fedor Nilov · Question",
+        "label_zh": "Fedor Nilov · 提问",
+        "url": "https://mathoverflow.net/questions/397414"
+      }
+    ],
+    "title_en": "Regular hexagon in 108 parts · Center inside a trapezoid",
+    "title_zh": "正六边形 108 等分 · 中心在梯形内部",
+    "principle_en": "A regular hexagon of side 12 is tiled by isosceles trapezoids with bases 1 and 3 and legs 2. The center is strictly inside the first tile. Each tile consists of eight unit equilateral triangles. The whole tiling uses only rotations and translations.",
+    "principle_zh": "边长为 12 的正六边形由两底长 1 和 3, 腰长 2 的等腰梯形铺成. 中心严格落在第一份内部. 每份由八个单位正三角形组成. 整个分割只用旋转和平移.",
+    "license_note_en": "Redrawn from integer lattice coordinates and whole-tile motions reconstructed from the public figure.",
+    "license_note_zh": "按公开图例重建整数格点和整份运动, 本站重绘.",
+    "topology": {
+      "raw_cells": 1,
+      "merged_polygons": 1,
+      "closed_components": 1,
+      "edge_components": 1,
+      "total_vertices": 4,
+      "vertices": 4,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": true,
+      "simply_connected": true,
+      "holes": 0
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/hexagon-108-mueller.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "In the basis $1,e^{i\\pi/3}$, the first tile has vertices $(-1,-1),(2,-1),(0,1),(-1,1)$. The origin is strictly to the left of every oriented edge. The integer lattice certificate gives exact cancellation of all internal edges.",
+      "details_zh": "在基底 $1,e^{i\\pi/3}$ 下, 第一份顶点为 $(-1,-1),(2,-1),(0,1),(-1,1)$. 原点严格位于各有向边左侧. 整数格点证书核验了所有内部有向边的精确相消."
+    },
+    "credit_roles": {
+      "peter-mueller": {
+        "role_en": "Tiling",
+        "role_zh": "铺砌构造"
+      },
+      "matt-f": {
+        "role_en": "Tile choice",
+        "role_zh": "拼块选择"
+      },
+      "fedor-nilov": {
+        "role_en": "Center condition",
+        "role_zh": "提出中心条件"
       }
     }
   }

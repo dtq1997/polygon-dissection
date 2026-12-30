@@ -58,6 +58,16 @@ def main() -> int:
     imp_ids = check_unique_ids(impossibility, "impossibility")
     check_unique_ids(open_problems["general_problems"], "open_problems.general_problems")
 
+    for problem in open_problems["general_problems"]:
+        pid = problem["id"]
+        for field in ("title", "statement", "known"):
+            assert all(problem.get(f"{field}_{lang}") for lang in ("en", "zh")), f"{pid}: missing {field}"
+        assert problem.get("related_cells"), f"{pid}: no related cells"
+        for n, k in problem["related_cells"]:
+            assert type(n) is type(k) is int and 3 <= n <= 200 and 1 <= k <= 200, f"{pid}: invalid grid link"
+        for src in problem["sources"]:
+            assert all(src.get(key) for key in ("label_en", "label_zh", "url")), f"{pid}: incomplete source"
+
     for record in constructions + families + existence + impossibility:
         rid = record["id"]
         ids = record["contributors"]

@@ -248,6 +248,17 @@ export function evalPredicate(pred, n, k) {
       return k % 4 === 0 && n % (k / 4) === 0;
     case "trisection_impossible":
       return k === 3 && n !== 4 && n % 3 !== 0;
+    // Restricted shape or grid results, never unconditional exclusions.
+    case "disc_two_three":
+      return n !== 4 && (k === 2 || k === 3);
+    case "square_odd":
+      return n === 4 && k % 2 === 1;
+    case "square_odd_prime":
+      return n === 4 && k > 2 && isPrime(k);
+    case "triangle_grid_parity":
+      return n === 3 && k % 4 === 2;
+    case "triangle_tile_angles":
+      return n >= 5 && n !== 6;
     case "tri_prime_gt3":
       return n === 3 && k > 3 && isPrime(k);
     case "tri_p_mod24_7": {

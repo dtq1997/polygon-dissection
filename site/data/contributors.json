@@ -36,6 +36,11 @@
         "label_en": "DCG 2020 (DOI)",
         "label_zh": "DCG 2020 (DOI)",
         "url": "https://doi.org/10.1007/s00454-019-00143-5"
+      },
+      {
+        "label_en": "M. Laczkovich · §3 (2012)",
+        "label_zh": "M. Laczkovich · §3 (2012)",
+        "url": "https://doi.org/10.1007/s00454-012-9404-x"
       }
     ],
     "short_en": "Miklós Laczkovich",
@@ -229,8 +234,8 @@
     "roles": [
       "restricted_theory"
     ],
-    "summary_en": "Proved that for $n = 3$ or $n \\geqslant 5$, a regular $n$-gon admits a monohedral tiling by 3 topological discs if and only if $3 \\mid n$, with the three tiles cyclically permuted by a $120^\\circ$ rotation about the center.",
-    "summary_zh": "证明当 $n = 3$ 或 $n \\geqslant 5$ 时, 正 $n$ 边形能分成 3 个同胚于闭圆盘的全等区域当且仅当 $3 \\mid n$, 且三份必由绕中心旋转 $120^\\circ$ 彼此轮换.",
+    "summary_en": "For $n=3$ or $n\\geqslant5$, a bisection into congruent topological discs is a cut along a symmetry axis for odd $n$. For even $n$ a central half-turn interchanges the tiles. Trisection is possible exactly when $3\\mid n$, and a central $120^\\circ$ rotation cycles the three tiles.",
+    "summary_zh": "当 $n=3$ 或 $n\\geqslant5$ 时, 若分成两个全等的闭圆盘型拼块, 奇数边时必沿对称轴平分, 偶数边时两份由绕中心旋转 $180^\\circ$ 互换. 三等分当且仅当 $3\\mid n$ 时可行, 此时三份由绕中心旋转 $120^\\circ$ 轮换.",
     "links": [
       {
         "label_en": "Aequationes Math. 2024",
@@ -745,8 +750,8 @@
     "roles": [
       "construction"
     ],
-    "summary_en": "Starting from dtq1997's four-part dissection of the regular pentagon, OpenAI Codex and Cinna Davis study partition segment counts, interior component counts, and path connectivity. They report a continuous family of constructions with rotation angle $72^\\circ$ and constraints on rotation angles for arbitrary placements.",
-    "summary_zh": "OpenAI Codex 与 Cinna Davis 从 dtq1997 的正五边形四等分出发, 研究分割线段数、内部分支数和道路连通性, 给出旋转角为 $72^\\circ$ 的连续构造族及任意摆法下的转角限制.",
+    "summary_en": "Cinna Davis proposed simplifying the four-part pentagon dissection by dtq1997 and comparing visual complexity. OpenAI Codex searched for constructions, checked coordinates and developed the arguments. Their joint work studies segment counts, connectivity, a continuous family with a 72° turn, alternative centers for 144° and lower bounds with fixed windows.",
+    "summary_zh": "Cinna Davis 提议简化 dtq1997 的正五边形四等分并比较图形的视觉复杂度. OpenAI Codex 搜索构造, 核验坐标并给出论证. 联合成果涉及线段数, 连通性, 旋转 72° 的连续构造族, 旋转 144° 的其他中心及固定窗口下的复杂度下界.",
     "links": [
       {
         "label_en": "Cinna Davis",
@@ -772,6 +777,31 @@
         "label_en": "OpenAI Codex and Cinna Davis · Kite.md",
         "label_zh": "OpenAI Codex and Cinna Davis · Kite.md",
         "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/a985ea2584ebc879642cc8b172f1c6831c6e61e0/Kite.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Prefix.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Prefix.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Prefix.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Seventy.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Seventy.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Seventy.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Radii.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Radii.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/Radii.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · KiteLimits.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · KiteLimits.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/KiteLimits.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · KiteLength.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · KiteLength.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/KiteLength.md"
       }
     ],
     "short_en": "OpenAI Codex and Cinna Davis",
@@ -843,6 +873,343 @@
         "label_en": "Tadej Petrič (tadejpetric) · Corner-count question",
         "label_zh": "Tadej Petrič (tadejpetric) · 拐角计数问题",
         "url": "https://github.com/dtq1997/polygon-dissection/issues/5"
+      }
+    ]
+  },
+  {
+    "id": "rao-ren-wang",
+    "handle": null,
+    "period": "2020",
+    "roles": [
+      "restricted_theory"
+    ],
+    "name_en": "Hui Rao, Lei Ren & Yang Wang",
+    "name_zh": "Hui Rao, Lei Ren 与 Yang Wang",
+    "short_en": "Rao–Ren–Wang",
+    "short_zh": "Rao–Ren–Wang",
+    "summary_en": "Excluded convex tiles with at least six sides in rectangles and proved a parity restriction for nonrectangular right trapezoids in squares.",
+    "summary_zh": "排除用至少六边的全等凸多边形铺砌矩形, 并证明用全等非矩形直角梯形铺砌正方形时份数必为偶数.",
+    "links": [
+      {
+        "label_en": "Rao, Ren & Wang · DMTCS 22:1 #21",
+        "label_zh": "Rao, Ren & Wang · DMTCS 22:1 #21",
+        "url": "https://doi.org/10.23638/DMTCS-22-1-21"
+      },
+      {
+        "label_en": "arXiv:2001.03289v3 · Thm. 1.1–1.2",
+        "label_zh": "arXiv:2001.03289v3 · Thm. 1.1–1.2",
+        "url": "https://arxiv.org/abs/2001.03289v3"
+      }
+    ]
+  },
+  {
+    "id": "wuyouqwq",
+    "handle": "Wuyouqwq",
+    "period": "2026",
+    "roles": [
+      "restricted_theory"
+    ],
+    "name_en": "Wuyouqwq",
+    "name_zh": "Wuyouqwq",
+    "short_en": "Wuyouqwq",
+    "short_zh": "Wuyouqwq",
+    "summary_en": "Public manuscripts on convex tiles in rectangles, the space of possible tile shapes for a square, and polygonal discs at five and seven copies.",
+    "summary_zh": "公开手稿研究矩形的全等凸分割, 正方形的拼块形状空间, 以及正方形分成五份和七份时的多边形限制.",
+    "links": [
+      {
+        "label_en": "Convex Tilings",
+        "label_zh": "Convex Tilings",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/README.md"
+      },
+      {
+        "label_en": "Wuyouqwq · odd-rigidity",
+        "label_zh": "Wuyouqwq · odd-rigidity",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Paper/Odd-Congruent-Tilings/odd-rigidity.md"
+      },
+      {
+        "label_en": "Wuyouqwq · square-space",
+        "label_zh": "Wuyouqwq · square-space",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Paper/Odd-Congruent-Tilings/square-space.md"
+      },
+      {
+        "label_en": "Wuyouqwq · Five",
+        "label_zh": "Wuyouqwq · Five",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Proofs/Small-Counts/Five.md"
+      },
+      {
+        "label_en": "Wuyouqwq · Seven",
+        "label_zh": "Wuyouqwq · Seven",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Proofs/Small-Counts/Seven.md"
+      }
+    ]
+  },
+  {
+    "id": "tyler-hughes",
+    "handle": null,
+    "period": "2026",
+    "roles": [
+      "restricted_theory"
+    ],
+    "name_en": "Tyler B. Hughes",
+    "name_zh": "Tyler B. Hughes",
+    "short_en": "Tyler B. Hughes",
+    "short_zh": "Tyler B. Hughes",
+    "summary_en": "Author and maintainer of an AI-generated and AI-checked proof that five copies of an edge-connected polyomino tile a rectangle only if the tile is rectangular. Includes a Lean development for lattice cells.",
+    "summary_zh": "作者和维护者. 项目注明证明由 AI 生成和检查. 对共边连通的多连方拼块, 五份铺满矩形时拼块必为矩形. 附方格模型的 Lean 证明.",
+    "links": [
+      {
+        "label_en": "Tyler B. Hughes · Math Discoveries",
+        "label_zh": "Tyler B. Hughes · Math Discoveries",
+        "url": "https://mathdiscoveries.org/results/polyomino-odd-order"
+      },
+      {
+        "label_en": "Lean 4 · v2.0.0",
+        "label_zh": "Lean 4 · v2.0.0",
+        "url": "https://github.com/mathdiscoveries/polyomino-odd-order/blob/768b42e5451fa6d31521927501d99768ebf9aa80/README.md"
+      }
+    ]
+  },
+  {
+    "id": "fransys-code",
+    "handle": "fransys-code",
+    "period": "2026",
+    "roles": [],
+    "name_en": "fransys-code",
+    "name_zh": "fransys-code",
+    "short_en": "fransys-code",
+    "short_zh": "fransys-code",
+    "summary_en": "Reports a finite search over nonrectangular polyominoes of at most 24 cells for 5, 7 and 9 copies. Claude assisted with the search and verification code.",
+    "summary_zh": "报告对至多 24 格的非矩形多连方拼块作 5, 7, 9 份铺砌的有限搜索. Claude 协助编写搜索和核验代码.",
+    "links": [
+      {
+        "label_en": "fransys-code · Search and verification",
+        "label_zh": "fransys-code · 搜索与核验",
+        "url": "https://github.com/fransys-code/math-computations/blob/5ee1a2fc201ce2b3aea3c95a9cf14e0267306603/polyomino-odd-rectangles/README.md"
+      }
+    ]
+  },
+  {
+    "id": "vltanh",
+    "handle": "vltanh",
+    "period": "2026",
+    "roles": [
+      "restricted_theory"
+    ],
+    "name_en": "The-Anh Vu-Le, ChatGPT & Codex",
+    "name_zh": "The-Anh Vu-Le, ChatGPT 与 Codex",
+    "short_en": "The-Anh Vu-Le, ChatGPT & Codex",
+    "short_zh": "The-Anh Vu-Le, ChatGPT 与 Codex",
+    "summary_en": "The-Anh Vu-Le directed the project on congruent triangular tiles. ChatGPT (GPT-6) drafted the argument, Lean development and arithmetic replays. Codex (GPT-6) reviewed the statements, compiled and repaired the proofs, and prepared the Palomar package.",
+    "summary_zh": "The-Anh Vu-Le 指导全等三角形铺砌项目. ChatGPT (GPT-6) 起草论证, Lean 证明和算术复算程序. Codex (GPT-6) 复核命题, 编译并修正证明, 整理 Palomar 材料.",
+    "links": [
+      {
+        "label_en": "The-Anh Vu-Le · Theorem 1",
+        "label_zh": "The-Anh Vu-Le · Theorem 1",
+        "url": "https://github.com/vltanh/lean4-regular-polygon-tiling/blob/a94a15adbfae1db60ea16042eb990451b94a724b/docs/paper/main.pdf"
+      },
+      {
+        "label_en": "Project credits",
+        "label_zh": "项目分工",
+        "url": "https://github.com/vltanh/lean4-regular-polygon-tiling/blob/a94a15adbfae1db60ea16042eb990451b94a724b/docs/CREDITS.md"
+      },
+      {
+        "label_en": "regular_polygon_classification",
+        "label_zh": "regular_polygon_classification",
+        "url": "https://github.com/vltanh/lean4-regular-polygon-tiling/blob/a94a15adbfae1db60ea16042eb990451b94a724b/Palomar/Solution.lean#L382-L388"
+      }
+    ]
+  },
+  {
+    "id": "ferudun",
+    "handle": null,
+    "period": "2026",
+    "roles": [
+      "construction",
+      "restricted_theory"
+    ],
+    "name_en": "Alper Ferudun",
+    "name_zh": "Alper Ferudun",
+    "short_en": "Alper Ferudun",
+    "short_zh": "Alper Ferudun",
+    "summary_en": "Counts congruent polyiamond tilings of an equilateral triangle of side $k$ by $k$ tiles, with and without quotienting by board symmetries. Gives examples, an orientation count and a prime conjecture.",
+    "summary_zh": "统计边长为 $k$ 的正三角形分成 $k$ 份全等多连三角拼块的方案数, 区分是否按母图对称性合并. 给出图例, 朝向计数和素数猜想.",
+    "links": [
+      {
+        "label_en": "Alper Ferudun · OEIS A397706",
+        "label_zh": "Alper Ferudun · OEIS A397706",
+        "url": "https://oeis.org/A397706"
+      },
+      {
+        "label_en": "Alper Ferudun · Example tilings",
+        "label_zh": "Alper Ferudun · 铺砌图例",
+        "url": "https://oeis.org/A397706/a397706.png"
+      },
+      {
+        "label_en": "Alper Ferudun · OEIS A399345",
+        "label_zh": "Alper Ferudun · OEIS A399345",
+        "url": "https://oeis.org/A399345"
+      }
+    ]
+  },
+  {
+    "id": "alyciabhz",
+    "handle": "AlyciaBHZ",
+    "period": "2026",
+    "roles": [
+      "formalization"
+    ],
+    "name_en": "AlyciaBHZ & Codex (GPT-6)",
+    "name_zh": "AlyciaBHZ 与 Codex (GPT-6)",
+    "short_en": "AlyciaBHZ & Codex (GPT-6)",
+    "short_zh": "AlyciaBHZ 与 Codex (GPT-6)",
+    "summary_en": "AlyciaBHZ submitted Lean proofs for the cell imbalance and the square and triple-square side constructions. The public records credit Codex (GPT-6) with the coordinate proofs.",
+    "summary_zh": "AlyciaBHZ 提交了格子朝向计数及边长为平方数和三倍平方数时的 Lean 证明. 公开记录注明坐标证明由 Codex (GPT-6) 给出.",
+    "links": [
+      {
+        "label_en": "AlyciaBHZ · A397706",
+        "label_zh": "AlyciaBHZ · A397706",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE4-FerudunPolyiamondImbalance/issues/2"
+      },
+      {
+        "label_en": "AlyciaBHZ · $3t^2$",
+        "label_zh": "AlyciaBHZ · $3t^2$",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE6-FerudunTripleSquareSideTiling/issues/2"
+      },
+      {
+        "label_en": "AlyciaBHZ · $t^2$",
+        "label_zh": "AlyciaBHZ · $t^2$",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE5-FerudunSquareSideTriangleTiling/issues/2"
+      }
+    ]
+  },
+  {
+    "id": "wanghuan-520",
+    "handle": "wanghuan-520",
+    "period": "2026",
+    "roles": [
+      "construction"
+    ],
+    "name_en": "wanghuan-520 & Codex (GPT-6)",
+    "name_zh": "wanghuan-520 与 Codex (GPT-6)",
+    "short_en": "wanghuan-520 & Codex (GPT-6)",
+    "short_zh": "wanghuan-520 与 Codex (GPT-6)",
+    "summary_en": "wanghuan-520 reports a replay for side 27 and credits Codex (GPT-6) with symmetry counts for independent choices of pinwheel handedness in Ferudun’s construction.",
+    "summary_zh": "wanghuan-520 报告了边长 27 的复算, 并注明 Codex (GPT-6) 给出了 Ferudun 构造中各处独立选取旋向时的对称性计数.",
+    "links": [
+      {
+        "label_en": "wanghuan-520 · Symmetry counts",
+        "label_zh": "wanghuan-520 · 对称性计数",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE3-FerudunTriangleTilingSymmetries/issues/2"
+      },
+      {
+        "label_en": "Side 27 · Reported replay",
+        "label_zh": "边长 27 · 复算报告",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE3-FerudunTriangleTilingSymmetries/issues/2#issuecomment-8122633816"
+      },
+      {
+        "label_en": "Orbit counts · Partial checks",
+        "label_zh": "等价类计数 · 局部核验",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE2-FerudunTriangleTilingOrbits/issues/2"
+      }
+    ]
+  },
+  {
+    "id": "alexandersson",
+    "handle": null,
+    "period": "2016",
+    "roles": [],
+    "name_en": "Per Alexandersson",
+    "name_zh": "Per Alexandersson",
+    "short_en": "Per Alexandersson",
+    "short_zh": "Per Alexandersson",
+    "summary_en": "Asked about six congruent parts of a regular pentagon, preferring connected parts on Math Stack Exchange and requiring them on MathOverflow.",
+    "summary_zh": "在 Math Stack Exchange 提出正五边形六等分问题, 希望每份连通. 在 MathOverflow 的提问中明确要求每份连通.",
+    "links": [
+      {
+        "label_en": "Per Alexandersson · Math Stack Exchange",
+        "label_zh": "Per Alexandersson · Math Stack Exchange",
+        "url": "https://math.stackexchange.com/questions/1986938"
+      },
+      {
+        "label_en": "Per Alexandersson · MathOverflow",
+        "label_zh": "Per Alexandersson · MathOverflow",
+        "url": "https://mathoverflow.net/questions/253494"
+      }
+    ]
+  },
+  {
+    "id": "fedor-nilov",
+    "handle": null,
+    "period": "2021",
+    "roles": [],
+    "name_en": "Fedor Nilov",
+    "name_zh": "Fedor Nilov",
+    "short_en": "Fedor Nilov",
+    "short_zh": "Fedor Nilov",
+    "summary_en": "Asked for which regular polygons the center can lie strictly inside a tile in a congruent dissection.",
+    "summary_zh": "提出哪些正多边形能全等分割且中心严格落在一份内部的问题.",
+    "links": [
+      {
+        "label_en": "Fedor Nilov · Question",
+        "label_zh": "Fedor Nilov · 提问",
+        "url": "https://mathoverflow.net/questions/397414"
+      }
+    ]
+  },
+  {
+    "id": "matt-f",
+    "handle": null,
+    "period": "2021",
+    "roles": [
+      "construction"
+    ],
+    "name_en": "Matt F.",
+    "name_zh": "Matt F.",
+    "short_en": "Matt F.",
+    "short_zh": "Matt F.",
+    "summary_en": "Suggested the isosceles trapezoid used in Mueller’s hexagon tiling. The attribution follows the question and Mueller’s answer.",
+    "summary_zh": "提出 Mueller 的正六边形铺砌所用的等腰梯形. 署名依照原问题和 Mueller 的回答.",
+    "links": [
+      {
+        "label_en": "Matt F. · Trapezoid",
+        "label_zh": "Matt F. · 梯形",
+        "url": "https://mathoverflow.net/a/397758"
+      },
+      {
+        "label_en": "Peter Mueller · Hexagon",
+        "label_zh": "Peter Mueller · 正六边形构造",
+        "url": "https://mathoverflow.net/a/407647"
+      }
+    ]
+  },
+  {
+    "id": "peter-mueller",
+    "handle": null,
+    "period": "2021",
+    "roles": [
+      "construction"
+    ],
+    "name_en": "Peter Mueller",
+    "name_zh": "Peter Mueller",
+    "short_en": "Peter Mueller",
+    "short_zh": "Peter Mueller",
+    "summary_en": "Tiled a regular hexagon with 108 congruent trapezoids so that the hexagon center is strictly inside one trapezoid.",
+    "summary_zh": "用 108 个全等梯形铺满正六边形, 使母图中心严格落在一个梯形内部.",
+    "links": [
+      {
+        "label_en": "Peter Mueller · Hexagon",
+        "label_zh": "Peter Mueller · 正六边形构造",
+        "url": "https://mathoverflow.net/a/407647"
+      },
+      {
+        "label_en": "Matt F. · Trapezoid",
+        "label_zh": "Matt F. · 梯形",
+        "url": "https://mathoverflow.net/a/397758"
+      },
+      {
+        "label_en": "Fedor Nilov · Question",
+        "label_zh": "Fedor Nilov · 提问",
+        "url": "https://mathoverflow.net/questions/397414"
       }
     ]
   }

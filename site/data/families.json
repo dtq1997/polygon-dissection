@@ -1787,5 +1787,83 @@
     ],
     "parametric_generator": null,
     "relations": []
+  },
+  {
+    "id": "fam-ferudun-pinwheel",
+    "category": "constructive",
+    "tier": "exact_symbolic",
+    "name_en": "Triangular grid · $3t^2$ congruent trapezoids",
+    "name_zh": "三角格上的 $3t^2$ 个全等梯形",
+    "scope_en": "$n=3,\\;k=3t^2,\\;t\\geqslant1$",
+    "scope_zh": "$n=3,\\;k=3t^2,\\;t\\geqslant1$",
+    "statement_en": "An equilateral triangle of side $3t^2$ admits $3t^2$ congruent isosceles trapezoids with bases $t,2t$ and legs $t$. The two senses of rotation can be chosen independently in each of $t^2$ subtriangles.",
+    "statement_zh": "边长 $3t^2$ 的正三角形可以分成 $3t^2$ 个彼此全等的等腰梯形, 底边长为 $t,2t$, 腰长为 $t$. 在 $t^2$ 个子三角形内可独立选择两种旋向.",
+    "predicate": {
+      "type": "tri_c_sq",
+      "cs": [
+        3
+      ]
+    },
+    "method_en": "Divide into triangles of side $3t$. In each, join the center to the first trisection point along each oriented side in cyclic order. Mirror choices do not require reflections of the tile since the trapezoid has a symmetry axis. The linked Lean proof is for the grid model and was not rebuilt here.",
+    "method_zh": "先分成边长 $3t$ 的正三角形. 每个子三角形沿所选绕向取各边的第一个三等分点并连到中心. 梯形有对称轴, 两种图样均可只用保向运动. 所引 Lean 证明针对格子模型, 本站未独立复编.",
+    "complexity_en": "This family gives $2^{t^2}$ tilings on the fixed board, not an enumeration of all tilings. Each part is a single convex quadrilateral.",
+    "complexity_zh": "在固定母图上此族给出 $2^{t^2}$ 种铺砌, 不是所有铺砌的总数. 每份为一个凸四边形.",
+    "connected": true,
+    "simply_connected": true,
+    "orientation_preserving": true,
+    "contributors": [
+      "ferudun",
+      "alyciabhz",
+      "wanghuan-520"
+    ],
+    "credit_roles": {
+      "ferudun": {
+        "role_en": "Grid construction",
+        "role_zh": "格子构造"
+      },
+      "alyciabhz": {
+        "role_en": "Lean proof in the grid model",
+        "role_zh": "格子模型的 Lean 证明"
+      },
+      "wanghuan-520": {
+        "role_en": "Independent choices and symmetry counts",
+        "role_zh": "独立选取旋向与对称性计数"
+      }
+    },
+    "date": "2026-09-29",
+    "sources": [
+      {
+        "label_en": "Alper Ferudun · OEIS A397706",
+        "label_zh": "Alper Ferudun · OEIS A397706",
+        "url": "https://oeis.org/A397706"
+      },
+      {
+        "label_en": "Alper Ferudun · Example tilings",
+        "label_zh": "Alper Ferudun · 铺砌图例",
+        "url": "https://oeis.org/A397706/a397706.png"
+      },
+      {
+        "label_en": "Lean · $3t^2$ · Target",
+        "label_zh": "Lean · $3t^2$ · Target",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE6-FerudunTripleSquareSideTiling/blob/d2e8391c229fc7cf568a0a621cb30ad24975a278/lean/targets/proposition/Target.lean"
+      },
+      {
+        "label_en": "Lean · $3t^2$ · Solution",
+        "label_zh": "Lean · $3t^2$ · Solution",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE6-FerudunTripleSquareSideTiling/blob/d2e8391c229fc7cf568a0a621cb30ad24975a278/lean/proofs/proposition/Solution.lean"
+      },
+      {
+        "label_en": "AlyciaBHZ · PR #3",
+        "label_zh": "AlyciaBHZ · PR #3",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE6-FerudunTripleSquareSideTiling/pull/3"
+      },
+      {
+        "label_en": "wanghuan-520 · Symmetry counts",
+        "label_zh": "wanghuan-520 · 对称性计数",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE3-FerudunTriangleTilingSymmetries/issues/2"
+      }
+    ],
+    "parametric_generator": null,
+    "relations": []
   }
 ]
