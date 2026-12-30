@@ -93,13 +93,16 @@ const TIMELINE_EVENTS = [
     date: "2026-12",
     title_en: "Open Collaborative Wave across Facebook, GitHub, Chaoli & Lean 4",
     title_zh: "2026 年 12 月开源协作进展",
-    desc_en: "Kuyanov shared glide reflections and strip constructions. Analysis contributed the odd $(2b, 3b)$ triangle-and-hexagon family and single equilateral-polygon $(n, 3n)$ constructions for $(5, 15)$, $(7, 21)$, $(8, 24)$, and $(9, 27)$. 4454aa and kermanx contributed board families and path-connected Lean-verified constructions. Libra published 33 existence drafts, the $ts^2$ hexagon slicing writeup, and two coordinate constructions. For five parts, Libra published a Lean 4 impossibility proof for the heptagon and computer-assisted proof drafts for the 11-, 13- and 17-gons. Libra still lists the 19-gon as open despite a preliminary draft. The open Lean 4 repository formalized trisection, universal four-part dissection, and six general positive conditions.",
-    desc_zh: "Kuyanov 在 Facebook 分享了滑移反射与条带拼法. Analysis 在超理论坛给出奇数 $(2b, 3b)$ 两块构造族, 并给出 $(5, 15)$, $(7, 21)$, $(8, 24)$ 与 $(9, 27)$ 的单块等边多边形 $(n, 3n)$ 构造. 4454aa 与 kermanx 贡献了扇区棋盘族和经 Lean 复验的道路连通构造. Libra 公开了 33 项存在性证明稿与正六边形 $ts^2$ 切分证明, 并给出两套具体坐标. 关于五等分, Libra 公开了正七边形不可分的 Lean 4 证明及正十一, 十三和十七边形不可分的计算机辅助证明稿. 正十九边形虽有反证初稿, Libra 仍列为未解. 开源 Lean 4 仓库完成了三等分, 普遍四等分及六条一般充分条件的形式化证明.",
+    desc_en: "Kuyanov shared glide reflections and strip constructions. Analysis contributed the odd $(2b, 3b)$ triangle-and-hexagon family and single equilateral-polygon $(n, 3n)$ constructions for $(5, 15)$, $(7, 21)$, $(8, 24)$, and $(9, 27)$. 4454aa and kermanx contributed board families and path-connected Lean-verified constructions. Libra published 33 existence drafts, the $ts^2$ hexagon slicing writeup, and exact coordinates for two 14-part dissections and twelve sector examples. For five parts, Libra published a Lean 4 impossibility proof for the heptagon and computer-assisted proof drafts for the 11-, 13- and 17-gons. Libra still lists the 19-gon as open despite a preliminary draft. The open Lean 4 repository formalized trisection, universal four-part dissection, and six general positive conditions.",
+    desc_zh: "Kuyanov 在 Facebook 分享了滑移反射与条带拼法. Analysis 在超理论坛给出奇数 $(2b, 3b)$ 两块构造族, 并给出 $(5, 15)$, $(7, 21)$, $(8, 24)$ 与 $(9, 27)$ 的单块等边多边形 $(n, 3n)$ 构造. 4454aa 与 kermanx 贡献了扇区棋盘族和经 Lean 复验的道路连通构造. Libra 公开了 33 项存在性证明稿与正六边形 $ts^2$ 切分证明, 并给出两组十四等分和 12 组扇区构造的精确坐标. 关于五等分, Libra 公开了正七边形不可分的 Lean 4 证明及正十一, 十三和十七边形不可分的计算机辅助证明稿. 正十九边形虽有反证初稿, Libra 仍列为未解. 开源 Lean 4 仓库完成了三等分, 普遍四等分及六条一般充分条件的形式化证明.",
   },
 ];
 
 // Exact same-motion pairs eligible for frame-locked side-by-side synchronized comparison
 const SYNC_COMPARE_PAIRS = [
+  ["gallery-10-15-two", "libra-sector-10-15"],
+  ["gallery-14-21-two", "libra-sector-14-21"],
+  ["pentagon-4-dtq", "pentagon-4-latticedefect"],
   ["dodecagon-16-kermanx-compact", "dodecagon-16-kermanx-connected"],
   ["pentagon-15-kuyanov", "pentagon-15-analysis-eq7"],
   ["gallery-9-27-rhombi", "nonagon-27-analysis-eq13"],
@@ -2241,6 +2244,11 @@ async function renderConstructionDetail() {
   let stageHtml = "";
   if (isCompare && isInteractive) {
     const pTopo = partner.topology;
+    const compareMeta = (record, connection) => {
+      const count = record.topology.edge_components;
+      const suffix = count == null ? "" : ` · ${t("constructions.edgeComp")} ${count}`;
+      return escapeHtml(resultMeta(record, connection) + suffix);
+    };
     const pConnLabel = pTopo.simply_connected
       ? t("constructions.connSimply")
       : pTopo.path_connected
@@ -2255,7 +2263,7 @@ async function renderConstructionDetail() {
           <div class="sync-pane-head">
             <div>
               <strong>${escapeHtml(shortTitle(c))}</strong>
-              <span class="sync-pane-meta">${escapeHtml(resultMeta(c, connLabel))}${topo.edge_components ? ` · ${topo.edge_components} ${state.lang === "zh" ? "分支" : "comp."}` : ""}</span>
+              <span class="sync-pane-meta">${compareMeta(c, connLabel)}</span>
             </div>
           </div>
           <div class="sync-canvas-box">
@@ -2266,7 +2274,7 @@ async function renderConstructionDetail() {
           <div class="sync-pane-head">
             <div>
               <strong>${escapeHtml(shortTitle(partner))}</strong>
-              <span class="sync-pane-meta">${escapeHtml(resultMeta(partner, pConnLabel))}${pTopo.raw_cells ? ` · ${pTopo.raw_cells} ${state.lang === "zh" ? "块" : "poly."}` : ""}</span>
+              <span class="sync-pane-meta">${compareMeta(partner, pConnLabel)}</span>
             </div>
             <button type="button" class="mini-text-btn" data-switch-cid="${escapeHtml(partner.id)}">${state.lang === "zh" ? "切为主览" : "Focus"} →</button>
           </div>

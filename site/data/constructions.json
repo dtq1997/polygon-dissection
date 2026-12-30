@@ -6144,5 +6144,811 @@
         "role_zh": "提出中心条件"
       }
     }
+  },
+  {
+    "id": "pentagon-4-latticedefect",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "latticedefect"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "Lattice Defect · Exact coordinates",
+        "label_zh": "Lattice Defect · 精确坐标",
+        "url": "https://github.com/latticedefect/unified-field-lean/blob/0fed5b70771a783960841c8a28bdf7c33c4a0ad2/compute/pentagon_four_2026-12-29/own_cut.json"
+      },
+      {
+        "label_en": "Lean · Path-connected parts",
+        "label_zh": "Lean · 道路连通分割",
+        "url": "https://github.com/latticedefect/unified-field-lean/blob/0fed5b70771a783960841c8a28bdf7c33c4a0ad2/Vendor/Whole/Dec29/PentagonFour/ConnectedCut.lean#L64-L88"
+      },
+      {
+        "label_en": "Lean · Pentagon symmetries",
+        "label_zh": "Lean · 五边形的对称变换",
+        "url": "https://github.com/latticedefect/unified-field-lean/blob/0fed5b70771a783960841c8a28bdf7c33c4a0ad2/Vendor/Whole/Dec29/PentagonFour/Obstruction.lean#L375-L388"
+      },
+      {
+        "label_en": "Search and contact checks",
+        "label_zh": "搜索与接触点核验",
+        "url": "https://github.com/latticedefect/unified-field-lean/blob/0fed5b70771a783960841c8a28bdf7c33c4a0ad2/compute/pentagon_four_2026-12-29/README.md"
+      },
+      {
+        "label_en": "dtq1997 · Original motions and checker",
+        "label_zh": "dtq1997 · 原始运动与校验程序",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6/Pentagon"
+      },
+      {
+        "label_en": "cat-state · Earlier connected construction",
+        "label_zh": "cat-state · 在先的连通构造",
+        "url": "https://github.com/cat-state/pent"
+      }
+    ],
+    "title_en": "Regular pentagon in 4 parts · Path-connected, 171 interior components",
+    "title_zh": "正五边形四等分 · 道路连通, 每份 171 个内部分支",
+    "principle_en": "Rotate the entire part by 144° about the original off-center pivot, then reflect both copies. The 493 convex cells in one part form 171 interior components joined at points. The diagram has 761 maximal straight internal segments on 146 lines.",
+    "principle_zh": "将一整份绕原图的偏心点旋转 144°, 再把这两份一起反射. 每份由 493 个凸多边形组成, 内部有 171 个连通分支, 计入接触点后道路连通. 全图有 761 条极大内部直线段, 分布在 146 条直线上.",
+    "license_note_en": "Redrawn from the exact coordinates of Lattice Defect and Claude Opus 5.6 (Apache-2.0).",
+    "license_note_zh": "依据 Lattice Defect 与 Claude Opus 5.6 的精确坐标重绘 (Apache-2.0).",
+    "topology": {
+      "raw_cells": 493,
+      "merged_polygons": 493,
+      "closed_components": 1,
+      "edge_components": 171,
+      "total_vertices": 1754,
+      "vertices": 1754,
+      "connected": true,
+      "path_connected": true,
+      "simply_connected": false,
+      "orientation_preserving": false,
+      "boundary_corners": 722,
+      "corner_locations": 503
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-latticedefect.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact boundary cancellation and contact checks. The coordinates agree with the Lean data up to collinear subdivisions. The atlas has not independently rebuilt the Lean proof.",
+      "details_zh": "已精确核对有向边相消及各分支的接触关系. 去掉边上的共线分点后, 坐标与 Lean 源码逐块一致. 本站尚未独立重编该证明."
+    }
+  },
+  {
+    "id": "libra-sector-6-9",
+    "n": 6,
+    "k": 9,
+    "featured": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Two components",
+        "label_zh": "Libra · 两个连通分支",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/even6/sector/oddhalf.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      },
+      {
+        "label_en": "dtq1997 · Earlier construction in 3n parts",
+        "label_zh": "dtq1997 · 在先的 3n 等分构造",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/triple-sides/README.zh-CN.md"
+      }
+    ],
+    "title_en": "Regular hexagon in 9 parts · Quadrilateral and concave hexagon",
+    "title_zh": "正六边形 9 等分 · 四边形与凹六边形",
+    "principle_en": "Each part pairs a quadrilateral with a concave hexagon. With circumradius 3, use 6 rotations of the whole part, including the identity. Translate it one unit along a radius and use every second rotation for the remaining 3 parts.",
+    "principle_zh": "一份由四边形和凹六边形组成. 取外接圆半径为 3, 绕中心旋转整份, 连同原位共 6 份. 再将原型沿半径平移 1, 每次转过两个中心角, 得到其余 3 份.",
+    "license_note_en": "Redrawn from the exact sector coordinates published by Libra (yingqi-z20).",
+    "license_note_zh": "依据 Libra (yingqi-z20) 公开的精确扇区坐标重绘.",
+    "topology": {
+      "raw_cells": 2,
+      "merged_polygons": 2,
+      "closed_components": 2,
+      "edge_components": 2,
+      "total_vertices": 10,
+      "vertices": 10,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": true
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/libra-sector-6-9.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Integer coordinates in all 6 sectors. After placing the 9 copies, the directed edges cancel against the sector boundaries.",
+      "details_zh": "用整数坐标逐一核验 6 个扇区. 将 9 份按各自的整体运动放置后, 每个扇区内各小块的有向边相消, 只留下扇区边界."
+    }
+  },
+  {
+    "id": "libra-sector-6-10",
+    "n": 6,
+    "k": 10,
+    "featured": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Five-cell boards",
+        "label_zh": "Libra · 五格棋盘",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/octagon/sector/README.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      }
+    ],
+    "title_en": "Regular hexagon in 10 parts · Five-cell boards, 270 triangles per part",
+    "title_zh": "正六边形 10 等分 · 五格棋盘, 每份 270 个三角形",
+    "principle_en": "One part contains 270 triangles. Use 6 central rotations, 2 translated rotations and 2 translated reflections of the entire part. Its 164 interior components form 71 components when boundaries are included.",
+    "principle_zh": "每份含 270 个三角形. 对整份作 6 次绕中心的旋转 (含原位), 另有 2 份平移后旋转, 2 份平移后反射并旋转. 每份内部有 164 个分支, 计入边界后有 71 个连通分支.",
+    "license_note_en": "Redrawn from the exact sector coordinates published by Libra (yingqi-z20).",
+    "license_note_zh": "依据 Libra (yingqi-z20) 公开的精确扇区坐标重绘.",
+    "topology": {
+      "raw_cells": 270,
+      "merged_polygons": 270,
+      "closed_components": 71,
+      "edge_components": 164,
+      "total_vertices": 810,
+      "vertices": 810,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": false
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/libra-sector-6-10.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Integer coordinates in all 6 sectors. After placing the 10 copies, the directed edges cancel against the sector boundaries.",
+      "details_zh": "用整数坐标逐一核验 6 个扇区. 将 10 份按各自的整体运动放置后, 每个扇区内各小块的有向边相消, 只留下扇区边界."
+    }
+  },
+  {
+    "id": "libra-sector-10-15",
+    "n": 10,
+    "k": 15,
+    "featured": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Two components",
+        "label_zh": "Libra · 两个连通分支",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/even6/sector/oddhalf.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      },
+      {
+        "label_en": "dtq1997 · Earlier construction in 3n parts",
+        "label_zh": "dtq1997 · 在先的 3n 等分构造",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/triple-sides/README.zh-CN.md"
+      }
+    ],
+    "title_en": "Regular decagon in 15 parts · Quadrilateral and concave hexagon",
+    "title_zh": "正十边形 15 等分 · 四边形与凹六边形",
+    "principle_en": "Each part pairs a quadrilateral with a concave hexagon. With circumradius 3, use 10 rotations of the whole part, including the identity. Translate it one unit along a radius and use every second rotation for the remaining 5 parts.",
+    "principle_zh": "一份由四边形和凹六边形组成. 取外接圆半径为 3, 绕中心旋转整份, 连同原位共 10 份. 再将原型沿半径平移 1, 每次转过两个中心角, 得到其余 5 份.",
+    "license_note_en": "Redrawn from the exact sector coordinates published by Libra (yingqi-z20).",
+    "license_note_zh": "依据 Libra (yingqi-z20) 公开的精确扇区坐标重绘.",
+    "topology": {
+      "raw_cells": 2,
+      "merged_polygons": 2,
+      "closed_components": 2,
+      "edge_components": 2,
+      "total_vertices": 10,
+      "vertices": 10,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": true
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/libra-sector-10-15.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Integer coordinates in all 10 sectors. After placing the 15 copies, the directed edges cancel against the sector boundaries.",
+      "details_zh": "用整数坐标逐一核验 10 个扇区. 将 15 份按各自的整体运动放置后, 每个扇区内各小块的有向边相消, 只留下扇区边界."
+    }
+  },
+  {
+    "id": "libra-sector-12-20",
+    "n": 12,
+    "k": 20,
+    "featured": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Five-cell boards",
+        "label_zh": "Libra · 五格棋盘",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/octagon/sector/README.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      }
+    ],
+    "title_en": "Regular dodecagon in 20 parts · Five-cell boards, 270 triangles per part",
+    "title_zh": "正十二边形 20 等分 · 五格棋盘, 每份 270 个三角形",
+    "principle_en": "One part contains 270 triangles. Use 12 central rotations, 4 translated rotations and 4 translated reflections of the entire part. Its 164 interior components form 71 components when boundaries are included.",
+    "principle_zh": "每份含 270 个三角形. 对整份作 12 次绕中心的旋转 (含原位), 另有 4 份平移后旋转, 4 份平移后反射并旋转. 每份内部有 164 个分支, 计入边界后有 71 个连通分支.",
+    "license_note_en": "Redrawn from the exact sector coordinates published by Libra (yingqi-z20).",
+    "license_note_zh": "依据 Libra (yingqi-z20) 公开的精确扇区坐标重绘.",
+    "topology": {
+      "raw_cells": 270,
+      "merged_polygons": 270,
+      "closed_components": 71,
+      "edge_components": 164,
+      "total_vertices": 810,
+      "vertices": 810,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": false
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/libra-sector-12-20.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Integer coordinates in all 12 sectors. After placing the 20 copies, the directed edges cancel against the sector boundaries.",
+      "details_zh": "用整数坐标逐一核验 12 个扇区. 将 20 份按各自的整体运动放置后, 每个扇区内各小块的有向边相消, 只留下扇区边界."
+    }
+  },
+  {
+    "id": "libra-sector-14-21",
+    "n": 14,
+    "k": 21,
+    "featured": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Two components",
+        "label_zh": "Libra · 两个连通分支",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/even6/sector/oddhalf.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      },
+      {
+        "label_en": "dtq1997 · Earlier construction in 3n parts",
+        "label_zh": "dtq1997 · 在先的 3n 等分构造",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/triple-sides/README.zh-CN.md"
+      }
+    ],
+    "title_en": "Regular 14-gon in 21 parts · Quadrilateral and concave hexagon",
+    "title_zh": "正十四边形 21 等分 · 四边形与凹六边形",
+    "principle_en": "Each part pairs a quadrilateral with a concave hexagon. With circumradius 3, use 14 rotations of the whole part, including the identity. Translate it one unit along a radius and use every second rotation for the remaining 7 parts.",
+    "principle_zh": "一份由四边形和凹六边形组成. 取外接圆半径为 3, 绕中心旋转整份, 连同原位共 14 份. 再将原型沿半径平移 1, 每次转过两个中心角, 得到其余 7 份.",
+    "license_note_en": "Redrawn from the exact sector coordinates published by Libra (yingqi-z20).",
+    "license_note_zh": "依据 Libra (yingqi-z20) 公开的精确扇区坐标重绘.",
+    "topology": {
+      "raw_cells": 2,
+      "merged_polygons": 2,
+      "closed_components": 2,
+      "edge_components": 2,
+      "total_vertices": 10,
+      "vertices": 10,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": true
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/libra-sector-14-21.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Integer coordinates in all 14 sectors. After placing the 21 copies, the directed edges cancel against the sector boundaries.",
+      "details_zh": "用整数坐标逐一核验 14 个扇区. 将 21 份按各自的整体运动放置后, 每个扇区内各小块的有向边相消, 只留下扇区边界."
+    }
+  },
+  {
+    "id": "libra-sector-18-27",
+    "n": 18,
+    "k": 27,
+    "featured": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Two components",
+        "label_zh": "Libra · 两个连通分支",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/even6/sector/oddhalf.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      },
+      {
+        "label_en": "dtq1997 · Earlier construction in 3n parts",
+        "label_zh": "dtq1997 · 在先的 3n 等分构造",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/triple-sides/README.zh-CN.md"
+      }
+    ],
+    "title_en": "Regular 18-gon in 27 parts · Quadrilateral and concave hexagon",
+    "title_zh": "正十八边形 27 等分 · 四边形与凹六边形",
+    "principle_en": "Each part pairs a quadrilateral with a concave hexagon. With circumradius 3, use 18 rotations of the whole part, including the identity. Translate it one unit along a radius and use every second rotation for the remaining 9 parts.",
+    "principle_zh": "一份由四边形和凹六边形组成. 取外接圆半径为 3, 绕中心旋转整份, 连同原位共 18 份. 再将原型沿半径平移 1, 每次转过两个中心角, 得到其余 9 份.",
+    "license_note_en": "Redrawn from the exact sector coordinates published by Libra (yingqi-z20).",
+    "license_note_zh": "依据 Libra (yingqi-z20) 公开的精确扇区坐标重绘.",
+    "topology": {
+      "raw_cells": 2,
+      "merged_polygons": 2,
+      "closed_components": 2,
+      "edge_components": 2,
+      "total_vertices": 10,
+      "vertices": 10,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": true
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/libra-sector-18-27.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Integer coordinates in all 18 sectors. After placing the 27 copies, the directed edges cancel against the sector boundaries.",
+      "details_zh": "用整数坐标逐一核验 18 个扇区. 将 27 份按各自的整体运动放置后, 每个扇区内各小块的有向边相消, 只留下扇区边界."
+    }
+  },
+  {
+    "id": "libra-sector-18-30",
+    "n": 18,
+    "k": 30,
+    "featured": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Five-cell boards",
+        "label_zh": "Libra · 五格棋盘",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/octagon/sector/README.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      }
+    ],
+    "title_en": "Regular 18-gon in 30 parts · Five-cell boards, 270 triangles per part",
+    "title_zh": "正十八边形 30 等分 · 五格棋盘, 每份 270 个三角形",
+    "principle_en": "One part contains 270 triangles. Use 18 central rotations, 6 translated rotations and 6 translated reflections of the entire part. Its 164 interior components form 71 components when boundaries are included.",
+    "principle_zh": "每份含 270 个三角形. 对整份作 18 次绕中心的旋转 (含原位), 另有 6 份平移后旋转, 6 份平移后反射并旋转. 每份内部有 164 个分支, 计入边界后有 71 个连通分支.",
+    "license_note_en": "Redrawn from the exact sector coordinates published by Libra (yingqi-z20).",
+    "license_note_zh": "依据 Libra (yingqi-z20) 公开的精确扇区坐标重绘.",
+    "topology": {
+      "raw_cells": 270,
+      "merged_polygons": 270,
+      "closed_components": 71,
+      "edge_components": 164,
+      "total_vertices": 810,
+      "vertices": 810,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": false
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/libra-sector-18-30.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Integer coordinates in all 18 sectors. After placing the 30 copies, the directed edges cancel against the sector boundaries.",
+      "details_zh": "用整数坐标逐一核验 18 个扇区. 将 30 份按各自的整体运动放置后, 每个扇区内各小块的有向边相消, 只留下扇区边界."
+    }
+  },
+  {
+    "id": "libra-sector-22-33",
+    "n": 22,
+    "k": 33,
+    "featured": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Two components",
+        "label_zh": "Libra · 两个连通分支",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/even6/sector/oddhalf.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      },
+      {
+        "label_en": "dtq1997 · Earlier construction in 3n parts",
+        "label_zh": "dtq1997 · 在先的 3n 等分构造",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/triple-sides/README.zh-CN.md"
+      }
+    ],
+    "title_en": "Regular 22-gon in 33 parts · Quadrilateral and concave hexagon",
+    "title_zh": "正二十二边形 33 等分 · 四边形与凹六边形",
+    "principle_en": "Each part pairs a quadrilateral with a concave hexagon. With circumradius 3, use 22 rotations of the whole part, including the identity. Translate it one unit along a radius and use every second rotation for the remaining 11 parts.",
+    "principle_zh": "一份由四边形和凹六边形组成. 取外接圆半径为 3, 绕中心旋转整份, 连同原位共 22 份. 再将原型沿半径平移 1, 每次转过两个中心角, 得到其余 11 份.",
+    "license_note_en": "Redrawn from the exact sector coordinates published by Libra (yingqi-z20).",
+    "license_note_zh": "依据 Libra (yingqi-z20) 公开的精确扇区坐标重绘.",
+    "topology": {
+      "raw_cells": 2,
+      "merged_polygons": 2,
+      "closed_components": 2,
+      "edge_components": 2,
+      "total_vertices": 10,
+      "vertices": 10,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": true
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/libra-sector-22-33.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Integer coordinates in all 22 sectors. After placing the 33 copies, the directed edges cancel against the sector boundaries.",
+      "details_zh": "用整数坐标逐一核验 22 个扇区. 将 33 份按各自的整体运动放置后, 每个扇区内各小块的有向边相消, 只留下扇区边界."
+    }
+  },
+  {
+    "id": "libra-sector-24-40",
+    "n": 24,
+    "k": 40,
+    "featured": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Five-cell boards",
+        "label_zh": "Libra · 五格棋盘",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/octagon/sector/README.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      }
+    ],
+    "title_en": "Regular 24-gon in 40 parts · Five-cell boards, 270 triangles per part",
+    "title_zh": "正二十四边形 40 等分 · 五格棋盘, 每份 270 个三角形",
+    "principle_en": "One part contains 270 triangles. Use 24 central rotations, 8 translated rotations and 8 translated reflections of the entire part. Its 164 interior components form 71 components when boundaries are included.",
+    "principle_zh": "每份含 270 个三角形. 对整份作 24 次绕中心的旋转 (含原位), 另有 8 份平移后旋转, 8 份平移后反射并旋转. 每份内部有 164 个分支, 计入边界后有 71 个连通分支.",
+    "license_note_en": "Redrawn from the exact sector coordinates published by Libra (yingqi-z20).",
+    "license_note_zh": "依据 Libra (yingqi-z20) 公开的精确扇区坐标重绘.",
+    "topology": {
+      "raw_cells": 270,
+      "merged_polygons": 270,
+      "closed_components": 71,
+      "edge_components": 164,
+      "total_vertices": 810,
+      "vertices": 810,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": false
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/libra-sector-24-40.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Integer coordinates in all 24 sectors. After placing the 40 copies, the directed edges cancel against the sector boundaries.",
+      "details_zh": "用整数坐标逐一核验 24 个扇区. 将 40 份按各自的整体运动放置后, 每个扇区内各小块的有向边相消, 只留下扇区边界."
+    }
+  },
+  {
+    "id": "libra-sector-26-39",
+    "n": 26,
+    "k": 39,
+    "featured": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Two components",
+        "label_zh": "Libra · 两个连通分支",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/even6/sector/oddhalf.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      },
+      {
+        "label_en": "dtq1997 · Earlier construction in 3n parts",
+        "label_zh": "dtq1997 · 在先的 3n 等分构造",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/triple-sides/README.zh-CN.md"
+      }
+    ],
+    "title_en": "Regular 26-gon in 39 parts · Quadrilateral and concave hexagon",
+    "title_zh": "正二十六边形 39 等分 · 四边形与凹六边形",
+    "principle_en": "Each part pairs a quadrilateral with a concave hexagon. With circumradius 3, use 26 rotations of the whole part, including the identity. Translate it one unit along a radius and use every second rotation for the remaining 13 parts.",
+    "principle_zh": "一份由四边形和凹六边形组成. 取外接圆半径为 3, 绕中心旋转整份, 连同原位共 26 份. 再将原型沿半径平移 1, 每次转过两个中心角, 得到其余 13 份.",
+    "license_note_en": "Redrawn from the exact sector coordinates published by Libra (yingqi-z20).",
+    "license_note_zh": "依据 Libra (yingqi-z20) 公开的精确扇区坐标重绘.",
+    "topology": {
+      "raw_cells": 2,
+      "merged_polygons": 2,
+      "closed_components": 2,
+      "edge_components": 2,
+      "total_vertices": 10,
+      "vertices": 10,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": true
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/libra-sector-26-39.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Integer coordinates in all 26 sectors. After placing the 39 copies, the directed edges cancel against the sector boundaries.",
+      "details_zh": "用整数坐标逐一核验 26 个扇区. 将 39 份按各自的整体运动放置后, 每个扇区内各小块的有向边相消, 只留下扇区边界."
+    }
+  },
+  {
+    "id": "libra-sector-30-45",
+    "n": 30,
+    "k": 45,
+    "featured": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Two components",
+        "label_zh": "Libra · 两个连通分支",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/even6/sector/oddhalf.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      },
+      {
+        "label_en": "dtq1997 · Earlier construction in 3n parts",
+        "label_zh": "dtq1997 · 在先的 3n 等分构造",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/triple-sides/README.zh-CN.md"
+      }
+    ],
+    "title_en": "Regular 30-gon in 45 parts · Quadrilateral and concave hexagon",
+    "title_zh": "正三十边形 45 等分 · 四边形与凹六边形",
+    "principle_en": "Each part pairs a quadrilateral with a concave hexagon. With circumradius 3, use 30 rotations of the whole part, including the identity. Translate it one unit along a radius and use every second rotation for the remaining 15 parts.",
+    "principle_zh": "一份由四边形和凹六边形组成. 取外接圆半径为 3, 绕中心旋转整份, 连同原位共 30 份. 再将原型沿半径平移 1, 每次转过两个中心角, 得到其余 15 份.",
+    "license_note_en": "Redrawn from the exact sector coordinates published by Libra (yingqi-z20).",
+    "license_note_zh": "依据 Libra (yingqi-z20) 公开的精确扇区坐标重绘.",
+    "topology": {
+      "raw_cells": 2,
+      "merged_polygons": 2,
+      "closed_components": 2,
+      "edge_components": 2,
+      "total_vertices": 10,
+      "vertices": 10,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": true
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/libra-sector-30-45.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Integer coordinates in all 30 sectors. After placing the 45 copies, the directed edges cancel against the sector boundaries.",
+      "details_zh": "用整数坐标逐一核验 30 个扇区. 将 45 份按各自的整体运动放置后, 每个扇区内各小块的有向边相消, 只留下扇区边界."
+    }
+  },
+  {
+    "id": "libra-sector-30-50",
+    "n": 30,
+    "k": 50,
+    "featured": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Libra · Five-cell boards",
+        "label_zh": "Libra · 五格棋盘",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/octagon/sector/README.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      }
+    ],
+    "title_en": "Regular 30-gon in 50 parts · Five-cell boards, 270 triangles per part",
+    "title_zh": "正三十边形 50 等分 · 五格棋盘, 每份 270 个三角形",
+    "principle_en": "One part contains 270 triangles. Use 30 central rotations, 10 translated rotations and 10 translated reflections of the entire part. Its 164 interior components form 71 components when boundaries are included.",
+    "principle_zh": "每份含 270 个三角形. 对整份作 30 次绕中心的旋转 (含原位), 另有 10 份平移后旋转, 10 份平移后反射并旋转. 每份内部有 164 个分支, 计入边界后有 71 个连通分支.",
+    "license_note_en": "Redrawn from the exact sector coordinates published by Libra (yingqi-z20).",
+    "license_note_zh": "依据 Libra (yingqi-z20) 公开的精确扇区坐标重绘.",
+    "topology": {
+      "raw_cells": 270,
+      "merged_polygons": 270,
+      "closed_components": 71,
+      "edge_components": 164,
+      "total_vertices": 810,
+      "vertices": 810,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": false
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/libra-sector-30-50.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Integer coordinates in all 30 sectors. After placing the 50 copies, the directed edges cancel against the sector boundaries.",
+      "details_zh": "用整数坐标逐一核验 30 个扇区. 将 50 份按各自的整体运动放置后, 每个扇区内各小块的有向边相消, 只留下扇区边界."
+    }
   }
 ]

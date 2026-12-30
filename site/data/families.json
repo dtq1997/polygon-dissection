@@ -569,6 +569,55 @@
     ]
   },
   {
+    "id": "fam-yingqi-2b-3b",
+    "category": "constructive",
+    "tier": "exact_symbolic",
+    "name_en": "Regular $2b$-gons in $3b$ parts · A quadrilateral and a concave hexagon",
+    "name_zh": "奇数 $b$ 时正 $2b$ 边形的 $3b$ 等分 · 四边形与凹六边形",
+    "statement_en": "For odd $b\\geqslant 3$, a regular $2b$-gon admits a dissection into $3b$ congruent parts. Each part consists of a quadrilateral and a disjoint concave hexagon. Only translations and rotations are needed.",
+    "statement_zh": "对任意奇数 $b\\geqslant 3$, 正 $2b$ 边形可分为 $3b$ 个全等部分, 每份由互不相交的一个四边形和一个凹六边形组成, 只需平移和旋转.",
+    "scope_en": "$n = 2b,\\; k = 3b = \\frac{3}{2}n$, odd $b \\geqslant 3$",
+    "scope_zh": "$n = 2b,\\; k = 3b = \\frac{3}{2}n$, 奇数 $b \\geqslant 3$",
+    "predicate": {
+      "type": "k_eq_3n_over_2_odd_half"
+    },
+    "method_zh": "取 $n=2b$. Libra 将 dtq1997 的正 $n$ 边形 $3n$ 等分构造中的两种镜像原型合并. 取外接圆半径为 3, 将原型绕中心依次旋转得到 $2b$ 份. 再将原型沿一条半径平移 1, 每次转过两个中心角, 得到中层的 $b$ 份.",
+    "method_en": "Libra joins the two mirror-image prototypes of the earlier $3n$-part construction by dtq1997 for even $n$. With circumradius 3, rotate the part around the center to get $2b$ copies. Translate the part one unit along a radius and use every second rotation to fill the middle layer with $b$ copies.",
+    "complexity_en": "Two components and ten corners per part. Analysis gives a different construction with a triangle and a hexagon, totaling nine corners.",
+    "complexity_zh": "每份有两个连通分支, 共 10 个拐角. 同一范围内 Analysis 的构造由三角形与六边形组成, 共 9 个拐角.",
+    "connected": false,
+    "simply_connected": false,
+    "orientation_preserving": true,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-27",
+    "sources": [
+      {
+        "label_en": "Libra · Two components",
+        "label_zh": "Libra · 两个连通分支",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/even6/sector/oddhalf.md"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
+      },
+      {
+        "label_en": "dtq1997 · Earlier construction in 3n parts",
+        "label_zh": "dtq1997 · 在先的 3n 等分构造",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/cca097a75c1275f8a2d561c9a6cfe4070d8b05ca/triple-sides/README.zh-CN.md"
+      }
+    ],
+    "parametric_generator": null,
+    "relations": []
+  },
+  {
     "id": "fam-yingqi-6a-10a",
     "category": "constructive",
     "tier": "exact_symbolic",
@@ -602,6 +651,16 @@
         "label_en": "Lean 4 · Positive.lean",
         "label_zh": "Lean 4 · Positive.lean",
         "url": "https://github.com/dtq1997/polygon-dissection/blob/main/RegularPolygon/Positive.lean"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Coordinates and checks",
+        "label_zh": "Libra · 坐标生成与核验",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/build.py"
       }
     ],
     "parametric_generator": null,

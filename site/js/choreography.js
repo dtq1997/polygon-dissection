@@ -2255,7 +2255,7 @@ export function buildChoreography(geom, partCenters) {
   if (id === "pentagon-30-dtq" && motions.length === 30) return buildPentagon30Dtq(motions);
 
   // Classic flagships & triangles / hexagons / pentagon-4
-  if (id === "pentagon-4-dtq" && motions.length === 4) return buildPentagon4Tour(motions);
+  if ((id === "pentagon-4-dtq" || id === "pentagon-4-latticedefect") && motions.length === 4) return buildPentagon4Tour(motions);
   if (id === "pentagon-4-kermanx" && motions.length === 4) return buildPentagon4Kermanx(motions);
   if (id === "octagon-6-dtq" && motions.length === 6) return buildOctagon6(motions);
   if (id === "triangle-5-patrakeev" && motions.length === 5) return buildPatrakeev35(motions);
@@ -2270,6 +2270,9 @@ export function buildChoreography(geom, partCenters) {
   if (id === "octagon-12-4454aa" && motions.length === 12) return buildOctagon124454aa(motions);
   if (id === "gallery-10-15-two" && motions.length === 15) return buildGallery2b3bTwo(motions, 5);
   if (id === "gallery-14-21-two" && motions.length === 21) return buildGallery2b3bTwo(motions, 7);
+  if (id.startsWith("libra-sector-") && 2 * motions.length === 3 * geom.n && geom.n % 4 === 2) {
+    return buildGallery2b3bTwo(motions, geom.n / 2);
+  }
   if (id === "gallery-18-30-seven" && motions.length === 30) return buildGallery6a10aSeven(motions, 3);
   if (id === "gallery-24-40-seven" && motions.length === 40) return buildGallery6a10aSeven(motions, 4);
   if (id === "gallery-6-10-rectangles" && motions.length === 10) return buildGallery610Rectangles(motions);

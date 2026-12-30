@@ -440,8 +440,8 @@
       "generalization",
       "independent_discovery"
     ],
-    "summary_en": "Libra gives exact coordinates for dissections of the regular decagon and the regular dodecagon into 14 congruent parts each. Libra also presents 33 draft dissection proofs and several infinite families. There is a Lean impossibility proof for five congruent parts in the regular heptagon and computer-assisted draft impossibility proofs for the regular 11-, 13-, and 17-gons. A preliminary draft for the 19-gon awaits verification.",
-    "summary_zh": "Libra 给出正十边形和正十二边形各自十四等分的精确坐标, 还给出 33 项可分性证明稿和若干无穷族. 正七边形五等分有 Lean 反证, 十一、十三和十七边形有计算机辅助反证稿. 十九边形有待核初稿.",
+    "summary_en": "Libra gives exact coordinates for dissections of the regular decagon and the regular dodecagon into 14 congruent parts each. Twelve further examples illustrate two sector constructions. Libra also presents 33 draft dissection proofs and several infinite families. There is a Lean impossibility proof for five congruent parts in the regular heptagon and computer-assisted draft impossibility proofs for the regular 11-, 13-, and 17-gons. A preliminary draft for the 19-gon awaits verification.",
+    "summary_zh": "Libra 给出正十边形和正十二边形各自十四等分的精确坐标, 以及两类扇区构造的 12 组坐标, 还给出 33 项可分性证明稿和若干无穷族. 正七边形五等分有 Lean 反证, 十一、十三和十七边形有计算机辅助反证稿. 十九边形有待核初稿.",
     "links": [
       {
         "label_en": "congruent-polygon-dissections (GitHub)",
@@ -457,6 +457,16 @@
         "label_en": "Libra · 2026-12-30",
         "label_zh": "Libra · 2026-12-30",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/progress-2026-12-30"
+      },
+      {
+        "label_en": "Libra · Twelve exact examples",
+        "label_zh": "Libra · 12 组精确坐标",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/concrete/sector_examples/README.md"
+      },
+      {
+        "label_en": "Libra · Two components",
+        "label_zh": "Libra · 两个连通分支",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/even6/sector/oddhalf.md"
       }
     ],
     "short_en": "Libra (yingqi-z20)",
@@ -765,8 +775,8 @@
     "roles": [
       "construction"
     ],
-    "summary_en": "Cinna Davis proposed simplifying dtq1997's four-part pentagon dissection and comparing visual complexity. OpenAI Codex searched for constructions, checked coordinates and developed the arguments. Their joint work includes a $168$-segment construction, connectivity results, a continuous family with a $72^\\circ$ turn, alternative centers for $144^\\circ$ turns, and lower bounds with fixed windows. Their unreviewed public draft, with no Lean proof, argues that each tile has disconnected interior for arbitrary motions, without ruling out path-connected closed tiles.",
-    "summary_zh": "Cinna Davis 提议简化 dtq1997 的正五边形四等分并比较图形的视觉复杂度. OpenAI Codex 搜索构造, 核验坐标并给出论证. 联合成果包括 $168$ 条内部线段的构造, 连通性结果, 旋转 $72^\\circ$ 的连续构造族, 旋转 $144^\\circ$ 的其他中心以及固定窗口下的复杂度下界. 他们的公开稿主张, 无论采用哪些运动, 每份的内部都不连通. 该稿待核, 尚无 Lean 证明. 这不排除道路连通的闭拼块.",
+    "summary_en": "Cinna Davis proposed simplifying dtq1997's four-part pentagon dissection and comparing visual complexity. OpenAI Codex searched for constructions, checked coordinates and developed the arguments. Their joint work includes a $168$-segment construction, a draft general lower bound of $19$ segments, connectivity results, a continuous family with a $72^\\circ$ turn, alternative centers for $144^\\circ$ turns, and lower bounds with fixed windows. Their unreviewed public draft, with no Lean proof, argues that each tile has disconnected interior for arbitrary motions, without ruling out path-connected closed tiles.",
+    "summary_zh": "Cinna Davis 提议简化 dtq1997 的正五边形四等分并比较图形的视觉复杂度. OpenAI Codex 搜索构造, 核验坐标并给出论证. 联合成果包括 $168$ 条内部线段的构造, 一般下界 $19$ 条的待核证明稿, 连通性结果, 旋转 $72^\\circ$ 的连续构造族, 旋转 $144^\\circ$ 的其他中心以及固定窗口下的复杂度下界. 他们的公开稿主张, 无论采用哪些运动, 每份的内部都不连通. 该稿待核, 尚无 Lean 证明. 这不排除道路连通的闭拼块.",
     "links": [
       {
         "label_en": "Cinna Davis",
@@ -824,9 +834,19 @@
         "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/9411a9ea1114d392654f5eb730e8beda14c59b9a/Interiors.md"
       },
       {
-        "label_en": "OpenAI Codex and Cinna Davis · 18 cuts",
-        "label_zh": "OpenAI Codex 与 Cinna Davis · 一般下界 18 条",
-        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/9411a9ea1114d392654f5eb730e8beda14c59b9a/Wider.md"
+        "label_en": "OpenAI Codex and Cinna Davis · General lower bound of 19",
+        "label_zh": "OpenAI Codex 与 Cinna Davis · 一般下界 19 条",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/b4b05c491e2002a2ada97c7fbe5b8cfa689f11da/Wider.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · 144° centers",
+        "label_zh": "OpenAI Codex 与 Cinna Davis · 144° 旋转中心",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/407ecf6d9ac74fdea3e436d46c562eefce3711cf/Fivefold.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · 72° mirror distances",
+        "label_zh": "OpenAI Codex 与 Cinna Davis · 72° 旋转中心到镜轴的距离",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/07c81cb6766727b7646cdd8455f4b54f67afec15/Scales.md"
       },
       {
         "label_en": "OpenAI Codex and Cinna Davis · 19 cuts with a common mirror",
@@ -896,8 +916,8 @@
     "name_zh": "Tadej Petrič",
     "short_en": "Tadej Petrič",
     "short_zh": "Tadej Petrič",
-    "summary_en": "Tadej Petrič proposed counting boundary corners per part, including separate turns at the same point, and compared the original pentagon layout with the 182-cut layout by OpenAI Codex and Cinna Davis. The atlas applies this convention to all 33 listed four-part pentagon constructions.",
-    "summary_zh": "Tadej Petrič 提议按每份的边界拐角数比较复杂度, 在同一位置分别计入不同扇区的转折, 并比较了正五边形四等分原图和 OpenAI Codex 与 Cinna Davis 的 182 条内部线段方案. 本站已按此法复算收录的全部 33 种四等分构造.",
+    "summary_en": "Tadej Petrič proposed counting boundary corners per part, including separate turns at the same point, and compared the original pentagon layout with the 182-cut layout by OpenAI Codex and Cinna Davis. The atlas applies this convention to all 34 listed four-part pentagon constructions.",
+    "summary_zh": "Tadej Petrič 提议按每份的边界拐角数比较复杂度, 在同一位置分别计入不同扇区的转折, 并比较了正五边形四等分原图和 OpenAI Codex 与 Cinna Davis 的 182 条内部线段方案. 本站已按此法复算收录的全部 34 种四等分构造.",
     "links": [
       {
         "label_en": "Tadej Petrič (tadejpetric) · Corner-count question",
@@ -1242,5 +1262,52 @@
         "url": "https://mathoverflow.net/questions/397414"
       }
     ]
+  },
+  {
+    "id": "latticedefect",
+    "name_en": "Lattice Defect & Claude Opus 5.6",
+    "name_zh": "Lattice Defect 与 Claude Opus 5.6",
+    "handle": "latticedefect",
+    "period": "Dec 2026",
+    "roles": [
+      "construction",
+      "formalization"
+    ],
+    "summary_en": "Lattice Defect and Claude Opus 5.6 used the four original motions to find a different path-connected part with 171 interior components. They published Lean source for the dissection and for the obstruction to using only symmetries of the pentagon.",
+    "summary_zh": "Lattice Defect 与 Claude Opus 5.6 沿用原来的四个运动, 另找到了每份内部有 171 个分支的道路连通构造. 他们还公开了这组分割的 Lean 源码, 以及只用正五边形自身的对称变换无法四等分的 Lean 论证.",
+    "links": [
+      {
+        "label_en": "Lattice Defect · GitHub",
+        "label_zh": "Lattice Defect · GitHub",
+        "url": "https://github.com/latticedefect"
+      },
+      {
+        "label_en": "Joint contribution",
+        "label_zh": "共同署名",
+        "url": "https://github.com/latticedefect/unified-field-lean/commit/0fed5b70771a783960841c8a28bdf7c33c4a0ad2"
+      },
+      {
+        "label_en": "Lattice Defect · Exact coordinates",
+        "label_zh": "Lattice Defect · 精确坐标",
+        "url": "https://github.com/latticedefect/unified-field-lean/blob/0fed5b70771a783960841c8a28bdf7c33c4a0ad2/compute/pentagon_four_2026-12-29/own_cut.json"
+      },
+      {
+        "label_en": "Lean · Path-connected parts",
+        "label_zh": "Lean · 道路连通分割",
+        "url": "https://github.com/latticedefect/unified-field-lean/blob/0fed5b70771a783960841c8a28bdf7c33c4a0ad2/Vendor/Whole/Dec29/PentagonFour/ConnectedCut.lean#L64-L88"
+      },
+      {
+        "label_en": "Lean · Pentagon symmetries",
+        "label_zh": "Lean · 五边形的对称变换",
+        "url": "https://github.com/latticedefect/unified-field-lean/blob/0fed5b70771a783960841c8a28bdf7c33c4a0ad2/Vendor/Whole/Dec29/PentagonFour/Obstruction.lean#L375-L388"
+      },
+      {
+        "label_en": "Search and contact checks",
+        "label_zh": "搜索与接触点核验",
+        "url": "https://github.com/latticedefect/unified-field-lean/blob/0fed5b70771a783960841c8a28bdf7c33c4a0ad2/compute/pentagon_four_2026-12-29/README.md"
+      }
+    ],
+    "short_en": "Lattice Defect & Claude Opus 5.6",
+    "short_zh": "Lattice Defect 与 Claude Opus 5.6"
   }
 ]

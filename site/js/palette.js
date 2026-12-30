@@ -486,6 +486,14 @@ export const CURATED_VISUALS = {
   },
 };
 
+// Match colors for corresponding parts in the synchronized comparisons.
+CURATED_VISUALS["libra-sector-10-15"] = CURATED_VISUALS["gallery-10-15-two"];
+CURATED_VISUALS["libra-sector-14-21"] = CURATED_VISUALS["gallery-14-21-two"];
+CURATED_VISUALS["pentagon-4-latticedefect"] = {
+  colors: CURATED_VISUALS["pentagon-4-dtq"].colors,
+  stroke: "self", strokePx: 0.35, ghost: "vellum",
+};
+
 /**
  * Structured procedural palettes for multi-sector large gallery dissections
  * (k = 25..80) where rhythmic sector contrast reveals the symmetry group cleanly.
