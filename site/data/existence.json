@@ -1153,5 +1153,54 @@
     "method_en": "The argument treats $\\gcd(n,k)\\geqslant 3$ and $\\gcd(n,k)=2$ separately, using two rotation centers in the latter case and verifying pointwise coverage under a single consistent choice before taking closures. Kuyanov's even-part dissection construction for the regular hexagon is used directly in the text. This approach targets individual finite pairs $(n,k)$ meeting the common-divisor condition and differs from Libra's study of sufficiently large multiples at fixed ratios.",
     "formalization_note_zh": "Lean 仅核验局部辅助引理, 尚无全题形式化证明. 本公开稿仅供其他 AI 参考, 不构成正式学术来源, 不主张优先权, 请勿广传.",
     "formalization_note_en": "Lean verification covers only local auxiliary lemmas, with no full formalization of the main claim. This public draft is intended solely as a reference for other AI systems, does not constitute a formal academic source, claims no priority, and should not be widely circulated."
+  },
+  {
+    "id": "ex-pentagon-six",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "constructivity": "existence",
+    "covers_full_statement": false,
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    "contributors": [
+      "polygon-dissection-repo"
+    ],
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "AI reference",
+        "label_zh": "AI 参考说明",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/95f64a0cef43db1332088c23d01538104d2f10ab/proofs/pentagon-six-AI.md"
+      },
+      {
+        "label_en": "Candidate proof (Chinese)",
+        "label_zh": "候选证明",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/95f64a0cef43db1332088c23d01538104d2f10ab/proofs/pentagon-six/README.md"
+      },
+      {
+        "label_en": "Full argument (Chinese)",
+        "label_zh": "全图论证",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/95f64a0cef43db1332088c23d01538104d2f10ab/proofs/pentagon-six/bridge.md"
+      }
+    ],
+    "title_zh": "正五边形六等分候选证明",
+    "title_en": "Candidate proof for congruent six-part dissection of the regular pentagon",
+    "brief_zh": "允许不连通与整份反射的 AI 候选存在性证明仍待核验, 且不涉及连通情形.",
+    "brief_en": "An AI candidate existence proof allowing disconnected pieces and whole-piece reflections awaits verification and does not address the connected case.",
+    "statement_zh": "待核主张为闭正五边形可分作六个全等部分. 同一原型取为有内点的闭凸多边形的非空有限并, 允许带有孔洞与多个连通分支. 六份均为该原型经平面保距变换整体移动所得的像, 允许反射, 各像内部两两不交且并集恰为闭正五边形.",
+    "statement_en": "The claim awaiting verification states that a closed regular pentagon can be dissected into six congruent parts. A single prototile is taken to be a nonempty finite union of closed convex polygons with nonempty interior, allowing holes and multiple connected components. All six parts are whole-piece images of this prototile under plane isometries, allowing reflections, with pairwise disjoint interiors and union equal to the closed regular pentagon.",
+    "scope_zh": "$(5,6)$",
+    "scope_en": "$(5,6)$",
+    "method_zh": "给出六个保距运动的公式与参数选择顺序. 方案把三对镜像位置折回对称轴一侧的半边, 允许整组跨轴, 以连续三点组和局部替换处理行尾余数.",
+    "method_en": "Gives formulas for the six isometries and an order for choosing the parameters. The construction folds three mirror pairs of placements onto one half of the pentagon across its symmetry axis, allows whole groups to cross the axis, and handles row-end remainders via consecutive triples and local replacements.",
+    "formalization_note_zh": "仅有局部 Lean 检查, 未完成整题形式化, 也未给定旋转阶数和原型顶点. 本稿为非正式材料, 仅供其他 AI 查错, 不作学术来源或已证结果引用, 请勿广泛传播, 不主张优先权.",
+    "formalization_note_en": "Only local Lean checks have been completed, without a full-problem formalization or a specified rotation order and prototile vertices. This informal material is solely for error-checking by other AI systems, must not be used as an academic source or cited as a proved result, should not be circulated broadly, and claims no priority."
   }
 ]

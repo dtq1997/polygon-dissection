@@ -6,8 +6,8 @@
       "title_zh": "完整刻画与阶乘条件猜想",
       "statement_en": "For $k\\geqslant5$, is dissection possible exactly when $\\gcd(n,k!)>1$, i.e. when $n$ has a prime divisor at most $k$? The weaker sufficiency question asks whether $\\gcd(n,k)>1$ always suffices.",
       "statement_zh": "当 $k\\geqslant5$ 时, 可分是否等价于 $\\gcd(n,k!)>1$, 即 $n$ 有不超过 $k$ 的素因数? 较弱的充分性问题是 $\\gcd(n,k)>1$ 是否总能保证可分.",
-      "known_en": "The repository conjecture predicts yes for $(5,6)$ and no for $(7,6)$. Both remain open. Its negative direction for prime $n=p>k>4$ is Libra's prime-sided conjecture. Every pair $(n, k)$ with $k \\mid 4n$ or $n \\mid 2k$ is attainable, and asymptotic density-one results cover fixed ratio intervals $c \\leqslant k/n \\leqslant C$ on a set of rows $n$ of natural density $1$. Exceptional rows still contain open pairs. Libra has published an orientation-preserving existence argument for $(10,16)$. The argument awaits review. A public AI candidate proof (Lv.1) claims that $\\gcd(n,k)\\geqslant 2$ suffices in a model allowing disconnected polygonal unions and whole-piece reflections, and awaits verification.",
-      "known_zh": "本仓库猜想预测 $(5,6)$ 可分而 $(7,6)$ 不可分. 两项均未解决. 素数边 $n=p>k>4$ 时的不可分方向正是 Libra 的素数边猜想. 满足 $k \\mid 4n$ 或 $n \\mid 2k$ 的配对均已解决, 渐近结果在自然密度为 $1$ 的边数集合上覆盖任意固定比值区间 $c \\leqslant k/n \\leqslant C$, 但例外行中仍有未决配对. Libra 已公开 $(10,16)$ 的保向可分性证明稿, 论证仍待审阅. 另有公开 AI 候选证明 (Lv.1) 在允许不连通多边形并与整份反射的模型下主张 $\\gcd(n,k)\\geqslant 2$ 充分, 仍待核验.",
+      "known_en": "The repository conjecture predicts yes for $(5,6)$ and no for $(7,6)$. The regular pentagon case $(5,6)$ has a public AI candidate proof awaiting verification in the model allowing disconnected pieces and whole-piece reflections, while the regular heptagon case $(7,6)$ remains open. Its negative direction for prime $n=p>k>4$ is Libra's prime-sided conjecture. Every pair $(n, k)$ with $k \\mid 4n$ or $n \\mid 2k$ is attainable, and asymptotic density-one results cover fixed ratio intervals $c \\leqslant k/n \\leqslant C$ on a set of rows $n$ of natural density $1$. Exceptional rows still contain open pairs. Libra has published an orientation-preserving existence argument for $(10,16)$. The argument awaits review. A public AI candidate proof (Lv.1) claims that $\\gcd(n,k)\\geqslant 2$ suffices in a model allowing disconnected polygonal unions and whole-piece reflections, and awaits verification.",
+      "known_zh": "本仓库猜想预测 $(5,6)$ 可分而 $(7,6)$ 不可分. 正五边形 $(5,6)$ 在允许不连通与整份反射的模型下已有公开 AI 候选证明稿待核, 正七边形 $(7,6)$ 仍未解决. 素数边 $n=p>k>4$ 时的不可分方向正是 Libra 的素数边猜想. 满足 $k \\mid 4n$ 或 $n \\mid 2k$ 的配对均已解决, 渐近结果在自然密度为 $1$ 的边数集合上覆盖任意固定比值区间 $c \\leqslant k/n \\leqslant C$, 但例外行中仍有未决配对. Libra 已公开 $(10,16)$ 的保向可分性证明稿, 论证仍待审阅. 另有公开 AI 候选证明 (Lv.1) 在允许不连通多边形并与整份反射的模型下主张 $\\gcd(n,k)\\geqslant 2$ 充分, 仍待核验.",
       "related_cells": [
         [
           3,
@@ -67,6 +67,11 @@
           "label_en": "Candidate proof (Chinese)",
           "label_zh": "候选证明",
           "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-short.md"
+        },
+        {
+          "label_en": "AI reference",
+          "label_zh": "AI 参考说明",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/95f64a0cef43db1332088c23d01538104d2f10ab/proofs/pentagon-six-AI.md"
         }
       ]
     },
@@ -720,12 +725,12 @@
     {
       "n": 5,
       "k": 6,
-      "status_en": "Smallest open case for the regular pentagon (Alexandersson MO 2016 asked connected version)",
-      "status_zh": "正五边形最小未决份数, Alexandersson 于 2016 年在 MathOverflow 提出其连通版本",
-      "progress_en": "Libra's drafts argue that a congruent six-part dissection must use both direct and reflected placements, that the prototile has no reflection axis, and that each part has diameter strictly smaller than the pentagon's. If the relative rotation group is finite of order $m$ with $5\\nmid m$, the drafts require $4\\varphi(m)\\leqslant m$ for even $m$ and $6\\varphi(m)\\leqslant m$ for odd $m$. Separately, a Lean 4 theorem bounds the rational rank of relative angles between like-oriented placements by one, modulo rational multiples of a full turn. These are necessary conditions only. The case remains open.",
-      "progress_zh": "Libra 的证明稿主张, 正五边形若能全等六分, 必须同时采用保向与反向放置, 原型没有反射对称轴, 且每份的直径严格小于正五边形的直径. 若相对旋转群为有限群, 其阶 $m$ 满足 $5\\nmid m$, 则偶数阶须满足 $4\\varphi(m)\\leqslant m$, 奇数阶须满足 $6\\varphi(m)\\leqslant m$. 另有 Lean 4 定理证明, 同向放置间的相对转角模去整圈的有理倍数后, 在有理数域上至多有一个独立角度. 这些都只是必要条件, 正五边形六等分仍未解决.",
-      "missing_en": "Neither finite rotation groups nor the remaining single-angle case have been fully excluded.",
-      "missing_zh": "有限转角群与仍含一个独立角度的情形都未排尽.",
+      "status_en": "Public AI candidate proof awaiting verification for the general version",
+      "status_zh": "一般版本有公开 AI 候选证明稿待核",
+      "progress_en": "Libra's drafts argue that a congruent six-part dissection must use both direct and reflected placements, that the prototile has no reflection axis, and that each part has diameter strictly smaller than the pentagon's. If the relative rotation group is finite of order $m$ with $5\\nmid m$, the drafts require $4\\varphi(m)\\leqslant m$ for even $m$ and $6\\varphi(m)\\leqslant m$ for odd $m$. Separately, a Lean 4 theorem bounds the rational rank of relative angles between like-oriented placements by one, modulo rational multiples of a full turn. These are necessary conditions only. A public AI candidate proof (Lv.1) gives an existence argument in the model allowing disconnected prototiles with holes and whole-piece reflections, awaits verification, and does not cover the connected case. Alexandersson initially hoped for connected pieces on Math Stack Exchange and later explicitly required connectivity on MathOverflow.",
+      "progress_zh": "Libra 的证明稿主张, 正五边形若能全等六分, 必须同时采用保向与反向放置, 原型没有反射对称轴, 且每份的直径严格小于正五边形的直径. 若相对旋转群为有限群, 其阶 $m$ 满足 $5\\nmid m$, 则偶数阶须满足 $4\\varphi(m)\\leqslant m$, 奇数阶须满足 $6\\varphi(m)\\leqslant m$. 另有 Lean 4 定理证明, 同向放置间的相对转角模去整圈的有理倍数后, 在有理数域上至多有一个独立角度. 这些都只是必要条件. 另有公开 AI 候选证明稿 (Lv.1) 在允许原型不连通与带孔及整份反射的模型下给出存在性论证, 仍待核验, 不涉及连通情形. Alexandersson 先在 Math Stack Exchange 希望每份连通, 后在 MathOverflow 明确要求连通.",
+      "missing_en": "The candidate existence argument still awaits verification, gives no concrete dissection instance, and does not address the connected case.",
+      "missing_zh": "候选存在性论证仍待核验, 未给出具体分割实例, 也未处理连通情形.",
       "sources": [
         {
           "label_en": "Per Alexandersson · Math Stack Exchange",
@@ -771,6 +776,11 @@
           "label_zh": "Lean 源码 (Expanded29.lean)",
           "label_en": "EvenAngles/Expanded29.lean",
           "url": "https://github.com/dtq1997/polygon-dissection/blob/main/EvenAngles/Expanded29.lean#L7"
+        },
+        {
+          "label_en": "AI reference",
+          "label_zh": "AI 参考说明",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/95f64a0cef43db1332088c23d01538104d2f10ab/proofs/pentagon-six-AI.md"
         }
       ]
     },
