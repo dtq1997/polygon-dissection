@@ -98,7 +98,7 @@ Each list in `loops` is a closed polygon, with the closing edge implicit. The ex
 
 For each row `[j,f,s,t]` in `motions`, conjugate every point if $f=1$, multiply by $s r^j$, then add the point $t$. Use that same row for every loop.
 
-Run `python3 gallery/check.py` from the repository root with Python 3.10 or later. The [checker](check.py) subtracts the outer boundary from the sum of the directed boundaries of all the copies. It checks exact cancellation with integer arithmetic and repeats the test with one copy omitted. It checks the boundary identity for the supplied oriented loops. It does not test polygon simplicity or the SVG files.
+Run `python3 gallery/check.py` from the repository root with Python 3.10 or later. The path and wheel families use their own coordinate formats. The [checker](check.py) calls their dedicated scripts as part of the same run. For individual loop files it subtracts the outer boundary from the sum of the directed boundaries of all the copies. It checks exact cancellation with integer arithmetic and repeats the test with one copy omitted. It checks the boundary identity for the supplied oriented loops. It does not test polygon simplicity or the SVG files.
 
 ## Sources
 

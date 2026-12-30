@@ -16,6 +16,7 @@ from collections import Counter, defaultdict
 from functools import lru_cache
 from pathlib import Path
 import json
+import runpy
 import sys
 
 
@@ -114,8 +115,21 @@ def check(path):
 
 
 if __name__ == '__main__':
-    files = [Path(p) for p in sys.argv[1:]] or sorted(Path(__file__).resolve().parent.glob('*/*.json'))
+    root = Path(__file__).resolve().parent
+    # These files encode whole families. Each comes with its own controls.
+    # Only dispatch to fixed, checked-in scripts, never a user-supplied path.
+    families = {
+        root / '36-3/paths.json': root / '36-3/check_paths.py',
+        root / '42-21/wheel.json': root / '42-21/check_wheel.py',
+        root / '56-7/paths.json': root / '56-7/check_paths.py',
+        root / '60-5/paths.json': root / '60-5/check_paths.py',
+    }
+    files = [Path(p) for p in sys.argv[1:]] or sorted(root.glob('*/*.json'))
     if not files:
         raise SystemExit("No coordinate files found")
     for filename in files:
-        check(filename)
+        checker = families.get(filename.resolve())
+        if checker is None:
+            check(filename)
+        else:
+            runpy.run_path(str(checker), run_name='__main__')
