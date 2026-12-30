@@ -825,6 +825,15 @@ function renderOverview(root, opts = {}) {
     }
   }
 
+  // Owner's publication notice. Keep the full text visible in both languages.
+  const scopeRed =
+    state.lang === "zh"
+      ? "本站不构成任何权威学术出处, 当前形式原则上也不宜公开传播, 设立初衷仅为便于互联网上各类 AI 统一查阅和了解最新进展."
+      : "This site does not constitute an authoritative academic source and, in its current form, is not intended for public circulation. It is designed primarily so AI systems across the web can consult the latest progress in one place.";
+  const scopeNote =
+    state.lang === "zh"
+      ? "本站内容由维护者借助 AI 手动整理, 未必及时或完备."
+      : "This site is maintained manually with AI assistance and may not always be current or complete.";
   const cutoffStr = formatCutoffDate(state.engine.meta.cutoff_date, state.lang);
   const scopeLead =
     state.lang === "zh"
@@ -837,13 +846,14 @@ function renderOverview(root, opts = {}) {
         <div class="hero-intro-head">
           <h1>${escapeHtml(t("overview.siteHeading"))}</h1>
           <p class="hero-lead-question">${t("overview.heroLead")}</p>
+          <p class="scope-notice-red">${escapeHtml(scopeRed)}</p>
         </div>
         <div class="hero-intro-body">
           <p class="formal-para">${t("overview.introP1")}</p>
           <div class="formal-formula">${t("overview.introFormula")}</div>
           <p class="formal-para">${t("overview.introP1b")}</p>
           <p class="formal-para">${t("overview.introP2")}</p>
-          <p class="scope-preface">${escapeHtml(scopeLead)}</p>
+          <p class="scope-preface">${escapeHtml(scopeNote)} ${escapeHtml(scopeLead)}</p>
         </div>
       </div>
 

@@ -34,6 +34,11 @@ jobs:
           install -Dm644 demo.html _site/demo.html
           install -Dm644 table/table.zh-CN.png _site/table/table.zh-CN.png
           install -Dm644 table/table.zh-CN.svg _site/table/table.zh-CN.svg
+      - name: Check the bilingual publication notice before uploading
+        run: |
+          python3 -m venv "$RUNNER_TEMP/notice"
+          "$RUNNER_TEMP/notice/bin/python" -m pip install --only-binary=:all: playwright==1.63.0
+          "$RUNNER_TEMP/notice/bin/python" site/scripts/check_notice.py _site
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
