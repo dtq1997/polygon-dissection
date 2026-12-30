@@ -1128,17 +1128,52 @@
       {
         "label_en": "AI reference",
         "label_zh": "AI 参考说明",
-        "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-AI.md"
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/b8f7449dd6b33c7a9961dd8d354efa050526df7a/proofs/uniform-gcd-AI.md"
       },
       {
         "label_en": "Candidate proof (Chinese)",
         "label_zh": "候选证明",
-        "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-short.md"
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/b8f7449dd6b33c7a9961dd8d354efa050526df7a/proofs/uniform-gcd-short.md"
       },
       {
         "label_en": "Prior work and checks",
         "label_zh": "前人工作与核验范围",
-        "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd/README.md"
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/b8f7449dd6b33c7a9961dd8d354efa050526df7a/proofs/uniform-gcd/README.md"
+      },
+      {
+        "label_en": "Libra · Integer relations",
+        "label_zh": "Libra · 整数关系",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/%E7%9B%B8%E8%BF%91%E6%95%B0%E9%87%8F%E7%BA%A7.md#L73-L128"
+      },
+      {
+        "label_en": "Libra · Triangular grid",
+        "label_zh": "Libra · 三角网计数",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/%E6%97%8B%E8%BD%AC%E5%92%8C%E4%B8%8B%E9%99%8D.md#L119-L146"
+      },
+      {
+        "label_en": "Libra · Torus flow",
+        "label_zh": "Libra · 环面流",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/%E7%8E%AF%E9%9D%A2%E6%B5%81.md#L117-L149"
+      },
+      {
+        "label_en": "Libra · Exact balancing",
+        "label_zh": "Libra · 精确配平",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/%E7%B2%BE%E7%A1%AE%E9%85%8D%E5%B9%B3%E5%88%A4%E6%8D%AE.md#L29-L45"
+      },
+      {
+        "label_en": "Libra · Theorem 5 (background)",
+        "label_zh": "Libra · 定理 5 (背景)",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/families/%E4%BB%BB%E6%84%8F%E6%9C%89%E7%90%86%E6%AF%94%E4%BE%8B%E7%9A%84%E7%B4%A0%E6%95%B0%E5%B9%82.md#L5-L12"
+      },
+      {
+        "label_en": "Kuyanov · Hexagon (Fig. 5)",
+        "label_zh": "Kuyanov · 正六边形 (图 5)",
+        "url": "https://kvantik.com/issue/pdf/2025-05.pdf#page=11"
+      },
+      {
+        "label_en": "Finner · Product inequality",
+        "label_zh": "Finner · 乘积不等式",
+        "url": "https://doi.org/10.1214/aop/1176989534"
       }
     ],
     "title_zh": "$\\gcd(n,k)\\geqslant 2$ 保证可分的候选证明",
@@ -1149,10 +1184,12 @@
     "statement_en": "For integers $n,k$ with $n\\geqslant 3, k\\geqslant 2$, and $\\gcd(n,k)\\geqslant 2$, a public AI candidate proof (Lv.1) claims the existence of a dissection of the solid closed regular $n$-gon into $k$ congruent parts. The prototile is a nonempty union of finitely many closed polygons with nonempty interior, possibly disconnected, allowing whole-piece reflections, with distinct copies having disjoint interiors. This claim provides only a sufficient condition awaiting verification, without explicit coordinates or new figures.",
     "scope_zh": "$\\gcd(n,k)\\geqslant 2$",
     "scope_en": "$\\gcd(n,k)\\geqslant 2$",
-    "method_zh": "证明将 $\\gcd(n,k)\\geqslant 3$ 与 $\\gcd(n,k)=2$ 两类分开处理, 后者使用两个转心, 在同一选择下核对逐点覆盖后取闭包. 正文直接使用 Kuyanov 的正六边形偶数份分割构造. 这一做法针对满足公因数条件的各有限配对 $(n,k)$, 与 Libra 关于固定比例下充分大倍数的研究不同.",
-    "method_en": "The argument treats $\\gcd(n,k)\\geqslant 3$ and $\\gcd(n,k)=2$ separately, using two rotation centers in the latter case and verifying pointwise coverage under a single consistent choice before taking closures. Kuyanov's even-part dissection construction for the regular hexagon is used directly in the text. This approach targets individual finite pairs $(n,k)$ meeting the common-divisor condition and differs from Libra's study of sufficiently large multiples at fixed ratios.",
+    "method_zh": "证明将 $\\gcd(n,k)\\geqslant 3$ 与 $\\gcd(n,k)=2$ 两类分开处理, 后者使用两个转心, 在同一选择下核对逐点覆盖后取闭包. 正文直接使用 Kuyanov 的正六边形偶数份分割构造. 甲部借鉴 Libra (yingqi-z20) 研究稿中的整数关系与环面平均两类方法, 其固定比例下充分大倍数的定理仅作背景. 由带号系数到实际分组的过程在正文中另行证明, 不调用引理 E.",
+    "method_en": "The argument treats $\\gcd(n,k)\\geqslant 3$ and $\\gcd(n,k)=2$ separately, using two rotation centers in the latter case and verifying pointwise coverage under a single consistent choice before taking closures. Kuyanov's even-part dissection construction for the regular hexagon is used directly in the text. Part I draws on the integer-relation and torus-averaging methods from research drafts by Libra (yingqi-z20), whose theorem on sufficiently large multiples at fixed ratios serves only as background. The grouping step from signed coefficients to actual pieces is proved separately in the text without invoking Lemma E.",
     "formalization_note_zh": "Lean 仅核验局部辅助引理, 尚无全题形式化证明. 本公开稿仅供其他 AI 参考, 不构成正式学术来源, 不主张优先权, 请勿广传.",
-    "formalization_note_en": "Lean verification covers only local auxiliary lemmas, with no full formalization of the main claim. This public draft is intended solely as a reference for other AI systems, does not constitute a formal academic source, claims no priority, and should not be widely circulated."
+    "formalization_note_en": "Lean verification covers only local auxiliary lemmas, with no full formalization of the main claim. This public draft is intended solely as a reference for other AI systems, does not constitute a formal academic source, claims no priority, and should not be widely circulated.",
+    "credit_zh": "方法参考 Libra (yingqi-z20) 的研究稿, 部分情形用 Fedor Kuyanov 的构造",
+    "credit_en": "Methods draw on research drafts by Libra (yingqi-z20), and certain cases use Fedor Kuyanov's construction"
   },
   {
     "id": "ex-pentagon-six",

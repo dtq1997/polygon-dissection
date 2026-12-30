@@ -66,7 +66,12 @@
         {
           "label_en": "Candidate proof (Chinese)",
           "label_zh": "候选证明",
-          "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-short.md"
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/b8f7449dd6b33c7a9961dd8d354efa050526df7a/proofs/uniform-gcd-short.md"
+        },
+        {
+          "label_en": "Sources for the noncoprime draft",
+          "label_zh": "不互素候选稿的方法出处",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/b8f7449dd6b33c7a9961dd8d354efa050526df7a/proofs/uniform-gcd/README.md#相近结果与方法背景"
         },
         {
           "label_en": "AI reference",
@@ -115,7 +120,12 @@
         {
           "label_en": "Candidate proof (Chinese)",
           "label_zh": "候选证明",
-          "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-short.md"
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/b8f7449dd6b33c7a9961dd8d354efa050526df7a/proofs/uniform-gcd-short.md"
+        },
+        {
+          "label_en": "Sources for the noncoprime draft",
+          "label_zh": "不互素候选稿的方法出处",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/b8f7449dd6b33c7a9961dd8d354efa050526df7a/proofs/uniform-gcd/README.md#相近结果与方法背景"
         }
       ]
     },
@@ -862,7 +872,7 @@
         {
           "label_en": "Candidate proof (Chinese)",
           "label_zh": "候选证明",
-          "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-short.md"
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/b8f7449dd6b33c7a9961dd8d354efa050526df7a/proofs/uniform-gcd-short.md"
         }
       ]
     },
@@ -916,7 +926,7 @@
         {
           "label_en": "Candidate proof (Chinese)",
           "label_zh": "候选证明",
-          "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-short.md"
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/b8f7449dd6b33c7a9961dd8d354efa050526df7a/proofs/uniform-gcd-short.md"
         }
       ]
     },
