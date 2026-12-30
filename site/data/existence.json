@@ -1110,5 +1110,48 @@
     "method_zh": "Libra 对第一段给出构造性论证. 后两段的上端点以及 $n>2^{30}$ 时的下端点采用了 dtq1997 的定理 1 和定理 3 中的显式界. 两项工作共享部分引理.",
     "credit_en": "Libra (yingqi-z20), using explicit bounds from dtq1997",
     "credit_zh": "Libra (yingqi-z20) 的区间论证采用 dtq1997 的显式界"
+  },
+  {
+    "id": "ex-uniform-gcd",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "constructivity": "existence",
+    "covers_full_statement": false,
+    "predicate": {
+      "type": "gcd_at_least_two"
+    },
+    "contributors": [
+      "polygon-dissection-repo"
+    ],
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "AI reference",
+        "label_zh": "AI 参考说明",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-AI.md"
+      },
+      {
+        "label_en": "Candidate proof (Chinese)",
+        "label_zh": "候选证明",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-short.md"
+      },
+      {
+        "label_en": "Prior work and checks",
+        "label_zh": "前人工作与核验范围",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd/README.md"
+      }
+    ],
+    "title_zh": "$\\gcd(n,k)\\geqslant 2$ 保证可分的候选证明",
+    "title_en": "Candidate proof that $\\gcd(n,k)\\geqslant 2$ suffices for dissection",
+    "brief_zh": "对整数 $n\\geqslant 3, k\\geqslant 2$ 且 $\\gcd(n,k)\\geqslant 2$, 公开 AI 候选证明 (Lv.1, 待核) 在允许原型不连通与整份反射的多边形并模型下主张实心闭正 $n$ 边形可 $k$ 等分.",
+    "brief_en": "For integers $n\\geqslant 3, k\\geqslant 2$ with $\\gcd(n,k)\\geqslant 2$, a public AI candidate proof (Lv.1, awaiting verification) claims that the solid closed regular $n$-gon admits a $k$-part dissection in a polygonal-union model allowing disconnected pieces and whole-piece reflections.",
+    "statement_zh": "对满足 $n\\geqslant 3, k\\geqslant 2$ 且 $\\gcd(n,k)\\geqslant 2$ 的整数 $n,k$, 公开 AI 候选证明 (Lv.1) 主张存在把实心闭正 $n$ 边形恰分成 $k$ 个全等份的分割. 原型为有限个有非空内部的闭多边形的非空并, 可以不连通, 允许整份反射, 不同像内部不交. 该结论仅是待核的充分条件, 未给出具体坐标或新图.",
+    "statement_en": "For integers $n,k$ with $n\\geqslant 3, k\\geqslant 2$, and $\\gcd(n,k)\\geqslant 2$, a public AI candidate proof (Lv.1) claims the existence of a dissection of the solid closed regular $n$-gon into $k$ congruent parts. The prototile is a nonempty union of finitely many closed polygons with nonempty interior, possibly disconnected, allowing whole-piece reflections, with distinct copies having disjoint interiors. This claim provides only a sufficient condition awaiting verification, without explicit coordinates or new figures.",
+    "scope_zh": "$\\gcd(n,k)\\geqslant 2$",
+    "scope_en": "$\\gcd(n,k)\\geqslant 2$",
+    "method_zh": "证明将 $\\gcd(n,k)\\geqslant 3$ 与 $\\gcd(n,k)=2$ 两类分开处理, 后者使用两个转心, 在同一选择下核对逐点覆盖后取闭包. 正文直接使用 Kuyanov 的正六边形偶数份分割构造. 这一做法针对满足公因数条件的各有限配对 $(n,k)$, 与 Libra 关于固定比例下充分大倍数的研究不同.",
+    "method_en": "The argument treats $\\gcd(n,k)\\geqslant 3$ and $\\gcd(n,k)=2$ separately, using two rotation centers in the latter case and verifying pointwise coverage under a single consistent choice before taking closures. Kuyanov's even-part dissection construction for the regular hexagon is used directly in the text. This approach targets individual finite pairs $(n,k)$ meeting the common-divisor condition and differs from Libra's study of sufficiently large multiples at fixed ratios.",
+    "formalization_note_zh": "Lean 仅核验局部辅助引理, 尚无全题形式化证明. 本公开稿仅供其他 AI 参考, 不构成正式学术来源, 不主张优先权, 请勿广传.",
+    "formalization_note_en": "Lean verification covers only local auxiliary lemmas, with no full formalization of the main claim. This public draft is intended solely as a reference for other AI systems, does not constitute a formal academic source, claims no priority, and should not be widely circulated."
   }
 ]

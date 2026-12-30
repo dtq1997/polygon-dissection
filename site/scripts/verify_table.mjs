@@ -31,3 +31,34 @@ for (const [, mark, row, col] of chart.matchAll(/<use xlink:href="#case-([^"]+)"
 }
 assert.equal(seen.size, 900, 'Missing chart cells');
 console.log('PASS: 840 mathematical cells and 60 conventions.', counts);
+
+// Expanding the matrix must add the draft to every applicable cell without
+// replacing existing attributions or changing the verified-only view.
+const draft = 'ex-uniform-gcd';
+assert.equal(engine.theoremMap.get(draft)?.tier, 'Lv.1');
+const withoutDraft = new AtlasEngine({
+  meta: engine.meta, contributors: engine.contributors, constructions: engine.constructions,
+  families: engine.families, existence: engine.existence.filter(e => e.id !== draft),
+  impossibility: engine.impossibility, openProblems: engine.openProblems, tableAnnotations: engine.tableAnnotations,
+});
+for (let n = 3; n <= 200; n++) {
+  const divisors = Array.from({length: n - 1}, (_, i) => i + 2).filter(d => n % d === 0);
+  for (let k = 1; k <= 200; k++) {
+    const applies = divisors.some(d => k % d === 0);
+    const key = n + ',' + k;
+    const before = withoutDraft.classifyCell(n, k);
+    const after = engine.classifyCell(n, k);
+    assert.equal(engine.evalTheoremOverlay(n, k, [draft]).hit, applies, key);
+    assert.equal(after.info.existence.filter(e => e.id === draft).length, Number(applies), key);
+    assert.deepEqual(after.info.existence.filter(e => e.id !== draft), before.info.existence, key);
+    for (const field of ['constructions', 'families', 'impossibility', 'lv0Notes']) {
+      assert.deepEqual(after.info[field], before.info[field], key);
+    }
+    if (after.status !== before.status) {
+      assert(applies && ['unknown', 'lv0'].includes(before.status) && after.status === 'lv1', key);
+    }
+    assert.deepEqual(engine.classifyCell(n, k, {verifiedOnly: true}),
+      withoutDraft.classifyCell(n, k, {verifiedOnly: true}), key);
+  }
+}
+console.log('PASS: draft scope, existing records and verified-only results through 200 × 200.');

@@ -6,8 +6,8 @@
       "title_zh": "完整刻画与阶乘条件猜想",
       "statement_en": "For $k\\geqslant5$, is dissection possible exactly when $\\gcd(n,k!)>1$, i.e. when $n$ has a prime divisor at most $k$? The weaker sufficiency question asks whether $\\gcd(n,k)>1$ always suffices.",
       "statement_zh": "当 $k\\geqslant5$ 时, 可分是否等价于 $\\gcd(n,k!)>1$, 即 $n$ 有不超过 $k$ 的素因数? 较弱的充分性问题是 $\\gcd(n,k)>1$ 是否总能保证可分.",
-      "known_en": "The repository conjecture predicts yes for $(5,6)$ and no for $(7,6)$. Both remain open. Its negative direction for prime $n=p>k>4$ is Libra’s prime-sided conjecture. Every pair $(n, k)$ with $k \\mid 4n$ or $n \\mid 2k$ is attainable, and asymptotic density-one results cover fixed ratio intervals $c \\leqslant k/n \\leqslant C$ on a set of rows $n$ of natural density $1$. Exceptional rows still contain open pairs. Libra has published an orientation-preserving existence argument for $(10,16)$. The argument awaits review.",
-      "known_zh": "本仓库猜想预测 $(5,6)$ 可分而 $(7,6)$ 不可分. 两项均未解决. 素数边 $n=p>k>4$ 时的不可分方向正是 Libra 的素数边猜想. 满足 $k \\mid 4n$ 或 $n \\mid 2k$ 的配对均已解决, 渐近结果在自然密度为 $1$ 的边数集合上覆盖任意固定比值区间 $c \\leqslant k/n \\leqslant C$, 但例外行中仍有未决配对. Libra 已公开 $(10,16)$ 的保向可分性证明稿, 论证仍待审阅.",
+      "known_en": "The repository conjecture predicts yes for $(5,6)$ and no for $(7,6)$. Both remain open. Its negative direction for prime $n=p>k>4$ is Libra's prime-sided conjecture. Every pair $(n, k)$ with $k \\mid 4n$ or $n \\mid 2k$ is attainable, and asymptotic density-one results cover fixed ratio intervals $c \\leqslant k/n \\leqslant C$ on a set of rows $n$ of natural density $1$. Exceptional rows still contain open pairs. Libra has published an orientation-preserving existence argument for $(10,16)$. The argument awaits review. A public AI candidate proof (Lv.1) claims that $\\gcd(n,k)\\geqslant 2$ suffices in a model allowing disconnected polygonal unions and whole-piece reflections, and awaits verification.",
+      "known_zh": "本仓库猜想预测 $(5,6)$ 可分而 $(7,6)$ 不可分. 两项均未解决. 素数边 $n=p>k>4$ 时的不可分方向正是 Libra 的素数边猜想. 满足 $k \\mid 4n$ 或 $n \\mid 2k$ 的配对均已解决, 渐近结果在自然密度为 $1$ 的边数集合上覆盖任意固定比值区间 $c \\leqslant k/n \\leqslant C$, 但例外行中仍有未决配对. Libra 已公开 $(10,16)$ 的保向可分性证明稿, 论证仍待审阅. 另有公开 AI 候选证明 (Lv.1) 在允许不连通多边形并与整份反射的模型下主张 $\\gcd(n,k)\\geqslant 2$ 充分, 仍待核验.",
       "related_cells": [
         [
           3,
@@ -62,6 +62,11 @@
           "label_en": "Libra · Verification report",
           "label_zh": "Libra · 复核报告",
           "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/VERIFICATION.md"
+        },
+        {
+          "label_en": "Candidate proof (Chinese)",
+          "label_zh": "候选证明",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-short.md"
         }
       ]
     },
@@ -71,8 +76,8 @@
       "title_zh": "同时缩放的统一门槛",
       "statement_en": "Denote by $A(k)$ the least positive integer such that $(nt, kt)$ is attainable for all integers $n \\geqslant 1$ and $t \\geqslant A(k)$ with $nt \\geqslant 3$. Does $A(3) = 2$ hold? The noncoprime conjecture is equivalent to $A(k) \\leqslant 2$ for every $k$.",
       "statement_zh": "记 $A(k)$ 为最小正整数, 使得对任意满足 $t \\geqslant A(k)$ 与 $nt \\geqslant 3$ 的正整数 $n, t$, 正 $nt$ 边形均可 $kt$ 等分. 是否 $A(3) = 2$? 不互素猜想等价于对一切 $k$ 有 $A(k) \\leqslant 2$.",
-      "known_en": "$A(1)=A(2)=A(4)=1$. Libra's draft gives $2\\leqslant A(3)\\leqslant 3800$. Whether $A(3)=2$ remains open.",
-      "known_zh": "$A(1)=A(2)=A(4)=1$. Libra 的证明稿给出 $2\\leqslant A(3)\\leqslant 3800$. 是否 $A(3)=2$ 仍未解决.",
+      "known_en": "$A(1)=A(2)=A(4)=1$. Libra's draft gives $2\\leqslant A(3)\\leqslant 3800$. Whether $A(3)=2$ remains open. Since $t\\geqslant 2$ implies $\\gcd(nt,kt)\\geqslant 2$, the public AI candidate proof (Lv.1, awaiting verification), if confirmed, would give $A(k)\\leqslant 2$ for every $k$ in the model allowing disconnected polygonal unions and whole-piece reflections. Combined with the existing lower bound $A(3)\\geqslant 2$, this would yield $A(3)=2$ in that model.",
+      "known_zh": "$A(1)=A(2)=A(4)=1$. Libra 的证明稿给出 $2\\leqslant A(3)\\leqslant 3800$. 是否 $A(3)=2$ 仍未解决. 因 $t\\geqslant 2$ 蕴含 $\\gcd(nt,kt)\\geqslant 2$, 公开 AI 候选证明 (Lv.1, 待核) 若获确认, 将在允许不连通多边形并与整份反射的模型下对一切 $k$ 给出 $A(k)\\leqslant 2$. 结合已有下界 $A(3)\\geqslant 2$, 可在该模型下推出 $A(3)=2$.",
       "related_cells": [
         [
           6,
@@ -101,6 +106,11 @@
           "label_en": "Libra · Verification report",
           "label_zh": "Libra · 复核报告",
           "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/VERIFICATION.md"
+        },
+        {
+          "label_en": "Candidate proof (Chinese)",
+          "label_zh": "候选证明",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-short.md"
         }
       ]
     },
@@ -817,12 +827,12 @@
     {
       "n": 8,
       "k": 10,
-      "status_en": "Smallest open even $k$ for the regular octagon",
-      "status_zh": "正八边形最小未决偶数份数",
-      "progress_en": "yingqi-z20 (public draft) found signed integer relations and lattice matching criteria for shifted-mirror and $6+4$ rotation models. For a two-column model with an orientation group of order four, Libra's draft argues that 109 of the 117 canonical arrangements can be ruled out. The remaining 8 arrangements, models with more columns, and other orientations remain open.",
-      "progress_zh": "yingqi-z20 (公开稿) 在错位镜像与六转四像模型中求得带符号整数解与格上匹配判据. Libra 对四阶朝向群的两列模型给出了 117 种规范排列中 109 种的排除稿. 其余 8 种、多列模型和其他朝向仍未解决.",
-      "missing_en": "The remaining two-column arrangements and unrestricted placements have not been excluded. No exact dissection is known.",
-      "missing_zh": "其余两列排列和一般摆法尚未排除, 也没有已知的精确分割.",
+      "status_en": "Smallest even $k$ for the regular octagon lacking a verified or explicit dissection",
+      "status_zh": "正八边形最小尚无已核或具体分割的偶数份数",
+      "progress_en": "yingqi-z20 (public draft) found signed integer relations and lattice matching criteria for shifted-mirror and $6+4$ rotation models. For a two-column model with an orientation group of order four, Libra's draft argues that 109 of the 117 canonical arrangements can be ruled out. Within these restricted models, the remaining 8 arrangements, models with more columns, and other orientations remain open. Separately, the public AI candidate proof for $\\gcd(n,k)\\geqslant 2$ (Lv.1, awaiting verification) covers $\\gcd(8,10)=2$, giving a general existence argument in a model allowing disconnected polygonal unions and whole-piece reflections without explicit coordinates or new figures.",
+      "progress_zh": "yingqi-z20 (公开稿) 在错位镜像与六转四像模型中求得带符号整数解与格上匹配判据. Libra 对四阶朝向群的两列模型给出了 117 种规范排列中 109 种的排除稿. 在这些特定受限模型中, 其余 8 种排列, 多列模型和其他朝向仍未解决. 此外, 针对 $\\gcd(n,k)\\geqslant 2$ 的公开 AI 候选证明 (Lv.1, 待核) 覆盖 $\\gcd(8,10)=2$, 在允许不连通多边形并与整份反射的模型下给出一般存在性论证, 未提供具体坐标或新图.",
+      "missing_en": "The candidate general existence argument allowing disconnected polygonal unions and whole-piece reflections still awaits independent verification.",
+      "missing_zh": "允许不连通多边形并与整份反射的一般存在性候选稿仍待独立核验.",
       "sources": [
         {
           "label_en": "yingqi-z20 (octagon/)",
@@ -838,6 +848,11 @@
           "label_en": "Libra · Status table",
           "label_zh": "Libra · 题表",
           "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/题表.csv"
+        },
+        {
+          "label_en": "Candidate proof (Chinese)",
+          "label_zh": "候选证明",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-short.md"
         }
       ]
     },
@@ -876,17 +891,22 @@
     {
       "n": 14,
       "k": 6,
-      "status_en": "First open even-sided case for six parts",
-      "status_zh": "偶数边形六等分的首个未决例子",
-      "progress_en": "Straight-edge local building blocks and restricted motion obstructions analyzed (yingqi-z20, public draft).",
-      "progress_zh": "已分析直边局部构件与特定运动限制 (yingqi-z20, 公开稿).",
-      "missing_en": "A construction for every even polygon would cover the scale t = 2 for A(3); the other scales would still need proof.",
-      "missing_zh": "所有偶数边形的六等分对应 $A(3)$ 中 $t=2$ 这一层, 其余尺度还需另证.",
+      "status_en": "First even-sided case for six parts lacking a verified or explicit dissection",
+      "status_zh": "偶数边形六等分中首个尚无已核或具体分割的例子",
+      "progress_en": "Straight-edge local building blocks and restricted motion obstructions have been analyzed (yingqi-z20, public draft). Separately, the public AI candidate proof for $\\gcd(n,k)\\geqslant 2$ (Lv.1, awaiting verification) covers $\\gcd(14,6)=2$, giving a general existence argument in a model allowing disconnected polygonal unions and whole-piece reflections without explicit coordinates or new figures.",
+      "progress_zh": "已分析直边局部构件与特定运动限制 (yingqi-z20, 公开稿). 此外, 针对 $\\gcd(n,k)\\geqslant 2$ 的公开 AI 候选证明 (Lv.1, 待核) 覆盖 $\\gcd(14,6)=2$, 在允许不连通多边形并与整份反射的模型下给出一般存在性论证, 未提供具体坐标或新图.",
+      "missing_en": "The candidate general existence argument allowing disconnected polygonal unions and whole-piece reflections still awaits independent verification. For $A(3)$, six-part dissections of all even-sided polygons correspond to the layer $t=2$.",
+      "missing_zh": "允许不连通多边形并与整份反射的一般存在性候选稿仍待独立核验. 就 $A(3)$ 而言, 所有偶数边形的六等分对应 $t=2$ 这一层.",
       "sources": [
         {
           "label_en": "yingqi-z20 (even6/strip.md)",
           "label_zh": "yingqi-z20 (even6/strip.md)",
           "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/even6/strip.md"
+        },
+        {
+          "label_en": "Candidate proof (Chinese)",
+          "label_zh": "候选证明",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/52a4fc8314727ef7cfb667a96c0cab1ba1cdc883/proofs/uniform-gcd-short.md"
         }
       ]
     },
