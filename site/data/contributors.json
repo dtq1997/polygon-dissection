@@ -24,8 +24,8 @@
       "first_discovery",
       "restricted_theory"
     ],
-    "summary_en": "Introduced equidecomposability and discrepancy techniques in his 1990 solution of Tarski's circle-squaring problem (which underlie the 2026 non-constructive matching proofs), and in 2020 characterized $kt^2$ congruent-triangle tilings of an equilateral triangle via elliptic curves, ruling out primes $p \\equiv 7 \\pmod{24}$.",
-    "summary_zh": "1990 年在化圆为方问题中建立的等分解与偏差方法为 2026 年的非构造性匹配证明奠定技术基础. 2020 年利用椭圆曲线刻画了正三角形分割为 $kt^2$ 个全等三角形的条件, 排除了所有模 24 余 7 的素数.",
+    "summary_en": "Used discrepancy estimates to prove equidecomposability in his 1990 solution of Tarski's circle-squaring problem. These methods underlie the 2026 non-constructive matching proofs. In 2020 he used elliptic curves to characterize tilings of an equilateral triangle by $kt^2$ congruent triangles, ruling out primes $p\\equiv7\\pmod{24}$.",
+    "summary_zh": "1990 年用偏差估计解决了 Tarski 的化圆为方问题, 这一方法为 2026 年的非构造性匹配证明奠定技术基础. 2020 年利用椭圆曲线刻画了正三角形分割为 $kt^2$ 个全等三角形的条件, 排除了所有模 24 余 7 的素数.",
     "links": [
       {
         "label_en": "Crelle 1990 (DOI)",
@@ -688,8 +688,8 @@
     "roles": [
       "construction"
     ],
-    "summary_en": "Starting from the path-connected pentagon dissection by kermanx, znhj reduced the number of interior components per part from 91 to 77.",
-    "summary_zh": "从 kermanx 的正五边形道路连通四等分出发, 将每份的内部分支数从 91 减到 77.",
+    "summary_en": "Starting from kermanx's path-connected pentagon dissection, znhj reduced the interior component count per part from $91$ to $77$. For any two points in one closed part, znhj's exact Python calculation gives paths of at most $27$ segments in kermanx's construction and $28$ in the new one, allowing passage through shared vertices. Neither bound is claimed to be minimal or Lean-proved.",
+    "summary_zh": "znhj 从 kermanx 的正五边形道路连通四等分出发, 将每份的内部分支数从 $91$ 减至 $77$. 据 znhj 的精确 Python 计算, 同一闭拼块内任意两点均可在该拼块内用折线连通, 允许经过共用顶点. kermanx 原构造至多需 $27$ 段, 新构造至多需 $28$ 段. 两个上界均不主张最少, 也都未经 Lean 形式化.",
     "links": [
       {
         "label_en": "znhj · Construction and proof",
@@ -700,6 +700,21 @@
         "label_en": "kermanx · Path-connected construction",
         "label_zh": "kermanx · 道路连通构造",
         "url": "https://github.com/kermanx/regular-polygon-dissections/blob/b5f1b1c66081ce1ae2e5576de67c051e032a8951/connected/Pentagon.json"
+      },
+      {
+        "label_en": "znhj · Path bounds for both constructions",
+        "label_zh": "znhj · 两种构造的路径上界",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/6"
+      },
+      {
+        "label_en": "znhj · Exact coordinates",
+        "label_zh": "znhj · 精确坐标",
+        "url": "https://github.com/znhj/pentagon-77/blob/5322c56e022ade8c2f75e6e03005b4ffccd861b8/pentagon77.py"
+      },
+      {
+        "label_en": "znhj · Offline path viewer",
+        "label_zh": "znhj · 离线路径演示",
+        "url": "https://github.com/znhj/pentagon-77/blob/5322c56e022ade8c2f75e6e03005b4ffccd861b8/pentagon77.html"
       }
     ],
     "short_en": "znhj",
@@ -750,8 +765,8 @@
     "roles": [
       "construction"
     ],
-    "summary_en": "Cinna Davis proposed simplifying the four-part pentagon dissection by dtq1997 and comparing visual complexity. OpenAI Codex searched for constructions, checked coordinates and developed the arguments. Their joint work studies segment counts, connectivity, a continuous family with a 72° turn, alternative centers for 144° and lower bounds with fixed windows.",
-    "summary_zh": "Cinna Davis 提议简化 dtq1997 的正五边形四等分并比较图形的视觉复杂度. OpenAI Codex 搜索构造, 核验坐标并给出论证. 联合成果涉及线段数, 连通性, 旋转 72° 的连续构造族, 旋转 144° 的其他中心及固定窗口下的复杂度下界.",
+    "summary_en": "Cinna Davis proposed simplifying dtq1997's four-part pentagon dissection and comparing visual complexity. OpenAI Codex searched for constructions, checked coordinates and developed the arguments. Their joint work includes a $168$-segment construction, connectivity results, a continuous family with a $72^\\circ$ turn, alternative centers for $144^\\circ$ turns, and lower bounds with fixed windows. Their unreviewed public draft, with no Lean proof, argues that each tile has disconnected interior for arbitrary motions, without ruling out path-connected closed tiles.",
+    "summary_zh": "Cinna Davis 提议简化 dtq1997 的正五边形四等分并比较图形的视觉复杂度. OpenAI Codex 搜索构造, 核验坐标并给出论证. 联合成果包括 $168$ 条内部线段的构造, 连通性结果, 旋转 $72^\\circ$ 的连续构造族, 旋转 $144^\\circ$ 的其他中心以及固定窗口下的复杂度下界. 他们的公开稿主张, 无论采用哪些运动, 每份的内部都不连通. 该稿待核, 尚无 Lean 证明. 这不排除道路连通的闭拼块.",
     "links": [
       {
         "label_en": "Cinna Davis",
@@ -802,6 +817,21 @@
         "label_en": "OpenAI Codex and Cinna Davis · KiteLength.md",
         "label_zh": "OpenAI Codex and Cinna Davis · KiteLength.md",
         "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/e953d2d3933e5561790e0b5a617caf5bb454f41a/KiteLength.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Disconnected interiors",
+        "label_zh": "OpenAI Codex 与 Cinna Davis · 内部不连通",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/9411a9ea1114d392654f5eb730e8beda14c59b9a/Interiors.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · 18 cuts",
+        "label_zh": "OpenAI Codex 与 Cinna Davis · 一般下界 18 条",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/9411a9ea1114d392654f5eb730e8beda14c59b9a/Wider.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · 19 cuts with a common mirror",
+        "label_zh": "OpenAI Codex 与 Cinna Davis · 同一镜轴下 19 条",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/9411a9ea1114d392654f5eb730e8beda14c59b9a/Nineteen.md"
       }
     ],
     "short_en": "OpenAI Codex and Cinna Davis",
@@ -866,8 +896,8 @@
     "name_zh": "Tadej Petrič",
     "short_en": "Tadej Petrič",
     "short_zh": "Tadej Petrič",
-    "summary_en": "Tadej proposes comparing complexity by counting boundary corners per part and uses two public coordinate sets to illustrate the distinction between the number of corners and the number of corner locations.",
-    "summary_zh": "提出按每份的边界拐角数比较复杂度, 并用两份公开坐标说明拐角数与拐角位置数的差别.",
+    "summary_en": "Tadej Petrič proposed counting boundary corners per part, including separate turns at the same point, and compared the original pentagon layout with the 182-cut layout by OpenAI Codex and Cinna Davis. The atlas applies this convention to all 33 listed four-part pentagon constructions.",
+    "summary_zh": "Tadej Petrič 提议按每份的边界拐角数比较复杂度, 在同一位置分别计入不同扇区的转折, 并比较了正五边形四等分原图和 OpenAI Codex 与 Cinna Davis 的 182 条内部线段方案. 本站已按此法复算收录的全部 33 种四等分构造.",
     "links": [
       {
         "label_en": "Tadej Petrič (tadejpetric) · Corner-count question",

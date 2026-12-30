@@ -879,12 +879,12 @@
     "track": "human_traditional",
     "level": "human_preprint",
     "covers_full_statement": true,
-    "title_en": "Five polygonal discs or seven orthogonal ones",
-    "title_zh": "正方形分成五个简单多边形或七个正交简单多边形",
-    "statement_en": "The manuscript gives parallel strips of width $1/k$ as the only tiling of the unit square in these two cases. For seven nonorthogonal tiles it reduces the uncancelled angles to four lists, not a full exclusion.",
-    "statement_zh": "手稿主张这两种限制下单位正方形只能分成宽 $1/k$ 的平行条带. 七份但非正交时, 只把未消去的角归为四组候选, 未全部排除.",
-    "restriction_en": "Simple polygonal boundaries, including nonconvex tiles. At seven, the strip conclusion requires all edges parallel to two perpendicular lines.",
-    "restriction_zh": "每份由简单闭折线围成, 可以非凸. 七份的条带结论要求每条边平行于两条互相垂直的直线之一.",
+    "title_en": "A square tiled by five congruent polygonal discs or seven congruent orthogonal polygonal discs",
+    "title_zh": "用五个全等简单多边形或七个全等正交简单多边形铺满正方形",
+    "statement_en": "The manuscript argues that a unit square tiled by $k=5$ congruent polygonal discs, or by $k=7$ congruent orthogonal polygonal discs, must consist of parallel strips of width $1/k$. For seven congruent nonorthogonal tiles, it reduces the uncancelled angles to four candidate lists without excluding them all.",
+    "statement_zh": "手稿主张, 用 $k=5$ 个全等简单多边形或 $k=7$ 个全等正交简单多边形铺满单位正方形时, 只能得到宽为 $1/k$ 的平行条带. 对七个全等但非正交的拼块, 手稿将未消去的角归为四组候选, 未全部排除.",
+    "restriction_en": "The tiles must be congruent and have simple polygonal boundaries. They may be nonconvex. For seven tiles the strip conclusion also requires all edges to be parallel to one of two perpendicular lines.",
+    "restriction_zh": "各拼块必须全等, 边界为简单闭折线, 可以非凸. 对七个拼块, 条带结论还要求所有边均平行于两条互相垂直的直线之一.",
     "scope_en": "$n=4$, $k=5,7$",
     "scope_zh": "$n=4$, $k=5,7$",
     "predicate": {
@@ -1165,5 +1165,61 @@
         "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Proofs/Small-Counts/Foundations.md"
       }
     ]
+  },
+  {
+    "id": "imp-davis-pentagon-interior",
+    "scope": "restricted",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "title_en": "Disconnected tile interiors in a four-part regular pentagon dissection",
+    "title_zh": "正五边形四等分中每份的内部不连通",
+    "scope_en": "$(5,4)$, finite unions of closed polygons",
+    "scope_zh": "$(5,4)$, 有限个闭多边形的并",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          5,
+          4
+        ]
+      ]
+    },
+    "statement_en": "Suppose four congruent finite unions of nondegenerate closed polygons tile a regular pentagon with disjoint interiors. The draft argues that each tile has disconnected interior, regardless of the placement motions.",
+    "statement_zh": "设四个全等拼块铺满正五边形且内部互不相交, 每个拼块都是有限个非退化闭多边形的并. 证明稿主张, 无论采用哪些放置运动, 每个拼块的内部都不连通.",
+    "restriction_en": "Reflections are allowed and there is no bound on the number of sides. The claim concerns interiors only. It does not obstruct path-connected closed tiles, whose regions may meet at a single point.",
+    "restriction_zh": "允许反射, 不设拼块边数上限. 结论仅涉及内部, 不妨碍闭拼块道路连通, 因为不同区域可以在一点相接.",
+    "method_en": "Assuming connected interiors, the draft counts how the tiles can divide the pentagon's vertex angles. It then uses corner directions and edge lengths at whole pentagon sides to rule out the remaining arrangements.",
+    "method_zh": "证明稿先假设每份内部连通, 枚举拼块分占正五边形顶角的方式, 再利用完整边两端的角方向与相邻边长排除余下的安排.",
+    "formalization_note_en": "Unreviewed public draft by OpenAI Codex and Cinna Davis. There is no Lean proof.",
+    "formalization_note_zh": "OpenAI Codex 与 Cinna Davis 合作的公开证明稿, 未经评审, 没有 Lean 证明.",
+    "contributors": [
+      "cinna-davis"
+    ],
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Disconnected interiors",
+        "label_zh": "OpenAI Codex 与 Cinna Davis · 内部不连通",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/9411a9ea1114d392654f5eb730e8beda14c59b9a/Interiors.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Corner analysis",
+        "label_zh": "OpenAI Codex 与 Cinna Davis · 顶角分析",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/9411a9ea1114d392654f5eb730e8beda14c59b9a/Corners.md"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "Construction and exact data",
+        "label_zh": "构造与精确数据",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      }
+    ],
+    "brief_en": "The draft rules out connected interiors for arbitrary placements. Closed tiles may still be path-connected through point contacts.",
+    "brief_zh": "证明稿主张任意摆法下每份内部都不连通. 计入边界后仍可经接触点连通."
   }
 ]

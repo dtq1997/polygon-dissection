@@ -87,6 +87,12 @@ def main() -> int:
             assert cid in contrib_ids, f"{c['id']}: unknown contributor '{cid}'"
         for field in ("title", "principle", "license_note"):
             assert c.get(f"{field}_en") and c.get(f"{field}_zh"), f"{c['id']}: missing bilingual {field}"
+        topology = c["topology"]
+        if "boundary_corners" in topology or "corner_locations" in topology:
+            corners = topology.get("boundary_corners")
+            locations = topology.get("corner_locations")
+            assert type(corners) is type(locations) is int and 3 <= locations <= corners, \
+                f"{c['id']}: invalid corner counts"
         v = c["viewer"]
         if v["type"] in ("interactive", "svg", "image"):
             target = SITE_DIR / v["file"]

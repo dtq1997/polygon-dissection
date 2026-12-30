@@ -59,7 +59,8 @@
     "title_en": "Regular Pentagon in 4 Parts · Path-Connected, 175 Triangles",
     "title_zh": "正五边形四等分 · 道路连通, 175 个三角形",
     "contributors": [
-      "kermanx"
+      "kermanx",
+      "znhj"
     ],
     "contribution_type": "connected_upgrade",
     "date": "2026-12-23",
@@ -78,6 +79,21 @@
         "label_en": "Original SVG Figure",
         "label_zh": "作者原始矢量图",
         "url": "https://github.com/kermanx/regular-polygon-dissections/blob/main/figures/Pentagon.svg"
+      },
+      {
+        "label_en": "kermanx · Path-connected construction",
+        "label_zh": "kermanx · 道路连通构造",
+        "url": "https://github.com/kermanx/regular-polygon-dissections/blob/b5f1b1c66081ce1ae2e5576de67c051e032a8951/connected/Pentagon.json"
+      },
+      {
+        "label_en": "znhj · Path bounds for both constructions",
+        "label_zh": "znhj · 两种构造的路径上界",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/6"
+      },
+      {
+        "label_en": "znhj · Exact coordinates",
+        "label_zh": "znhj · 精确坐标",
+        "url": "https://github.com/znhj/pentagon-77/blob/5322c56e022ade8c2f75e6e03005b4ffccd861b8/pentagon77.py"
       }
     ],
     "license_note_en": "Local interactive redrawing from kermanx's published exact coordinates; original repository and SVG linked above.",
@@ -90,14 +106,16 @@
       "connected": true,
       "path_connected": true,
       "simply_connected": false,
-      "orientation_preserving": false
+      "orientation_preserving": false,
+      "boundary_corners": 357,
+      "corner_locations": 248
     },
     "verification": {
       "status": "lean_verified",
       "badge_en": "Lean 4 + 6 Kernels · Path-Connected",
       "badge_zh": "Lean 4 与六内核复验 · 道路连通",
-      "details_en": "Formally proved in Lean 4.36.0 (`pentagon_connected`) using only standard axioms and independently replayed by six kernels (`con-leche`, `con-ron`, `nanoda_bin`, `leanchecker`, `leanchecker-paranoid`, `lean4lean`). Every pair of points in a part is joined by a polygonal path of at most 44 segments (paths may cross shared vertices).",
-      "details_zh": "在 Lean 4.36.0 中以标准公理形式化证明 (`pentagon_connected`), 并经六个独立内核复验. 同份内任意两点间存在不超过 44 段的折线路径, 允许经顶点接触通过.",
+      "details_en": "The Lean 4.36.0 theorem `pentagon_connected` uses only standard axioms and was independently replayed by six kernels (`con-leche`, `con-ron`, `nanoda_bin`, `leanchecker`, `leanchecker-paranoid`, `lean4lean`). It joins any two points in one closed part by a path of at most $44$ straight segments. Paths stay in the part and may pass along its boundary or through shared vertices. For this same tile we reproduced znhj’s upper bound of $27$ segments with exact arithmetic in Python. This bound has no Lean proof and is not claimed to be optimal.",
+      "details_zh": "Lean 4.36.0 定理 `pentagon_connected` 仅用标准公理, 经六个独立内核复验. 同一闭拼块内任意两点可用至多 $44$ 条线段连通, 路径不离开该拼块, 可沿边界行进或经过共用顶点. 对同一构造, 本站用 Python 精确复算了 znhj 给出的 $27$ 段上界. 这个上界尚未形式化, 也未断言最优.",
       "algebraic_field": "$\\mathbb{Q}(\\sqrt{5})$"
     },
     "principle_en": "Starts from the four rigid motions and coordinate baseline of the (5, 4) cyclotomic construction, then reroutes triangle chains through shared vertices to fuse all 91 interior components into a single path-connected closed part of 175 triangles.",
@@ -106,6 +124,16 @@
     "viewer": {
       "type": "interactive",
       "file": "data/geometry/pentagon-4-kermanx.json"
+    },
+    "credit_roles": {
+      "kermanx": {
+        "role_zh": "原构造与 44 段 Lean 证明",
+        "role_en": "Construction and Lean proof for 44 segments"
+      },
+      "znhj": {
+        "role_zh": "27 段上界",
+        "role_en": "27-segment bound"
+      }
     }
   },
   {
@@ -142,7 +170,9 @@
       "connected": false,
       "path_connected": false,
       "simply_connected": false,
-      "orientation_preserving": false
+      "orientation_preserving": false,
+      "boundary_corners": 151,
+      "corner_locations": 135
     },
     "verification": {
       "status": "lean_verified",
@@ -3339,6 +3369,16 @@
         "label_en": "Original coordinates and four motions",
         "label_zh": "原始坐标与四个运动",
         "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      },
+      {
+        "label_en": "znhj · Path bounds for both constructions",
+        "label_zh": "znhj · 两种构造的路径上界",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/6"
+      },
+      {
+        "label_en": "znhj · Offline path viewer",
+        "label_zh": "znhj · 离线路径演示",
+        "url": "https://github.com/znhj/pentagon-77/blob/5322c56e022ade8c2f75e6e03005b4ffccd861b8/pentagon77.html"
       }
     ],
     "license_note_en": "Redrawn from the coordinates of znhj and OpenAI Codex. The Lean proof by kermanx applies only to the earlier solution.",
@@ -3351,14 +3391,16 @@
       "connected": true,
       "path_connected": true,
       "simply_connected": false,
-      "orientation_preserving": false
+      "orientation_preserving": false,
+      "boundary_corners": 331,
+      "corner_locations": 243
     },
     "verification": {
       "status": "exact_symbolic",
       "badge_zh": "精确坐标",
       "badge_en": "Exact coordinates",
-      "details_zh": "按精确坐标复算, 各份的有向边界之和等于正五边形的边界. 每份计入边界有 1 个连通分支, 内部有 77 个连通分支.",
-      "details_en": "Exact directed boundary cancellation recovers the regular 5-gon. Component counts per part including the boundary and in the interior are 1 and 77, respectively."
+      "details_zh": "按精确坐标抵消有向边后, 得到正五边形的边界. 每个闭拼块有一个连通分支, 其内部有 $77$ 个连通分支. 本站用 Python 精确复算了 znhj 的路径上界. 同一闭拼块内任意两点可用至多 $28$ 条线段在该拼块内连通, 允许沿边界行进或经过共用顶点. 这是上界, 不主张最少, 也没有 Lean 证明. kermanx 的 Lean 证明仅适用于较早的构造.",
+      "details_en": "Exact cancellation of directed edges recovers the boundary of the regular pentagon. Each closed part has one connected component and its interior has $77$. We reproduced znhj’s path bound with exact arithmetic in Python. Any two points in one closed part can be joined within it by at most $28$ straight segments, allowing paths along the boundary and through shared vertices. This is an upper bound, not a minimum, and has no Lean proof. kermanx's Lean proof applies only to the earlier construction."
     },
     "principle_en": "Starting from the path-connected solution by kermanx, znhj changed the selection of cells while retaining the four motions. Each part consists of 177 closed triangles. Point contacts keep it path-connected as the interior component count drops from 91 to 77.",
     "principle_zh": "沿用原构造的四个运动, 从 kermanx 的道路连通方案出发重新选择小块. 每份由 177 个闭三角形组成, 允许经接触点通行时仍道路连通, 内部分支从 91 个减至 77 个.",
@@ -3412,7 +3454,9 @@
       "connected": true,
       "path_connected": true,
       "simply_connected": false,
-      "orientation_preserving": false
+      "orientation_preserving": false,
+      "boundary_corners": 2770,
+      "corner_locations": 1857
     },
     "verification": {
       "status": "exact_symbolic",
@@ -3486,7 +3530,9 @@
       "connected": false,
       "path_connected": false,
       "simply_connected": false,
-      "orientation_preserving": false
+      "orientation_preserving": false,
+      "boundary_corners": 152,
+      "corner_locations": 117
     },
     "verification": {
       "status": "exact_symbolic",
@@ -3552,7 +3598,9 @@
       "connected": false,
       "path_connected": false,
       "simply_connected": false,
-      "orientation_preserving": false
+      "orientation_preserving": false,
+      "boundary_corners": 138,
+      "corner_locations": 116
     },
     "verification": {
       "status": "exact_symbolic",
@@ -3618,7 +3666,9 @@
       "connected": false,
       "path_connected": false,
       "simply_connected": false,
-      "orientation_preserving": false
+      "orientation_preserving": false,
+      "boundary_corners": 133,
+      "corner_locations": 114
     },
     "verification": {
       "status": "exact_symbolic",
@@ -3930,7 +3980,9 @@
       "vertices": 1032,
       "connected": true,
       "path_connected": true,
-      "orientation_preserving": false
+      "orientation_preserving": false,
+      "boundary_corners": 610,
+      "corner_locations": 418
     },
     "viewer": {
       "type": "interactive",
@@ -4010,7 +4062,9 @@
       "vertices": 663,
       "connected": true,
       "path_connected": true,
-      "orientation_preserving": false
+      "orientation_preserving": false,
+      "boundary_corners": 288,
+      "corner_locations": 214
     },
     "viewer": {
       "type": "interactive",
@@ -4082,7 +4136,9 @@
       "vertices": 670,
       "connected": true,
       "path_connected": true,
-      "orientation_preserving": false
+      "orientation_preserving": false,
+      "boundary_corners": 309,
+      "corner_locations": 235
     },
     "viewer": {
       "type": "interactive",
@@ -4150,7 +4206,9 @@
       "connected": false,
       "path_connected": false,
       "orientation_preserving": false,
-      "simply_connected": false
+      "simply_connected": false,
+      "boundary_corners": 169,
+      "corner_locations": 158
     },
     "viewer": {
       "type": "interactive",
@@ -4214,7 +4272,9 @@
       "connected": false,
       "path_connected": false,
       "orientation_preserving": false,
-      "simply_connected": false
+      "simply_connected": false,
+      "boundary_corners": 236,
+      "corner_locations": 180
     },
     "viewer": {
       "type": "interactive",
@@ -4509,7 +4569,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 11
+      "holes": 11,
+      "boundary_corners": 149,
+      "corner_locations": 116
     },
     "viewer": {
       "type": "interactive",
@@ -4578,7 +4640,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 15
+      "holes": 15,
+      "boundary_corners": 182,
+      "corner_locations": 137
     },
     "viewer": {
       "type": "interactive",
@@ -4647,7 +4711,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 8
+      "holes": 8,
+      "boundary_corners": 157,
+      "corner_locations": 128
     },
     "viewer": {
       "type": "interactive",
@@ -4716,7 +4782,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 10
+      "holes": 10,
+      "boundary_corners": 186,
+      "corner_locations": 140
     },
     "viewer": {
       "type": "interactive",
@@ -4785,7 +4853,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 4
+      "holes": 4,
+      "boundary_corners": 149,
+      "corner_locations": 131
     },
     "viewer": {
       "type": "interactive",
@@ -4859,7 +4929,9 @@
       "path_connected": true,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 30
+      "holes": 30,
+      "boundary_corners": 366,
+      "corner_locations": 252
     },
     "viewer": {
       "type": "interactive",
@@ -4933,7 +5005,9 @@
       "path_connected": true,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 27
+      "holes": 27,
+      "boundary_corners": 352,
+      "corner_locations": 247
     },
     "viewer": {
       "type": "interactive",
@@ -5008,7 +5082,9 @@
       "path_connected": true,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 62
+      "holes": 62,
+      "boundary_corners": 657,
+      "corner_locations": 435
     },
     "viewer": {
       "type": "interactive",
@@ -5095,7 +5171,9 @@
       "path_connected": true,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 52
+      "holes": 52,
+      "boundary_corners": 612,
+      "corner_locations": 417
     },
     "viewer": {
       "type": "interactive",
@@ -5182,7 +5260,9 @@
       "path_connected": true,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 46
+      "holes": 46,
+      "boundary_corners": 607,
+      "corner_locations": 420
     },
     "viewer": {
       "type": "interactive",
@@ -5263,7 +5343,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 24
+      "holes": 24,
+      "boundary_corners": 375,
+      "corner_locations": 301
     },
     "viewer": {
       "type": "interactive",
@@ -5332,7 +5414,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 14
+      "holes": 14,
+      "boundary_corners": 282,
+      "corner_locations": 205
     },
     "viewer": {
       "type": "interactive",
@@ -5401,7 +5485,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 3
+      "holes": 3,
+      "boundary_corners": 141,
+      "corner_locations": 122
     },
     "viewer": {
       "type": "interactive",
@@ -5470,7 +5556,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 4
+      "holes": 4,
+      "boundary_corners": 147,
+      "corner_locations": 128
     },
     "viewer": {
       "type": "interactive",
@@ -5539,7 +5627,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 146
+      "holes": 146,
+      "boundary_corners": 2938,
+      "corner_locations": 2374
     },
     "viewer": {
       "type": "interactive",
@@ -5608,7 +5698,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 14
+      "holes": 14,
+      "boundary_corners": 407,
+      "corner_locations": 336
     },
     "viewer": {
       "type": "interactive",
@@ -5677,7 +5769,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 219
+      "holes": 219,
+      "boundary_corners": 4649,
+      "corner_locations": 3781
     },
     "viewer": {
       "type": "interactive",
@@ -5746,7 +5840,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 419
+      "holes": 419,
+      "boundary_corners": 10333,
+      "corner_locations": 8163
     },
     "viewer": {
       "type": "interactive",
@@ -5815,7 +5911,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 28
+      "holes": 28,
+      "boundary_corners": 2332,
+      "corner_locations": 2025
     },
     "viewer": {
       "type": "interactive",
@@ -5884,7 +5982,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 8
+      "holes": 8,
+      "boundary_corners": 394,
+      "corner_locations": 339
     },
     "viewer": {
       "type": "interactive",
@@ -5953,7 +6053,9 @@
       "path_connected": false,
       "orientation_preserving": false,
       "simply_connected": false,
-      "holes": 4
+      "holes": 4,
+      "boundary_corners": 393,
+      "corner_locations": 350
     },
     "viewer": {
       "type": "interactive",

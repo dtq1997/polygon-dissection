@@ -593,12 +593,13 @@ function parseHash() {
 
   if (state.route === "table") {
     if (q.size > 0) Object.assign(state.matrix, { contributor: "all", tier: "all", topology: "all", verifiedOnly: false, selectedTheorems: [], overlayOpen: false, filtersOpen: false });
-    const qn = parseInt(q.get("n"), 10);
-    const qk = parseInt(q.get("k"), 10);
+    const qn = Number(q.get("n"));
+    const qk = Number(q.get("k"));
+    const hasCell = Number.isSafeInteger(qn) && Number.isSafeInteger(qk) && qn >= 3 && qk >= 1;
     if (q.get("tier")) {
       state.matrix.maxN = state.matrix.maxK = 30;
     }
-    if (qn >= 3 && qk >= 1) {
+    if (hasCell) {
       state.matrix.selectedCell = [qn, qk];
       const size = [30, 50, 80, 100].find((x) => x >= Math.max(qn, qk));
       if (size) {
@@ -617,7 +618,7 @@ function parseHash() {
     const contrib = q.get("contributor");
     if (contrib) {
       state.matrix.contributor = contrib;
-      if (!(qn >= 3 && qk >= 1)) revealOutsideDrawing(state.matrix);
+      if (!hasCell) revealOutsideDrawing(state.matrix);
       state.matrix.filtersOpen = true;
     }
     const tier = q.get("tier");
@@ -960,7 +961,7 @@ function renderOverview(root, opts = {}) {
         ${allOpenProblems
           .map(
             (p) => `
-          <li>
+          <li id="${escapeHtml(p.id)}">
             <strong>${pick(p, "title", state.lang)}</strong>
             <div class="frontier-stmt">${pick(p, "statement", state.lang)}</div>
             <details class="frontier-progress"${p.id === "op-scale" || p.id === "op-decidability" ? " open" : ""}>
@@ -1199,7 +1200,12 @@ function renderOverview(root, opts = {}) {
     });
   } else if (opts.scrollToOpenProblems) {
     requestAnimationFrame(() => {
-      document.getElementById("open-problems-section")?.scrollIntoView({ behavior: "auto", block: "start" });
+      const id = new URLSearchParams(location.hash.split("?")[1]).get("id");
+      const item = allOpenProblems.some(p => p.id === id) && document.getElementById(id);
+      if (item) item.querySelector("details").open = true;
+      (item || document.getElementById("open-problems-section"))?.scrollIntoView({
+        behavior: "auto", block: item ? "center" : "start"
+      });
     });
   }
 }
@@ -1671,6 +1677,10 @@ function renderMatrixSection(container) {
       return;
     }
     const [n, k] = mx.selectedCell;
+    const outside = n > mx.maxN || k > mx.maxK;
+    const outsideText = zh
+      ? `此项超出当前 ${mx.maxN} × ${mx.maxK} 总表的范围. 仍可在这里查看详情.`
+      : `This case lies outside the current ${mx.maxN} × ${mx.maxK} table. Its details are shown here.`;
     const cell = state.engine.classifyCell(n, k, { verifiedOnly: mx.verifiedOnly });
     // Keep the whole cell visible. A contributor filter only changes the order.
     const info = { ...cell.info };
@@ -1850,12 +1860,13 @@ function renderMatrixSection(container) {
         </div>
         <span class="inspector-status-pill"><span class="legend-swatch cell-${cell.status}" aria-hidden="true"></span><span>${escapeHtml(statusLabel(cell.status))}</span></span>
       </div>
+      ${outside ? `<div class="meta-line">${outsideText}</div>` : ""}
       <a class="join-cell" href="#/participate?lang=${state.lang}&amp;n=${n}&amp;k=${k}">${zh ? "参与这题或查看社区进展" : "Work on this case or view community updates"} →</a>
       ${blocks.join("")}
     `;
 
     panel.querySelector(".back-to-table").onclick = () =>
-      container.querySelector(".nk-cell.selected")?.scrollIntoView({ block: "center", inline: "nearest" });
+      (container.querySelector(".nk-cell.selected") || box).scrollIntoView({ block: "center", inline: "nearest" });
     renderMath(panel);
 
     panel.querySelectorAll("[data-hl-th]").forEach((btn) => {
@@ -2318,7 +2329,11 @@ async function renderConstructionDetail() {
         <span><strong>${escapeHtml(t("constructions.closedComp"))}:</strong> ${topo.closed_components ?? "—"}</span>
         <span><strong>${escapeHtml(t("constructions.edgeComp"))}:</strong> ${topo.edge_components ?? "—"}</span>
         <span><strong>${escapeHtml(t("constructions.rawCells"))}:</strong> ${topo.raw_cells ?? "—"}</span>
-        <span><strong>${escapeHtml(t("constructions.vertices"))}:</strong> ${topo.vertices ?? "—"}</span>
+        ${topo.boundary_corners != null ? `
+          <span><strong>${escapeHtml(t("constructions.boundaryCorners"))}</strong> ${topo.boundary_corners}</span>
+          <span><strong>${escapeHtml(t("constructions.cornerLocations"))}</strong> ${topo.corner_locations}</span>
+          <a class="quiet-link" href="#/open-problems?id=op-corner-count">${escapeHtml(t("constructions.cornerRule"))} →</a>
+        ` : `<span><strong>${escapeHtml(t("constructions.vertices"))}:</strong> ${topo.vertices ?? "—"}</span>`}
         ${c.verification.algebraic_field ? `<span><strong>${escapeHtml(t("constructions.field"))}:</strong> ${c.verification.algebraic_field}</span>` : ""}
       </div>
 
