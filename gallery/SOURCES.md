@@ -22,6 +22,10 @@ A pair $(n,k)$ means a regular $n$-gon divided into $k$ congruent parts. The sou
 - **(8,40), (8,80).** These use an even-sided adaptation of Kuyanov’s strip construction. A symmetry of the strip allows translations. Cutting each strip in half gives the second drawing.
 - **(6,10).** Kuyanov gave the even-part strip construction in [*Kvantik*, May 2025, pp. 8–9, figure 5](https://kvantik.com/issue/pdf/2025-05.pdf#page=11). The two drawings here vary the strip boundaries, one with two equal bands and one with central symmetry. Credit for the underlying method goes to Kuyanov.
 
+## Heptagon in 42 parts
+
+[Cinna Davis’s animation](https://x.com/1337isnot1337/status/2138311656354529551) shows a regular heptagon divided into 42 congruent parts. The [gallery entry](7-42/) uses an independently generated prototype from [ngon-dissections](https://github.com/nwsteg/ngon-dissections/tree/0932041bed576b7735bd6bac8767adfe4da1de68). Three translates, a reflection and seven rotations produce all the parts. The coordinates and figures describe this reconstruction, with no claim that every cut agrees with the animation.
+
 ## Alternating strips
 
 **(10,25), (10,60).** These project drawings extend the idea of unequal arms in a hexagonal ring to four alternating steps in a decagon. See [Matthias Weber, *Games, Graphs, and Groups*, Proposition 2.2.10 and Figure 2.26](https://scholarworks.iu.edu/iuswrrest/api/core/bitstreams/90973f1a-e66f-4a94-9b1a-02bf140c13fc/content#page=65) for **Andrew Clarke’s hexagonal hook construction** and [Alan H. Schoen](https://www.schoengeometry.com/b-fintil-media/7-16rosettes.pdf) for the rhombic rosettes. The precise steps are given for [25 parts](10-25/alternating.txt) and [60 parts](10-60/alternating.txt).
