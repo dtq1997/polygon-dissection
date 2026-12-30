@@ -186,10 +186,10 @@
     "track": "ai_ladder",
     "level": "Lv.1",
     "covers_full_statement": false,
-    "title_en": "Five Congruent Parts in a Regular 17-Gon · Draft",
-    "title_zh": "正十七边形五等分 · 反证初稿",
-    "statement_en": "The draft argues that a regular 17-gon cannot be dissected into five congruent parts, even allowing holes, disconnected parts and reflections. The author still lists the problem as open.",
-    "statement_zh": "初稿主张即使允许不连通, 带孔和整体反射, 正十七边形也不能分成五个全等部分. 作者仍将原题列为未解.",
+    "title_en": "Five congruent parts in a regular 17-gon · Draft obstruction",
+    "title_zh": "正十七边形五等分 · 反证稿",
+    "statement_en": "The computer-assisted draft argues that a regular 17-gon cannot be dissected into five congruent parts, even if each part may have holes, be disconnected, or be flipped as a whole. The authors list it among their draft impossibility proofs.",
+    "statement_zh": "计算机辅助证明稿主张可以排除正十七边形五等分, 允许每份带孔、不连通或整体翻面. 作者已将其列入不可分性证明稿.",
     "scope_en": "$(n,k)=(17,5)$",
     "scope_zh": "$(n,k)=(17,5)$",
     "predicate": {
@@ -201,31 +201,33 @@
         ]
       ]
     },
-    "formalization_note_en": "The geometric reduction, interval bounds and remaining subdivisions await independent review. There is no complete Lean proof.",
-    "formalization_note_zh": "几何归约, 区间误差和未复算的细分仍待独立审阅. 尚无完整 Lean 证明.",
+    "formalization_note_en": "The project team recomputed all 1,952 arithmetic-progression angle bands and cross-checked the final mixed-type stage. Checks of the order-six real displacements and the intermediate mixed-type rounds were limited to spot checks. External review is pending, and no complete Lean proof is available.",
+    "formalization_note_zh": "项目内已重算全部 1,952 个等差角带并交叉检查混合型末段. 六阶实位移及混合型中间轮次仅作抽查. 仍待外部审阅, 尚无完整 Lean 证明.",
     "method_en": "After finding a reflected pair, the draft classifies the relative angles of the other three parts. Of the 3,272 records in the seventh round of mixed cases, 3,266 were excluded directly and six after subdivision.",
     "method_zh": "先找出一对关于母图对称轴互为镜像的部分, 再按其余三份的相对角度分类. 混合型第七轮的 3,272 条记录中, 3,266 条直接排除, 6 条经细分排除.",
     "contributors": [
       "yingqi-z20"
     ],
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "sources": [
       {
         "label_en": "Libra · 17-gon draft",
-        "label_zh": "Libra · 十七边形反证初稿",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/five/%E5%8D%81%E4%B8%83%E8%BE%B9%E5%BD%A2.md"
+        "label_zh": "Libra · 正十七边形反证稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/five/十七边形.md"
       },
       {
-        "label_en": "Checks and remaining review",
-        "label_zh": "作者复算与待审范围",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/VERIFICATION.md"
+        "label_en": "Libra · Checks within the project",
+        "label_zh": "Libra · 项目内复算",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/five/seventeen/独立复核.md"
       },
       {
-        "label_en": "Release and data",
-        "label_zh": "发布说明和附件",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/five-17-2026-12-29"
+        "label_en": "Libra · Verification report",
+        "label_zh": "Libra · 复核报告",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/VERIFICATION.md"
       }
-    ]
+    ],
+    "brief_en": "The computer-assisted draft argues that a regular 17-gon cannot be dissected into five congruent parts, even if each part may have holes, be disconnected, or be flipped as a whole. The authors list it among their draft impossibility proofs.",
+    "brief_zh": "计算机辅助证明稿主张可以排除正十七边形五等分, 允许每份带孔、不连通或整体翻面. 作者已将其列入不可分性证明稿."
   },
   {
     "id": "imp-basit-langi-2024",
@@ -659,5 +661,54 @@
     "method_zh": "分成六份时至多剩一个独立角度. 证明比较外边上的前两个矩.",
     "formalization_note_en": "The original geometric statement has been fully verified in Lean 4 and uses only the standard axioms.",
     "formalization_note_zh": "原几何命题已完整通过 Lean 4 检验, 仅使用标准公理."
+  },
+  {
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-30",
+    "id": "imp-19-5-yingqi",
+    "scope": "unconditional",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          19,
+          5
+        ]
+      ]
+    },
+    "title_en": "Five congruent parts in a regular 19-gon · Draft obstruction",
+    "title_zh": "正十九边形五等分 · 反证稿",
+    "scope_en": "$(n,k)=(19,5)$",
+    "scope_zh": "$(n,k)=(19,5)$",
+    "statement_en": "A preliminary draft argues that a regular 19-gon cannot be dissected into five congruent parts, even if each part may have holes, be disconnected, or be flipped as a whole. The authors still list the original problem as open.",
+    "statement_zh": "反证初稿主张正十九边形不能五等分, 允许每份带孔、不连通或整体翻面. 作者仍将原题列为未解.",
+    "brief_en": "A preliminary draft argues that a regular 19-gon cannot be dissected into five congruent parts, even if each part may have holes, be disconnected, or be flipped as a whole. The authors still list the original problem as open.",
+    "brief_zh": "反证初稿主张正十九边形不能五等分, 允许每份带孔、不连通或整体翻面. 作者仍将原题列为未解.",
+    "formalization_note_en": "The dashed cross indicates only that a preliminary impossibility argument is public. The authors replayed the 435 final-round records and 617 orientation bands. A separate encoding of 20 sets of local conditions covers 508 of those bands. The reduction, coverage, and error bounds await independent checks.",
+    "formalization_note_zh": "虚线叉只表示有公开反证初稿. 作者重放了末轮 435 条记录和 617 个方向带, 另行编码的 20 组局部条件覆盖其中 508 带. 归约、覆盖与误差界仍待独立复核.",
+    "sources": [
+      {
+        "label_en": "Libra · 19-gon draft",
+        "label_zh": "Libra · 正十九边形反证稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/five/十九边形.md"
+      },
+      {
+        "label_en": "Libra · Checks within the project",
+        "label_zh": "Libra · 项目内复算",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/five/nineteen/末轮.md"
+      },
+      {
+        "label_en": "Libra · Verification report",
+        "label_zh": "Libra · 复核报告",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/VERIFICATION.md"
+      }
+    ],
+    "method_en": "The draft branches by placement orientation and checks the endpoint equations and geometric compatibility conditions in each branch. The authors report ruling out every branch.",
+    "method_zh": "初稿按放置方向分支, 逐一检验端点方程及几何相容条件. 作者报告所有分支均已排除."
   }
 ]

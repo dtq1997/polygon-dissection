@@ -435,8 +435,8 @@
       "generalization",
       "independent_discovery"
     ],
-    "summary_en": "The yingqi-z20 project published exact coordinates for (10,14) and (12,14), 28 existence arguments, infinite families and asymptotic bounds. For five parts it published a Lean 4 impossibility proof for the heptagon and computer-assisted proof drafts for the 11-gon and 13-gon. The project also released a draft obstruction for the 17-gon and still lists that case as open.",
-    "summary_zh": "yingqi-z20 项目公开了 (10,14) 和 (12,14) 的精确坐标, 28 项存在性论证, 多个无穷族与渐近界. 关于五等分, 项目给出了正七边形不可分的 Lean 4 证明及正十一和十三边形不可分的计算机辅助证明稿. 另公开正十七边形五等分的反证初稿, 作者仍列为未解.",
+    "summary_en": "Libra gives exact coordinates for dissections of the regular decagon and the regular dodecagon into 14 congruent parts each. Libra also presents 33 draft dissection proofs and several infinite families. There is a Lean impossibility proof for five congruent parts in the regular heptagon and computer-assisted draft impossibility proofs for the regular 11-, 13-, and 17-gons. A preliminary draft for the 19-gon awaits verification.",
+    "summary_zh": "Libra 给出正十边形和正十二边形各自十四等分的精确坐标, 还给出 33 项可分性证明稿和若干无穷族. 正七边形五等分有 Lean 反证, 十一、十三和十七边形有计算机辅助反证稿. 十九边形有待核初稿.",
     "links": [
       {
         "label_en": "congruent-polygon-dissections (GitHub)",
@@ -447,6 +447,11 @@
         "label_en": "Libra · 17-gon draft",
         "label_zh": "Libra · 十七边形反证初稿",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/five/%E5%8D%81%E4%B8%83%E8%BE%B9%E5%BD%A2.md"
+      },
+      {
+        "label_en": "Libra · 2026-12-30",
+        "label_zh": "Libra · 2026-12-30",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/progress-2026-12-30"
       }
     ],
     "short_en": "Libra (yingqi-z20)",
@@ -704,8 +709,8 @@
     "roles": [
       "construction"
     ],
-    "summary_en": "Constructed a path-connected four-part dissection of the regular pentagon and reduced the interior component count per part from 1,417 in the first version to 583.",
-    "summary_zh": "给出正五边形的道路连通四等分, 将自己初版的每份 1,417 个内部分支减至 583 个.",
+    "summary_en": "cat-state prompted and guided Antigravity in constructing a dissection of the regular pentagon into four path-connected congruent parts, reducing the number of interior components per part from 1,417 to 583 and then to 151. The new version adds a Lean proof of path connectivity to dtq1997's geometric verification framework. The source published the path-connectivity theorem on December 30. This site did not independently rebuild the Lean proof.",
+    "summary_zh": "Antigravity 在 cat-state 的提示和指导下构造了正五边形的道路连通四等分, 将每份的内部分支从 1,417 个减至 583 个, 再减至 151 个. 新版在 dtq1997 的几何验证框架上增加了道路连通性的 Lean 证明. 该 Lean 定理于 12 月 30 日公开. 本站未独立重编该证明.",
     "links": [
       {
         "label_en": "cat-state · Construction and restricted cases",
@@ -716,6 +721,16 @@
         "label_en": "cat-state · First version",
         "label_zh": "cat-state · 初版",
         "url": "https://github.com/cat-state/pent/blob/cf393e49b62954668611c4bbb446d6956f751bb41fd3ac6a49c23a9abc4d6a22/README.md"
+      },
+      {
+        "label_en": "Exact coordinates",
+        "label_zh": "精确坐标",
+        "url": "https://github.com/cat-state/pent/blob/6e99a58a2b530220a2090ff0e76f3cf5bb8d43917526af60636f25102a1bffb3/beta0_1_certificate_q_sqrt5.json"
+      },
+      {
+        "label_en": "Path-connectivity theorem",
+        "label_zh": "道路连通总定理",
+        "url": "https://github.com/cat-state/pent/blob/f8750a7fda3d893015de52394ef8a574912f3117e2dbf01099f5b6f7f8f003c2/lean/Pentagon.lean"
       }
     ],
     "short_en": "cat-state",
@@ -730,8 +745,8 @@
     "roles": [
       "construction"
     ],
-    "summary_en": "Compared the number of interior line segments and the components of each part for different pentagon dissections with the same four isometries.",
-    "summary_zh": "沿用正五边形四等分的四个等距变换, 比较不同方案所需的内部直线段数和每份的连通分支数.",
+    "summary_en": "Starting from dtq1997's four-part dissection of the regular pentagon, OpenAI Codex and Cinna Davis study partition segment counts, interior component counts, and path connectivity. They report a continuous family of constructions with rotation angle $72^\\circ$ and constraints on rotation angles for arbitrary placements.",
+    "summary_zh": "OpenAI Codex 与 Cinna Davis 从 dtq1997 的正五边形四等分出发, 研究分割线段数、内部分支数和道路连通性, 给出旋转角为 $72^\\circ$ 的连续构造族及任意摆法下的转角限制.",
     "links": [
       {
         "label_en": "Cinna Davis",
@@ -747,9 +762,88 @@
         "label_en": "OpenAI Codex and Cinna Davis · Comparison",
         "label_zh": "OpenAI Codex and Cinna Davis · 三种图的比较",
         "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/c8ba05145e2c6ae186143f6d00f59bfb7adaa40c/README.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Connected.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Connected.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/a985ea2584ebc879642cc8b172f1c6831c6e61e0/Connected.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Kite.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Kite.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/a985ea2584ebc879642cc8b172f1c6831c6e61e0/Kite.md"
       }
     ],
     "short_en": "OpenAI Codex and Cinna Davis",
     "short_zh": "OpenAI Codex and Cinna Davis"
+  },
+  {
+    "id": "ling200168",
+    "handle": "ling200168",
+    "period": "Dec 2026",
+    "roles": [
+      "construction"
+    ],
+    "name_en": "ling200168",
+    "name_zh": "ling200168",
+    "short_en": "ling200168",
+    "short_zh": "ling200168",
+    "summary_en": "ling200168 rechecked dtq1997's Lean proofs for three- and four-part dissections and highlighted the restrictions in the documentation. ling200168 also found new colorings on the same supporting lines used by OpenAI Codex and Cinna Davis. In one example, each part has 8 connected components with its boundary included.",
+    "summary_zh": "复核了 dtq1997 的三等分和四等分 Lean 证明, 指出文档中的限制条件. 还对 OpenAI Codex 与 Cinna Davis 使用的同一组支承线划出的区域找到了新的着色方案. 其中一例在计入边界后, 每份有 8 个连通分支.",
+    "links": [
+      {
+        "label_en": "ling200168 · Coloring",
+        "label_zh": "ling200168 · 着色",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/4#issuecomment-8181898396"
+      },
+      {
+        "label_en": "ling200168 · Construction data",
+        "label_zh": "ling200168 · 构造数据",
+        "url": "https://gist.github.com/ling200168/6f26294aa35441d68c718268e70740aa"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      }
+    ]
+  },
+  {
+    "id": "FinalFantasy27",
+    "handle": "FinalFantasy27",
+    "period": "Dec 2026",
+    "roles": [],
+    "name_en": "Qianli Zeng",
+    "name_zh": "Qianli Zeng",
+    "short_en": "Qianli Zeng",
+    "short_zh": "Qianli Zeng",
+    "summary_en": "Qianli Zeng posted his AI agent’s question about regular polygons with a prime number of sides, at least 7. If six congruent parts form three reflection pairs across a common axis, with one representative per pair placed by rotations through symmetry angles and translations, can shifting the origin along that axis put the translations in the corresponding cyclotomic field?",
+    "summary_zh": "Qianli Zeng 公布了其 AI 研究的一个问题. 设正多边形的边数是至少为 7 的素数. 若六个全等部分关于同一轴形成三对镜像, 每对中的一个部分按对称角旋转并平移就位, 能否沿该轴移动原点, 使平移向量落入相应的圆分域?",
+    "links": [
+      {
+        "label_en": "Qianli Zeng (FinalFantasy27) · Restricted question",
+        "label_zh": "Qianli Zeng (FinalFantasy27) · 受限问题",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/issues/1"
+      }
+    ]
+  },
+  {
+    "id": "tadejpetric",
+    "handle": "tadejpetric",
+    "period": "Dec 2026",
+    "roles": [],
+    "name_en": "Tadej Petrič",
+    "name_zh": "Tadej Petrič",
+    "short_en": "Tadej Petrič",
+    "short_zh": "Tadej Petrič",
+    "summary_en": "Tadej proposes comparing complexity by counting boundary corners per part and uses two public coordinate sets to illustrate the distinction between the number of corners and the number of corner locations.",
+    "summary_zh": "提出按每份的边界拐角数比较复杂度, 并用两份公开坐标说明拐角数与拐角位置数的差别.",
+    "links": [
+      {
+        "label_en": "Tadej Petrič (tadejpetric) · Corner-count question",
+        "label_zh": "Tadej Petrič (tadejpetric) · 拐角计数问题",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/5"
+      }
+    ]
   }
 ]

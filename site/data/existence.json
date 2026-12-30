@@ -915,5 +915,200 @@
     "formalization_note_en": "A public AI-authored paper proof with piecewise-reviewed technical appendices is available. Only several supporting lemmas for this interval bound currently have Lean proofs, and the full theorem is not yet formalized.",
     "credit_zh": "本站基于 Libra (yingqi-z20) 的研究稿给出显式界",
     "credit_en": "Explicit bounds by this project based on work by Libra (yingqi-z20)"
+  },
+  {
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-30",
+    "id": "ex-yingqi-five-1230",
+    "constructivity": "high_complexity_constructive",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          10,
+          16
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          10,
+          28
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          30,
+          26
+        ]
+      ]
+    },
+    "orientation_preserving_pairs": [
+      [
+        10,
+        16
+      ]
+    ],
+    "title_en": "Five draft dissection proofs for the regular decagon, 15-gon, and 30-gon",
+    "title_zh": "正十边形、十五边形与三十边形的五项可分性证明稿",
+    "brief_en": "The draft argues that a regular decagon can be dissected into $16, 18, 28$ congruent parts, a regular 15-gon into $16$, and a regular 30-gon into $26$. The $16$-part decagon construction uses only translations and rotations.",
+    "brief_zh": "证明稿主张, 正十边形可分成 $16, 18, 28$ 份, 正十五边形可分成 $16$ 份, 正三十边形可分成 $26$ 份. 正十边形的 $16$ 等分只用平移和旋转.",
+    "statement_en": "The draft argues that a regular decagon can be dissected into $16, 18, 28$ congruent parts, a regular 15-gon into $16$, and a regular 30-gon into $26$. The $16$-part decagon construction uses only translations and rotations.",
+    "statement_zh": "证明稿主张, 正十边形可分成 $16, 18, 28$ 份, 正十五边形可分成 $16$ 份, 正三十边形可分成 $26$ 份. 正十边形的 $16$ 等分只用平移和旋转.",
+    "method_en": "For each problem, the draft specifies the allowed rigid motions, fractional weights, and paths. A common integrality lemma converts each fractional cover into a finite polygonal dissection.",
+    "method_zh": "每题给出允许的整体运动、分数权重与路径. 证明稿用共同的整数化引理将分数覆盖转成有限多边形分割.",
+    "formalization_note_en": "Libra reports that two programs checked all 7,091,731 convex chambers across the five problems. The general lemma and the geometric derivation for each problem await review. Neither a complete vertex list for the final tiles nor a complete Lean proof is available.",
+    "formalization_note_zh": "Libra 报告两套程序核对了五题共 7,091,731 个凸室. 一般引理和各题的几何推导仍待审阅, 尚无最终拼块的完整顶点表或完整 Lean 证明.",
+    "scope_en": "(10, 16), (10, 18), (10, 28), (15, 16), (30, 26)",
+    "scope_zh": "(10, 16), (10, 18), (10, 28), (15, 16), (30, 26)",
+    "sources": [
+      {
+        "label_en": "Libra · (10, 16) draft",
+        "label_zh": "Libra · (10, 16) 证明稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/hexagon/ten16/证明.md",
+        "pair": [
+          10,
+          16
+        ]
+      },
+      {
+        "label_en": "Libra · (10, 18) draft",
+        "label_zh": "Libra · (10, 18) 证明稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/hexagon/ten18/证明.md",
+        "pair": [
+          10,
+          18
+        ]
+      },
+      {
+        "label_en": "Libra · (10, 28) draft",
+        "label_zh": "Libra · (10, 28) 证明稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/hexagon/ten28/证明.md",
+        "pair": [
+          10,
+          28
+        ]
+      },
+      {
+        "label_en": "Libra · (15, 16) draft",
+        "label_zh": "Libra · (15, 16) 证明稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/hexagon/fifteen16/证明.md",
+        "pair": [
+          15,
+          16
+        ]
+      },
+      {
+        "label_en": "Libra · (30, 26) draft",
+        "label_zh": "Libra · (30, 26) 证明稿",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/hexagon/thirty26/证明.md",
+        "pair": [
+          30,
+          26
+        ]
+      },
+      {
+        "label_en": "Libra · Verification report",
+        "label_zh": "Libra · 复核报告",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/VERIFICATION.md"
+      },
+      {
+        "label_en": "Libra · 2026-12-30",
+        "label_zh": "Libra · 2026-12-30",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/progress-2026-12-30"
+      }
+    ]
+  },
+  {
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-30",
+    "id": "ex-libra-da-36",
+    "constructivity": "existence",
+    "predicate": {
+      "type": "libra_da_36"
+    },
+    "title_en": "Dissecting a regular $da$-gon into $3a$ or $6a$ congruent parts",
+    "title_zh": "正 $da$ 边形的 $3a$ 与 $6a$ 等分",
+    "statement_en": "For any positive integer $d$ and integer $a\\geqslant 3800$, the draft argues that a regular $da$-gon can be dissected into $3a$ or $6a$ congruent parts. The $3a$-part construction uses only orientation-preserving motions. These motions also suffice for $6a$ parts if $d$ is even and $a\\geqslant 1900$, or if $a\\geqslant 5400$ for arbitrary $d$.",
+    "statement_zh": "证明稿主张, 对任意正整数 $d$ 和整数 $a\\geqslant 3800$, 正 $da$ 边形可分成 $3a$ 或 $6a$ 个全等部分. $3a$ 份只需保向运动. 若 $d$ 为偶数且 $a\\geqslant 1900$, 或 $a\\geqslant 5400$ 而 $d$ 任意, $6a$ 份也只需保向运动.",
+    "scope_en": "For any positive integer $d$ and integer $a\\geqslant 3800$, the draft argues that a regular $da$-gon can be dissected into $3a$ or $6a$ congruent parts. The $3a$-part construction uses only orientation-preserving motions. These motions also suffice for $6a$ parts if $d$ is even and $a\\geqslant 1900$, or if $a\\geqslant 5400$ for arbitrary $d$.",
+    "scope_zh": "证明稿主张, 对任意正整数 $d$ 和整数 $a\\geqslant 3800$, 正 $da$ 边形可分成 $3a$ 或 $6a$ 个全等部分. $3a$ 份只需保向运动. 若 $d$ 为偶数且 $a\\geqslant 1900$, 或 $a\\geqslant 5400$ 而 $d$ 任意, $6a$ 份也只需保向运动.",
+    "formalization_note_en": "These conditions are sufficient. They leave dissectibility below the thresholds undecided. The general argument awaits review.",
+    "formalization_note_zh": "这些是充分条件. 门槛以下的可分性不能由此判定. 一般论证仍待审阅.",
+    "sources": [
+      {
+        "label_en": "Libra · Extended families",
+        "label_zh": "Libra · 构造族扩展",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/扩展/README.md"
+      },
+      {
+        "label_en": "Libra · Verification report",
+        "label_zh": "Libra · 复核报告",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/VERIFICATION.md"
+      }
+    ],
+    "brief_en": "Dissecting a regular $da$-gon into $3a$ or $6a$ congruent parts",
+    "brief_zh": "正 $da$ 边形的 $3a$ 与 $6a$ 等分",
+    "method_en": "Libra treats the two part counts separately and gives stronger sufficient conditions for direct placements.",
+    "method_zh": "Libra 分别讨论两种份数, 并给出只用保向运动的充分条件."
+  },
+  {
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "yingqi-z20",
+      "polygon-dissection-repo"
+    ],
+    "date": "2026-12-30",
+    "id": "ex-libra-piecewise-interval",
+    "constructivity": "existence",
+    "predicate": {
+      "type": "libra_piecewise_interval"
+    },
+    "title_en": "A consecutive interval of part counts starting at $n+32768$",
+    "title_zh": "从 $n+32768$ 开始的连续可分区间",
+    "statement_en": "Let $n\\geqslant 32768$. The draft argues that every integer from $n+32768$ through the upper endpoint is a feasible part count. The upper endpoint is $n+\\lfloor n^2/700\\rfloor$ for $n<98304$, $2n+\\lfloor n^3/32\\rfloor$ for $98304\\leqslant n<2^{28}$, and $2n+\\lfloor n^3/3\\rfloor$ for $n\\geqslant 2^{28}$.",
+    "statement_zh": "证明稿中设 $n\\geqslant 32768$. 该稿主张, 从 $n+32768$ 到下述上端点的每个整数都可作为分割的份数. $n<98304$ 时上端为 $n+\\lfloor n^2/700\\rfloor$, $98304\\leqslant n<2^{28}$ 时为 $2n+\\lfloor n^3/32\\rfloor$, $n\\geqslant 2^{28}$ 时为 $2n+\\lfloor n^3/3\\rfloor$.",
+    "scope_en": "Let $n\\geqslant 32768$. The draft argues that every integer from $n+32768$ through the upper endpoint is a feasible part count. The upper endpoint is $n+\\lfloor n^2/700\\rfloor$ for $n<98304$, $2n+\\lfloor n^3/32\\rfloor$ for $98304\\leqslant n<2^{28}$, and $2n+\\lfloor n^3/3\\rfloor$ for $n\\geqslant 2^{28}$.",
+    "scope_zh": "证明稿中设 $n\\geqslant 32768$. 该稿主张, 从 $n+32768$ 到下述上端点的每个整数都可作为分割的份数. $n<98304$ 时上端为 $n+\\lfloor n^2/700\\rfloor$, $98304\\leqslant n<2^{28}$ 时为 $2n+\\lfloor n^3/32\\rfloor$, $n\\geqslant 2^{28}$ 时为 $2n+\\lfloor n^3/3\\rfloor$.",
+    "formalization_note_en": "These conditions are sufficient. They leave dissectibility below the thresholds undecided. The general argument awaits review.",
+    "formalization_note_zh": "这些是充分条件. 门槛以下的可分性不能由此判定. 一般论证仍待审阅.",
+    "sources": [
+      {
+        "label_en": "Libra · Extended families",
+        "label_zh": "Libra · 构造族扩展",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/扩展/README.md"
+      },
+      {
+        "label_en": "dtq1997 · Explicit bounds",
+        "label_zh": "dtq1997 · 显式界",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/5580f2385526b3a9e7533049b0f52cfb69ac5e63/proofs/explicit.md"
+      },
+      {
+        "label_en": "Libra · Verification report",
+        "label_zh": "Libra · 复核报告",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/VERIFICATION.md"
+      }
+    ],
+    "brief_en": "A consecutive interval of part counts starting at $n+32768$",
+    "brief_zh": "从 $n+32768$ 开始的连续可分区间",
+    "method_en": "Libra gives a constructive argument for the low range. The upper ends of the next two ranges and the lower end for $n>2^{30}$ use the explicit bounds in dtq1997's Theorems 1 and 3. The two works share some lemmas.",
+    "method_zh": "Libra 对第一段给出构造性论证. 后两段的上端点以及 $n>2^{30}$ 时的下端点采用了 dtq1997 的定理 1 和定理 3 中的显式界. 两项工作共享部分引理.",
+    "credit_en": "Libra (yingqi-z20), using explicit bounds from dtq1997",
+    "credit_zh": "Libra (yingqi-z20) 的区间论证采用 dtq1997 的显式界"
   }
 ]

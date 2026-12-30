@@ -93,6 +93,26 @@ const ZHANG_SEEDS = (() => {
 export function evalPredicate(pred, n, k) {
   if (!pred || n < 3 || k < 1) return false;
   switch (pred.type) {
+    case "libra_da_36": {
+      const exact = x => typeof x === "bigint" || Number.isSafeInteger(x);
+      if (!exact(n) || !exact(k)) return false;
+      const N = BigInt(n), K = BigInt(k);
+      for (const q of [3n, 6n]) {
+        if (K % q !== 0n) continue;
+        const a = K / q;
+        if (a < 1900n || N % a !== 0n) continue;
+        if (a >= 3800n || (q === 6n && (N / a) % 2n === 0n)) return true;
+      }
+      return false;
+    }
+    case "libra_piecewise_interval": {
+      const exact = x => typeof x === "bigint" || Number.isSafeInteger(x);
+      if (!exact(n) || !exact(k)) return false;
+      const N = BigInt(n), K = BigInt(k);
+      if (N < 32768n || K < N + 32768n) return false;
+      if (N < 98304n) return K <= N + N * N / 700n;
+      return K <= 2n * N + N ** 3n / (N < 268435456n ? 32n : 3n);
+    }
     case "divides_2n":
       return (2 * n) % k === 0;
     case "even_rhombus":
@@ -513,6 +533,13 @@ export class AtlasEngine {
       nonElemFamilies.some((f) => f.orientation_preserving) ||
       activeExistence.some(
         (e) =>
+          (e.predicate.type === "libra_da_36" && [3n, 6n].some(q => {
+            const N = BigInt(n), K = BigInt(k);
+            if (K % q !== 0n) return false;
+            const a = K / q;
+            return a > 0n && N % a === 0n && (q === 3n ? a >= 3800n :
+              a >= 5400n || (a >= 1900n && (N / a) % 2n === 0n));
+          })) ||
           e.orientation_preserving_pairs &&
           e.orientation_preserving_pairs.some(([en, ek]) => en === n && ek === k)
       );

@@ -3373,8 +3373,8 @@
     "n": 5,
     "k": 4,
     "featured": false,
-    "title_en": "Regular Pentagon in 4 Parts · 583 Interior Components per Part",
-    "title_zh": "正五边形四等分 · 道路连通, 每份 583 个内部分支",
+    "title_en": "Regular pentagon in four parts · Earlier 583-component version",
+    "title_zh": "正五边形四等分 · 每份 583 个内部分支的早期版",
     "contributors": [
       "cat-state"
     ],
@@ -3382,8 +3382,8 @@
     "date": "2026-12-29",
     "sources": [
       {
-        "label_en": "Revised coordinates",
-        "label_zh": "新版精确坐标",
+        "label_en": "Earlier coordinates (583 interior components)",
+        "label_zh": "早期版坐标 (583 个内部分支)",
         "url": "https://github.com/cat-state/pent/blob/c09924131059a166b34f3b3ec0a70775161a073cbcbaa3a1a072ff7dd4ae54a6/beta0_1_certificate_q_sqrt5.json"
       },
       {
@@ -3402,8 +3402,8 @@
         "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
       }
     ],
-    "license_note_en": "Redrawn from the revised coordinates of cat-state and Antigravity.",
-    "license_note_zh": "据 cat-state 与 Antigravity 的新版精确坐标重绘.",
+    "license_note_en": "Redrawn from the earlier coordinates. Source credit: Antigravity, prompted and guided by cat-state.",
+    "license_note_zh": "据早期版精确坐标重绘. 来源署名为 Antigravity (由 cat-state 提示并指导).",
     "topology": {
       "closed_components": 1,
       "edge_components": 583,
@@ -3421,13 +3421,21 @@
       "details_zh": "按精确坐标复算, 各份的有向边界之和等于正五边形的边界. 每份计入边界有 1 个连通分支, 内部有 583 个连通分支.",
       "details_en": "Exact directed boundary cancellation recovers the regular 5-gon. Component counts per part including the boundary and in the interior are 1 and 583, respectively."
     },
-    "principle_en": "Point contacts connect each part. Keeping the four motions fixed, cat-state revised the local cuts to reduce the interior component count from 1,417 in the first version to 583.",
-    "principle_zh": "同一份的各部分经接触点连通. cat-state 保留四个整体运动, 调整局部切线, 将自己初版的每份 1,417 个内部分支减至 583 个.",
+    "principle_en": "With the four motions fixed, the revised cuts reduced the interior components per part from 1,417 to 583. Point contacts connect each part.",
+    "principle_zh": "保留四个整体运动, 调整分界后每份的内部分支从 1,417 个减至 583 个. 各分支经接触点连通.",
     "viewer": {
       "type": "interactive",
       "file": "data/geometry/pentagon-4-cat-state.json"
     },
-    "motions_latex": null
+    "motions_latex": null,
+    "credit_roles": {
+      "cat-state": {
+        "role_en": "Construction",
+        "role_zh": "构造",
+        "name_en": "Antigravity, prompted and guided by cat-state",
+        "name_zh": "Antigravity (由 cat-state 提示并指导)"
+      }
+    }
   },
   {
     "id": "pentagon-4-davis-168",
@@ -3874,5 +3882,351 @@
       "file": "data/geometry/knop-arc-12.json"
     },
     "motions_latex": null
+  },
+  {
+    "id": "pentagon-4-cat-state-151",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cat-state"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "Exact coordinates",
+        "label_zh": "精确坐标",
+        "url": "https://github.com/cat-state/pent/blob/6e99a58a2b530220a2090ff0e76f3cf5bb8d43917526af60636f25102a1bffb3/beta0_1_certificate_q_sqrt5.json"
+      },
+      {
+        "label_en": "Path-connectivity theorem",
+        "label_zh": "道路连通总定理",
+        "url": "https://github.com/cat-state/pent/blob/f8750a7fda3d893015de52394ef8a574912f3117e2dbf01099f5b6f7f8f003c2/lean/Pentagon.lean"
+      },
+      {
+        "label_en": "Credits",
+        "label_zh": "原作者署名",
+        "url": "https://github.com/cat-state/pent/blob/6e99a58a2b530220a2090ff0e76f3cf5bb8d43917526af60636f25102a1bffb3/README.md"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 151 interior components per part",
+    "title_zh": "正五边形四等分 · 每份 151 个内部分支",
+    "principle_en": "Shared edges and points of contact join 289 convex polygons into one part. Each part is path-connected with its boundary included and has 151 interior components. The Lean theorem published on December 30 establishes that all four parts are path-connected, that they cover the pentagon, and that their interiors are pairwise disjoint. This site did not independently rebuild the Lean proof. Each isometry moves the entire prototype, including all its components.",
+    "principle_zh": "把 289 个凸多边形通过共边或接触点接成一份. 每份计入边界道路连通, 去掉边界后有 151 个分支. 12 月 30 日公开的 Lean 定理证明了四份均道路连通, 合起来覆盖整个正五边形, 且内部两两不交. 本站未独立重编该证明. 每个等距变换作用于整份原型, 不分别移动各个分支.",
+    "license_note_en": "Redrawn from public exact data. Source credit: Antigravity, prompted and guided by cat-state.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 Antigravity (由 cat-state 提示并指导).",
+    "topology": {
+      "raw_cells": 289,
+      "merged_polygons": 289,
+      "closed_components": 1,
+      "edge_components": 151,
+      "total_vertices": 1032,
+      "vertices": 1032,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-cat-state-151.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed-edge cancellation gives the pentagon boundary. Each part has 1 closed-set component and 151 interior components.",
+      "details_zh": "精确核验中有向边相消后得到正五边形边界. 每份计入边界有 1 个连通分支, 内部有 151 个分支."
+    },
+    "credit_roles": {
+      "cat-state": {
+        "role_en": "Construction",
+        "role_zh": "构造",
+        "name_en": "Antigravity, prompted and guided by cat-state",
+        "name_zh": "Antigravity (由 cat-state 提示并指导)"
+      }
+    }
+  },
+  {
+    "id": "pentagon-4-davis-327",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Connected.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Connected.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/a985ea2584ebc879642cc8b172f1c6831c6e61e0/Connected.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Examples/connected-327.txt",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Examples/connected-327.txt",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/a985ea2584ebc879642cc8b172f1c6831c6e61e0/exact/Examples/connected-327.txt"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 327 internal segments",
+    "title_zh": "正五边形四等分 · 327 条内部线段",
+    "principle_en": "Choose regions in a common line arrangement so that they connect through points of contact. The diagram has 327 internal segments. The 70 interior components of each part form a connected set when the boundary is included. With the same four motions, the authors searched directly for point contacts. Their early exploration was inspired by cat-state. Each isometry moves the entire prototype, including all its components.",
+    "principle_zh": "在共同的直线排列中选择能通过接触点相连的区域. 全图有 327 条内部线段, 每份的 70 个内部分支计入边界后连成一体. 作者沿用同一组整体运动直接搜索点接触. 早期探索受 cat-state 启发. 每个等距变换作用于整份原型, 不分别移动各个分支.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 183,
+      "merged_polygons": 183,
+      "closed_components": 1,
+      "edge_components": 70,
+      "total_vertices": 663,
+      "vertices": 663,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-327.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed-edge cancellation gives the pentagon boundary. Each part has 1 closed-set component and 70 interior components.",
+      "details_zh": "精确核验中有向边相消后得到正五边形边界. 每份计入边界有 1 个连通分支, 内部有 70 个分支."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-363",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Connected.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Connected.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/a985ea2584ebc879642cc8b172f1c6831c6e61e0/Connected.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Examples/connected-363.txt",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Examples/connected-363.txt",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/a985ea2584ebc879642cc8b172f1c6831c6e61e0/exact/Examples/connected-363.txt"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 363 internal segments",
+    "title_zh": "正五边形四等分 · 363 条内部线段",
+    "principle_en": "The 363-segment construction has 69 interior components per part, compared with 70 in the 327-segment construction. Each part remains path-connected with its boundary included. With the same four motions, the authors searched directly for point contacts. Their early exploration was inspired by cat-state. Each isometry moves the entire prototype, including all its components.",
+    "principle_zh": "363 条线段的方案中每份有 69 个内部分支, 而 327 条线段的方案中每份有 70 个. 每份计入边界后仍然道路连通. 作者沿用同一组整体运动直接搜索点接触. 早期探索受 cat-state 启发. 每个等距变换作用于整份原型, 不分别移动各个分支.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 186,
+      "merged_polygons": 186,
+      "closed_components": 1,
+      "edge_components": 69,
+      "total_vertices": 670,
+      "vertices": 670,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-363.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed-edge cancellation gives the pentagon boundary. Each part has 1 closed-set component and 69 interior components.",
+      "details_zh": "精确核验中有向边相消后得到正五边形边界. 每份计入边界有 1 个连通分支, 内部有 69 个分支."
+    }
+  },
+  {
+    "id": "pentagon-4-davis-26",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-30",
+    "sources": [
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Kite.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Kite.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/a985ea2584ebc879642cc8b172f1c6831c6e61e0/Kite.md"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · exact/Kite26.json",
+        "label_zh": "OpenAI Codex and Cinna Davis · exact/Kite26.json",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/a985ea2584ebc879642cc8b172f1c6831c6e61e0/exact/Kite26.json"
+      },
+      {
+        "label_en": "Cinna Davis",
+        "label_zh": "Cinna Davis",
+        "url": "https://itsdavis.com/"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · Kite exchange with 26 interior components per part",
+    "title_zh": "正五边形四等分 · 风筝形替换后每份有 26 个内部分支",
+    "principle_en": "Starting from the original diagram with 208 partition segments, replace seven small quadrilaterals simultaneously in each part. Each part has 26 interior components and 17 connected components with its boundary included. The diagram shows one member of a continuous family. Each isometry moves the entire prototype, including all its components.",
+    "principle_zh": "从 208 条分割线段的原图出发, 在每一份中同时换掉七个小四边形. 每份内部有 26 个分支, 计入边界有 17 个分支. 图示为连续变化的一族中的一个实例. 每个等距变换作用于整份原型, 不分别移动各个分支.",
+    "license_note_en": "Redrawn from public exact data. Source credit: OpenAI Codex and Cinna Davis.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 OpenAI Codex and Cinna Davis.",
+    "topology": {
+      "raw_cells": 64,
+      "merged_polygons": 64,
+      "closed_components": 17,
+      "edge_components": 26,
+      "total_vertices": 230,
+      "vertices": 230,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-davis-26.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed-edge cancellation gives the pentagon boundary. Each part has 17 closed-set components and 26 interior components.",
+      "details_zh": "精确核验中有向边相消后得到正五边形边界. 每份计入边界有 17 个连通分支, 内部有 26 个分支."
+    }
+  },
+  {
+    "id": "pentagon-4-ling200168-285",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "ling200168",
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-29",
+    "sources": [
+      {
+        "label_en": "ling200168 · Coloring",
+        "label_zh": "ling200168 · 着色",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/4#issuecomment-8181898396"
+      },
+      {
+        "label_en": "ling200168 · Construction data",
+        "label_zh": "ling200168 · 构造数据",
+        "url": "https://gist.github.com/ling200168/6f26294aa35441d68c718268e70740aa"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Source repository",
+        "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 285 internal segments",
+    "title_zh": "正五边形四等分 · 285 条内部线段",
+    "principle_en": "ling200168 kept the four motions and recolored the regions formed by the 97 supporting lines from five constructions by OpenAI Codex and Cinna Davis. The diagram has 285 internal segments. Each part has 55 interior components and 8 connected components with its boundary included. Each isometry moves the entire prototype, including all its components.",
+    "principle_zh": "ling200168 保留四个运动, 对 OpenAI Codex 与 Cinna Davis 的五个既有方案中 97 条支承线划出的区域重新着色. 全图有 285 条内部线段, 每份内部有 55 个分支, 计入边界后有 8 个. 每个等距变换作用于整份原型, 不分别移动各个分支.",
+    "license_note_en": "Redrawn from public exact data. Source credit: ling200168.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 ling200168.",
+    "topology": {
+      "raw_cells": 479,
+      "merged_polygons": 479,
+      "closed_components": 8,
+      "edge_components": 55,
+      "total_vertices": 1586,
+      "vertices": 1586,
+      "connected": false,
+      "path_connected": false,
+      "orientation_preserving": false,
+      "simply_connected": false
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-ling200168-285.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Exact directed-edge cancellation gives the pentagon boundary. Each part has 8 closed-set components and 55 interior components.",
+      "details_zh": "精确核验中有向边相消后得到正五边形边界. 每份计入边界有 8 个连通分支, 内部有 55 个分支."
+    },
+    "credit_roles": {
+      "ling200168": {
+        "role_en": "New coloring",
+        "role_zh": "新着色"
+      },
+      "cinna-davis": {
+        "role_en": "Supporting lines",
+        "role_zh": "支承线"
+      }
+    }
   }
 ]

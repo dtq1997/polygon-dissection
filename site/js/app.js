@@ -1218,6 +1218,7 @@ function renderMatrixSection(container) {
         <select id="mx-contributor" aria-label="Source filter" class="slim-select">
           <option value="all">${escapeHtml(t("matrix.allContributors"))}</option>
           ${contributorDirectory()
+            .filter(hasMatrixResults)
             .map(
               (c) =>
                 `<option value="${escapeHtml(c.id)}" ${mx.contributor === c.id ? "selected" : ""}>${escapeHtml(pick(c, "name", state.lang))}</option>`
@@ -3208,6 +3209,12 @@ function renderOpenProblemsView(root) {
    View 7: Chronology & Sources
    ========================================================================== */
 
+function hasMatrixResults({ id }) {
+  const { constructions, families, existence, impossibility } = state.engine;
+  return [constructions, families, existence, impossibility].some(records =>
+    records.some(record => record.contributors?.includes(id)));
+}
+
 function contributorDirectory() {
   const collator = new Intl.Collator(state.lang, { numeric: true, sensitivity: "base" });
   return [...state.engine.contributors].sort((a, b) =>
@@ -3247,10 +3254,10 @@ function renderContributorsView(root) {
                 ${c.roles.map((r) => `<span class="badge badge-elementary">${escapeHtml(t(`contributors.roles.${r}`))}</span>`).join("")}
               </div>
               <h3>${escapeHtml(pick(c, "name", state.lang))}</h3>
-              <p>${pick(c, "summary", state.lang)}</p>
+              <p>${escapeHtml(pick(c, "summary", state.lang))}</p>
             </div>
             <div class="tag-row" style="padding-top:4px">
-              <a class="link-pill link-pill-strong" href="#/table?contributor=${escapeHtml(c.id)}">${escapeHtml(t("contributors.filterMatrixBtn"))} →</a>
+              ${hasMatrixResults(c) ? `<a class="link-pill link-pill-strong" href="#/table?contributor=${escapeHtml(c.id)}">${escapeHtml(t("contributors.filterMatrixBtn"))} →</a>` : ""}
               ${renderSourceLinks(c.links)}
             </div>
           </article>`
