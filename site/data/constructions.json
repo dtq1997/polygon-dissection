@@ -3648,6 +3648,11 @@
         "label_en": "Original coordinates and four motions",
         "label_zh": "原始坐标与四个运动",
         "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      },
+      {
+        "label_zh": "Shannon · 九个图样的洞数",
+        "label_en": "Shannon · Hole counts for nine layouts",
+        "url": "https://github.com/eliottcassidy2000/each-problem/blob/1dfe4335395f93c030c6445e66c2b4e220066801/polygon-dissection/shannon-boundary-only-hole-obstruction-20261231.md"
       }
     ],
     "license_note_en": "Redrawn from exact coordinates by OpenAI Codex and Cinna Davis, using the original diagram and motions from this project.",
@@ -3662,7 +3667,8 @@
       "simply_connected": false,
       "orientation_preserving": false,
       "boundary_corners": 152,
-      "corner_locations": 117
+      "corner_locations": 117,
+      "holes": 12
     },
     "verification": {
       "status": "exact_symbolic",
@@ -3716,6 +3722,11 @@
         "label_en": "Original coordinates and four motions",
         "label_zh": "原始坐标与四个运动",
         "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      },
+      {
+        "label_zh": "Shannon · 九个图样的洞数",
+        "label_en": "Shannon · Hole counts for nine layouts",
+        "url": "https://github.com/eliottcassidy2000/each-problem/blob/1dfe4335395f93c030c6445e66c2b4e220066801/polygon-dissection/shannon-boundary-only-hole-obstruction-20261231.md"
       }
     ],
     "license_note_en": "Redrawn from exact coordinates by OpenAI Codex and Cinna Davis, using the original diagram and motions from this project.",
@@ -3730,7 +3741,8 @@
       "simply_connected": false,
       "orientation_preserving": false,
       "boundary_corners": 138,
-      "corner_locations": 116
+      "corner_locations": 116,
+      "holes": 2
     },
     "verification": {
       "status": "exact_symbolic",
@@ -3784,6 +3796,11 @@
         "label_en": "Original coordinates and four motions",
         "label_zh": "原始坐标与四个运动",
         "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      },
+      {
+        "label_zh": "Shannon · 九个图样的洞数",
+        "label_en": "Shannon · Hole counts for nine layouts",
+        "url": "https://github.com/eliottcassidy2000/each-problem/blob/1dfe4335395f93c030c6445e66c2b4e220066801/polygon-dissection/shannon-boundary-only-hole-obstruction-20261231.md"
       }
     ],
     "license_note_en": "Redrawn from exact coordinates by OpenAI Codex and Cinna Davis, using the original diagram and motions from this project.",
@@ -3798,7 +3815,8 @@
       "simply_connected": false,
       "orientation_preserving": false,
       "boundary_corners": 133,
-      "corner_locations": 114
+      "corner_locations": 114,
+      "holes": 3
     },
     "verification": {
       "status": "exact_symbolic",
@@ -4241,6 +4259,110 @@
         "role_zh": "构造",
         "name_en": "Antigravity, prompted and guided by cat-state",
         "name_zh": "Antigravity (由 cat-state 提示并指导)"
+      }
+    }
+  },
+  {
+    "id": "pentagon-4-cassidy-438",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "eliottcassidy2000",
+      "cinna-davis"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "label_zh": "另加 13 条线段的示意图 · 红线无宽度",
+        "label_en": "Variant with 13 extra segments · Red lines have zero width",
+        "url": "assets/pentagon-4-cassidy-segments.svg"
+      },
+      {
+        "label_zh": "Lagrange · 多边形与线段坐标",
+        "label_en": "Lagrange · Polygon and segment coordinates",
+        "url": "https://github.com/eliottcassidy2000/each-problem/blob/94517a239fc5cdd0ecb011a0dfc2a6360675ecda/pentagon-dissection/contractible-four-sets-exact-reconstruction.py"
+      },
+      {
+        "label_zh": "Eliott Cassidy 的项目 · 重建说明",
+        "label_en": "Eliott Cassidy’s project · Reconstruction",
+        "url": "https://github.com/eliottcassidy2000/each-problem/blob/94517a239fc5cdd0ecb011a0dfc2a6360675ecda/pentagon-dissection/README.md"
+      },
+      {
+        "label_zh": "项目的构造署名和复核范围",
+        "label_en": "Attribution and scope of the checks",
+        "url": "https://github.com/eliottcassidy2000/proven-conjectures/blob/be343918ccb9589f710d3303cc08ff30141106ac/results/contractible-pentagon-four-sets/PROOF.md"
+      },
+      {
+        "label_zh": "Nemenyi · 逐个去掉三角形的复核",
+        "label_en": "Nemenyi · Triangle collapse check",
+        "url": "https://github.com/eliottcassidy2000/each-problem/blob/94517a239fc5cdd0ecb011a0dfc2a6360675ecda/pentagon-dissection/nemenyi-independent-sat-and-protected-collapse-20261231.md"
+      },
+      {
+        "label_zh": "固定多边形和运动时的线段数问题",
+        "label_en": "Segment count with the polygons and placements fixed",
+        "url": "https://github.com/eliottcassidy2000/each-problem/blob/94517a239fc5cdd0ecb011a0dfc2a6360675ecda/pentagon-dissection/fixed-common-seam-network-thirteen-optimal.md"
+      },
+      {
+        "label_zh": "Cinna Davis · 动画",
+        "label_en": "Cinna Davis · Animation",
+        "url": "https://x.com/1337isnot1337/status/2138395666435190946"
+      },
+      {
+        "label_zh": "OpenAI Codex 与 Cinna Davis · 原构造集",
+        "label_en": "OpenAI Codex and Cinna Davis · Earlier constructions",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/tree/07c81cb6766727b7646cdd8455f4b54f67afec15"
+      },
+      {
+        "label_zh": "dtq1997 · 原图与运动",
+        "label_en": "dtq1997 · Original diagram and motions",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/8e810ecad860ca72449ed6d233bb2cb40adda761"
+      }
+    ],
+    "title_zh": "正五边形四等分 · 11 个无洞分支, 不含连接线段",
+    "title_en": "Regular pentagon in four parts · 11 hole-free components without connecting segments",
+    "principle_zh": "图中每份有 294 个凸多边形, 合成 11 个闭连通分支. 只用这些多边形就能四等分. 在另一种允许额外线段的约定下, 每份再加 13 条零宽线段就能收缩到一点. 下方示意图用红线标出它们. 这份重建没有使用原动画的网格数据.",
+    "principle_en": "Each part shown here consists of 294 convex polygons in 11 connected components. The polygons alone suffice for the dissection. If extra segments are allowed, 13 zero-width segments per part make it contractible. The separate diagram below marks them in red. The reconstruction uses its own coordinates.",
+    "license_note_zh": "按公开坐标重绘. 图集的连通性统计只计多边形.",
+    "license_note_en": "Redrawn from public coordinates. Connectivity in the atlas counts only the polygons.",
+    "topology": {
+      "raw_cells": 294,
+      "merged_polygons": 294,
+      "closed_components": 11,
+      "edge_components": 57,
+      "total_vertices": 1132,
+      "vertices": 1132,
+      "connected": false,
+      "path_connected": false,
+      "simply_connected": false,
+      "orientation_preserving": false,
+      "boundary_corners": 329,
+      "corner_locations": 284,
+      "holes": 0
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-cassidy-438.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_zh": "精确坐标",
+      "badge_en": "Exact coordinates",
+      "details_zh": "精确核对四份的有向边界, 相加后只余正五边形边界. 另核对 52 条连接线段均在分界或外边界上. 加线后每份连通, 补集没有有界分支. 这不解决只用有内点的闭多边形时的单连通问题.",
+      "details_en": "The directed boundaries sum exactly to the pentagon boundary. All 52 extra segments lie on interfaces or the outer boundary. With them, each part is connected and its complement has no bounded component. Simple connectivity using only closed polygons with nonempty interiors remains open."
+    },
+    "credit_roles": {
+      "eliottcassidy2000": {
+        "name_zh": "Lagrange (Eliott Cassidy 的项目)",
+        "name_en": "Lagrange (Eliott Cassidy’s project)",
+        "role_zh": "精确重建",
+        "role_en": "Exact reconstruction"
+      },
+      "cinna-davis": {
+        "role_zh": "原构造与动画启发",
+        "role_en": "Earlier constructions and animation"
       }
     }
   },
