@@ -1815,8 +1815,8 @@
         ]
       ]
     },
-    "method_en": "Knop uses a chain of equal chords with Kuyanov’s glide reflection. Three placements rotate around the center. The boundary chains cancel in pairs. Interval checks isolate the angle and exclude self-intersections for each listed case. For n = 5, 7, 8 and 9, this method reproduces the tiles with 7, 9, 11 and 13 sides shown here. Analysis also illustrated two other nonagon dissections with 7- and 9-sided tiles.",
-    "method_zh": "Knop 取一段圆弧上的等长弦组成折线, 沿用 Kuyanov 的滑移反射, 将三份一起绕中心旋转. 共用折线逐对抵消. 各例用区间运算确定角度范围并排除自交. 在正五边形, 正七边形, 正八边形和正九边形中, 这个方法分别给出本站所绘的等边七边形, 九边形, 十一边形和十三边形. Analysis 另给出了正九边形的等边七边形和九边形方案.",
+    "method_en": "Knop uses a chain of equal chords with Kuyanov’s glide reflection. Three placements rotate around the center. The boundary chains cancel in pairs. Interval checks isolate the angle and exclude self-intersections for each listed case. For n = 5, 7, 8 and 9, this method reproduces the tiles with 7, 9, 11 and 13 sides shown here. Analysis also illustrated two other nonagon dissections with 7- and 9-sided tiles. The change of coordinates $z\\mapsto z/(1-r)$, with $r=\\mathrm{e}^{2\\pi\\mathrm{i}/n}$, identifies both the chain and the glide reflection with the equal-chord construction for $m=3$ in §2.3 of Analysis’s notes when the chord count and turning angle agree. The comparison is specific to that construction.",
+    "method_zh": "Knop 取一段圆弧上的等长弦组成折线, 沿用 Kuyanov 的滑移反射, 将三份一起绕中心旋转. 共用折线逐对抵消. 各例用区间运算确定角度范围并排除自交. 在正五边形, 正七边形, 正八边形和正九边形中, 这个方法分别给出本站所绘的等边七边形, 九边形, 十一边形和十三边形. Analysis 另给出了正九边形的等边七边形和九边形方案. 将 Knop 图中的点 $z$ 换成 $z/(1-r)$, 其中 $r=\\mathrm{e}^{2\\pi\\mathrm{i}/n}$. 当弦数和转角相同时, 折线和滑移反射都与 Analysis 笔记第 2.3 节中 $m=3$ 的等弦构造一致. 这一比较限于等弦构造.",
     "complexity_en": "For $n=10,11,12$ each tile has 13, 15 and 17 sides respectively.",
     "complexity_zh": "当 $n=10,11,12$ 时, 每份依次有 13, 15, 17 条边.",
     "connected": true,
@@ -1824,16 +1824,21 @@
     "orientation_preserving": false,
     "contributors": [
       "knop",
-      "kuyanov"
+      "kuyanov",
+      "analysis-chaoli"
     ],
     "credit_roles": {
       "knop": {
-        "role_zh": "等弦折线",
-        "role_en": "Equal-chord construction"
+        "role_zh": "等弦构造和逐例检验",
+        "role_en": "Equal chords and individual checks"
       },
       "kuyanov": {
         "role_zh": "滑移反射",
         "role_en": "Glide reflection"
+      },
+      "analysis-chaoli": {
+        "role_zh": "同一等弦公式",
+        "role_en": "Equivalent equal-chord formula"
       }
     },
     "date": "2026-12-29",
@@ -1852,6 +1857,16 @@
         "label_en": "Analysis · Chaoli post 18",
         "label_zh": "Analysis · 超理第 18 楼",
         "url": "https://chaoli.club/index.php/12478/0#p104950"
+      },
+      {
+        "label_zh": "Analysis 的等边构造 §2.3",
+        "label_en": "Analysis’s equilateral construction, §2.3",
+        "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.typ#L333-L367"
+      },
+      {
+        "label_zh": "两种记法的对照",
+        "label_en": "Comparison of the two formulas",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3#issuecomment-8240016125"
       }
     ],
     "parametric_generator": null,

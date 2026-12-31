@@ -551,6 +551,11 @@
         "label_en": "Equilateral (n, 3n) gallery (post #18)",
         "label_zh": "等边多边形 (n, 3n) 原图",
         "url": "https://chaoli.club/index.php/attachment/6b31ca38d0fea_glide_gallery_colored.png"
+      },
+      {
+        "label_zh": "两种记法的对照",
+        "label_en": "Comparison of the two formulas",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3#issuecomment-8240016125"
       }
     ],
     "short_en": "Analysis",
@@ -704,6 +709,11 @@
         "label_en": "Knop · Equilateral chains and verification code",
         "label_zh": "Knop · 等边折线构造和检验程序",
         "url": "https://github.com/dtq1997/polygon-dissection/issues/3"
+      },
+      {
+        "label_zh": "两种记法的对照",
+        "label_en": "Comparison of the two formulas",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3#issuecomment-8240016125"
       }
     ],
     "short_en": "Konstantin Knop",
@@ -920,6 +930,11 @@
         "label_en": "OpenAI Codex and Cinna Davis · Source repository",
         "label_zh": "OpenAI Codex and Cinna Davis · 源码仓库",
         "url": "https://github.com/1337isnot1337/pentagon-dissection"
+      },
+      {
+        "label_zh": "Lean 复核与说明勘误",
+        "label_en": "Lean review and documentation corrections",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/4"
       }
     ]
   },
@@ -951,8 +966,8 @@
     "name_zh": "Tadej Petrič",
     "short_en": "Tadej Petrič",
     "short_zh": "Tadej Petrič",
-    "summary_en": "Tadej Petrič proposed counting boundary corners per part, including separate turns at the same point, and compared the original pentagon layout with the 182-cut layout by OpenAI Codex and Cinna Davis. The atlas applies this convention to all 34 listed four-part pentagon constructions.",
-    "summary_zh": "Tadej Petrič 提议按每份的边界拐角数比较复杂度, 在同一位置分别计入不同扇区的转折, 并比较了正五边形四等分原图和 OpenAI Codex 与 Cinna Davis 的 182 条内部线段方案. 本站已按此法复算收录的全部 34 种四等分构造.",
+    "summary_en": "Tadej Petrič proposed counting boundary corners per part, including separate turns at the same point, and compared the original pentagon layout with the 182-cut layout by OpenAI Codex and Cinna Davis. The atlas lists both counts for each four-part pentagon layout.",
+    "summary_zh": "Tadej Petrič 提议按每份的边界拐角数比较复杂度, 在同一位置分别计入不同扇区的转折, 并比较了正五边形四等分原图和 OpenAI Codex 与 Cinna Davis 的 182 条内部线段方案. 本站逐图列出正五边形四等分的拐角数和不同拐角位置数.",
     "links": [
       {
         "label_en": "Tadej Petrič (tadejpetric) · Corner-count question",
@@ -1393,8 +1408,8 @@
     "roles": [
       "construction"
     ],
-    "summary_zh": "受 Cinna Davis 的动画启发, 独立生成了正七边形 42 等分的坐标, 并制作了动画.",
-    "summary_en": "Inspired by Cinna Davis’s animation, independently generated coordinates and an animation for a regular heptagon in 42 congruent parts.",
+    "summary_zh": "受 Cinna Davis 的动画启发, 独立生成了正七边形 42 等分的坐标, 并制作了动画. 还补充了仓库画廊的图例, 修正了四份特殊格式数据的核验入口.",
+    "summary_en": "Inspired by Cinna Davis’s animation, independently generated coordinates and an animation for a regular heptagon in 42 congruent parts. Also added the example to the repository gallery and routed four special data files to their dedicated checkers.",
     "links": [
       {
         "label_zh": "nwsteg 的构造说明",
@@ -1410,6 +1425,16 @@
         "label_zh": "构造方法",
         "label_en": "Construction method",
         "url": "https://github.com/nwsteg/ngon-dissections/blob/61b605837a5b2b1186352dfe9c29790cbb2468b9/construction.md"
+      },
+      {
+        "label_zh": "仓库画廊",
+        "label_en": "Repository gallery",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/bc5addd927803a31b4b34a512f3e9fd3799f9308/gallery/7-42"
+      },
+      {
+        "label_zh": "核验程序修正",
+        "label_en": "Gallery checker fix",
+        "url": "https://github.com/dtq1997/polygon-dissection/commit/fe1ce7391c9a86f60004c4bafb3e27696c44b395"
       }
     ]
   }

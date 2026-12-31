@@ -3075,8 +3075,8 @@
     ],
     "credit_roles": {
       "analysis-chaoli": {
-        "role_zh": "独立图例",
-        "role_en": "Independent diagram"
+        "role_zh": "图例和等弦公式",
+        "role_en": "Diagram and equal-chord formula"
       },
       "kuyanov": {
         "role_zh": "滑移反射",
@@ -3124,6 +3124,16 @@
         "label_zh": "Analysis 研究笔记",
         "label_en": "Analysis’s notes",
         "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.pdf"
+      },
+      {
+        "label_zh": "Analysis 的等边构造 §2.3",
+        "label_en": "Analysis’s equilateral construction, §2.3",
+        "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.typ#L333-L367"
+      },
+      {
+        "label_zh": "两种记法的对照",
+        "label_en": "Comparison of the two formulas",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3#issuecomment-8240016125"
       }
     ],
     "topology": {
@@ -3167,8 +3177,8 @@
     ],
     "credit_roles": {
       "analysis-chaoli": {
-        "role_zh": "图例",
-        "role_en": "Diagram"
+        "role_zh": "图例和等弦公式",
+        "role_en": "Diagram and equal-chord formula"
       },
       "kuyanov": {
         "role_zh": "滑移反射",
@@ -3211,6 +3221,16 @@
         "label_zh": "Analysis 研究笔记",
         "label_en": "Analysis’s notes",
         "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.pdf"
+      },
+      {
+        "label_zh": "Analysis 的等边构造 §2.3",
+        "label_en": "Analysis’s equilateral construction, §2.3",
+        "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.typ#L333-L367"
+      },
+      {
+        "label_zh": "两种记法的对照",
+        "label_en": "Comparison of the two formulas",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3#issuecomment-8240016125"
       }
     ],
     "topology": {
@@ -3254,8 +3274,8 @@
     ],
     "credit_roles": {
       "analysis-chaoli": {
-        "role_zh": "图例",
-        "role_en": "Diagram"
+        "role_zh": "图例和等弦公式",
+        "role_en": "Diagram and equal-chord formula"
       },
       "kuyanov": {
         "role_zh": "滑移反射",
@@ -3298,6 +3318,16 @@
         "label_zh": "Analysis 研究笔记",
         "label_en": "Analysis’s notes",
         "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.pdf"
+      },
+      {
+        "label_zh": "Analysis 的等边构造 §2.3",
+        "label_en": "Analysis’s equilateral construction, §2.3",
+        "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.typ#L333-L367"
+      },
+      {
+        "label_zh": "两种记法的对照",
+        "label_en": "Comparison of the two formulas",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3#issuecomment-8240016125"
       }
     ],
     "topology": {
@@ -3341,8 +3371,8 @@
     ],
     "credit_roles": {
       "analysis-chaoli": {
-        "role_zh": "图例",
-        "role_en": "Diagram"
+        "role_zh": "图例和等弦公式",
+        "role_en": "Diagram and equal-chord formula"
       },
       "kuyanov": {
         "role_zh": "滑移反射",
@@ -3385,6 +3415,16 @@
         "label_zh": "Analysis 研究笔记",
         "label_en": "Analysis’s notes",
         "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.pdf"
+      },
+      {
+        "label_zh": "Analysis 的等边构造 §2.3",
+        "label_en": "Analysis’s equilateral construction, §2.3",
+        "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.typ#L333-L367"
+      },
+      {
+        "label_zh": "两种记法的对照",
+        "label_en": "Comparison of the two formulas",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3#issuecomment-8240016125"
       }
     ],
     "topology": {
@@ -3870,6 +3910,16 @@
         "label_en": "Kuyanov · Glide reflection",
         "label_zh": "Kuyanov · 滑移反射的出处",
         "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md"
+      },
+      {
+        "label_zh": "Analysis 的等边构造 §2.3",
+        "label_en": "Analysis’s equilateral construction, §2.3",
+        "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.typ#L333-L367"
+      },
+      {
+        "label_zh": "两种记法的对照",
+        "label_en": "Comparison of the two formulas",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3#issuecomment-8240016125"
       }
     ],
     "license_note_en": "Glide reflection by Fedor Kuyanov. Redrawn from the equal-chord extension by Konstantin Knop.",
@@ -3932,6 +3982,16 @@
         "label_en": "Kuyanov · Glide reflection",
         "label_zh": "Kuyanov · 滑移反射的出处",
         "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md"
+      },
+      {
+        "label_zh": "Analysis 的等边构造 §2.3",
+        "label_en": "Analysis’s equilateral construction, §2.3",
+        "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.typ#L333-L367"
+      },
+      {
+        "label_zh": "两种记法的对照",
+        "label_en": "Comparison of the two formulas",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3#issuecomment-8240016125"
       }
     ],
     "license_note_en": "Glide reflection by Fedor Kuyanov. Redrawn from the equal-chord extension by Konstantin Knop.",
@@ -3994,6 +4054,16 @@
         "label_en": "Kuyanov · Glide reflection",
         "label_zh": "Kuyanov · 滑移反射的出处",
         "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md"
+      },
+      {
+        "label_zh": "Analysis 的等边构造 §2.3",
+        "label_en": "Analysis’s equilateral construction, §2.3",
+        "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.typ#L333-L367"
+      },
+      {
+        "label_zh": "两种记法的对照",
+        "label_en": "Comparison of the two formulas",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/3#issuecomment-8240016125"
       }
     ],
     "license_note_en": "Glide reflection by Fedor Kuyanov. Redrawn from the equal-chord extension by Konstantin Knop.",
@@ -7448,6 +7518,11 @@
         "label_zh": "一般存在性",
         "label_en": "General existence",
         "url": "https://github.com/dtq1997/polygon-dissection/blob/193b9d2cac3701e69d65fcc83b49800ff2d9cc60/RegularPolygon/Positive.lean#L21-L23"
+      },
+      {
+        "label_zh": "仓库画廊",
+        "label_en": "Repository gallery",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/bc5addd927803a31b4b34a512f3e9fd3799f9308/gallery/7-42"
       }
     ],
     "title_zh": "正七边形 42 等分 · 每份 90 个多边形",
@@ -7717,13 +7792,16 @@
     "license_note_zh": "本站依据公开的数学数据重绘. 原始材料的使用请参见来源.",
     "license_note_en": "Redrawn from public mathematical data. See the sources for terms governing the original materials.",
     "topology": {
-      "closed_components": null,
-      "edge_components": null,
+      "closed_components": 23538,
+      "edge_components": 77474,
       "raw_cells": 661886,
       "connected": false,
       "path_connected": false,
       "orientation_preserving": false,
-      "vertices": null
+      "vertices": null,
+      "boundary_corners": 517050,
+      "corner_locations": 431606,
+      "holes": 49874
     },
     "viewer": {
       "type": "image",
@@ -7735,8 +7813,8 @@
       "badge_zh": "精确坐标",
       "badge_en": "Exact coordinates",
       "algebraic_field": "$\\mathbb Q(\\mathrm{e}^{2\\pi\\mathrm{i}/5})$",
-      "details_zh": "逐一核对每份的 661,886 个凸多边形. 四份的有向边界之和恰为正五边形边界. 这项核验只涉及本图. 一般分类稿还待独立复核. 坐标文件中第 98 个小多边形与其余小多边形都不相交, 故每份不连通.",
-      "details_en": "Checked all 661,886 convex cells of the prototype. The four oriented boundaries sum to the boundary of the regular pentagon. This check covers the individual example. The general classification awaits independent review. Cell 98 in the file is disjoint from every other cell, so each part is disconnected."
+      "details_zh": "逐一核对每份的 661,886 个凸多边形. 四份的有向边界之和恰为正五边形边界. 这项核验只涉及本图. 一般分类稿还待独立复核. 在同一条直线上按端点切分各边, 再按接触点周围每个实心扇区的转折分别计数.",
+      "details_en": "Checked all 661,886 convex cells of the prototype. The four oriented boundaries sum to the boundary of the regular pentagon. This check covers the individual example. The general classification awaits independent review. Edges on a common line were split at their endpoints. Turns were counted separately for each occupied sector at a contact point."
     }
   }
 ]
