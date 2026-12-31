@@ -239,6 +239,9 @@ export function evalPredicate(pred, n, k) {
       return true;
     case "even_angles":
       return n >= 5 && n % 2 === 1 && k >= 6 && k % 2 === 0;
+    case "prime_power_orientation":
+      // The prime in the assumed period is independent of the number of sides.
+      return n >= 5 && k >= 3;
     case "coprime_rotation_period": {
       // Show the restriction only where it excludes a coprime period.
       if (n < 5 || k < 3 || k >= n) return false;

@@ -715,6 +715,16 @@
         "label_zh": "nwsteg · 稿件和方法来源",
         "label_en": "nwsteg · Manuscripts and credits",
         "url": "https://github.com/nwsteg/ngon-dissections/pull/1"
+      },
+      {
+        "label_zh": "nwsteg · 偶数份的带权覆盖与逼近",
+        "label_en": "nwsteg · Signed covers and packings for even counts",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/all-even.md"
+      },
+      {
+        "label_zh": "带权覆盖的周期判据 · Lean 源码",
+        "label_en": "Period criterion for signed covers · Lean source",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/lean/PrimeSigned.lean#L89-L101"
       }
     ],
     "title_zh": "相对转角的共同周期与份数下界",
@@ -727,10 +737,65 @@
     "statement_en": "Let a regular $n$-gon be dissected into $k$ congruent parts, with $n\\geqslant5$ and $k\\geqslant3$. A positive integer $q$ is a common period if every relative rotation between placements of like orientation is a multiple of $2\\pi/q$. If $\\gcd(n,q)=1$, then $k\\geqslant\\varphi(n)$. If $n$ also has an odd factor greater than one, then $k\\geqslant\\varphi(n)+1$. Thus for prime $n$ and $3\\leqslant k < n$, every common period is divisible by $n$.",
     "restriction_zh": "允许反射和不连通的拼块. 转角未必有共同周期. 这一条件不能排除正七边形六等分.",
     "restriction_en": "Reflections and disconnected parts are allowed. A common period need not exist. This test leaves the six-part heptagon problem open.",
-    "method_zh": "nwsteg 从 dtq1997/polygon-dissection 中的分割定义和端点论证出发, 比较各方向的边界计数, 用矩阵的秩限制份数. 正七边形六份的周期限制此前由 Libra 给出.",
-    "method_en": "Starting from the dissection definition and endpoint arguments in dtq1997/polygon-dissection, nwsteg compares boundary counts in different directions and uses matrix rank to bound the number of parts. Libra previously gave the period restriction for the six-part heptagon.",
+    "method_zh": "nwsteg 从 dtq1997/polygon-dissection 中的分割定义和端点论证出发, 比较各方向的边界计数, 用矩阵的秩限制份数. 正七边形六份的周期限制此前由 Libra 给出. 对素数 $p$ 和偶数 $4\\leqslant k < p$, 若允许各块带整数权, 允许负权相消, 并要求非零权点的每个像都在母图内, 则 $p\\mid q$ 也是正 $p$ 边形存在共同周期为 $q$ 的带权覆盖的充分条件.",
+    "method_en": "Starting from the dissection definition and endpoint arguments in dtq1997/polygon-dissection, nwsteg compares boundary counts in different directions and uses matrix rank to bound the number of parts. Libra previously gave the period restriction for the six-part heptagon. For prime $p$ and even $4\\leqslant k < p$, divisibility $p\\mid q$ is also sufficient for a signed cover of the regular $p$-gon with common period $q$. This allows cancellation of integer weights and requires every image of each point with nonzero weight to stay in the polygon.",
     "formalization_note_zh": "公开稿附 Lean 源码, 主定理直接以分割为前提. 本站核对了陈述, 尚未独立重编和核查公理.",
     "formalization_note_en": "The manuscript includes Lean sources. The main statement takes an actual dissection as input. We checked the statement. An independent build and axiom check are pending."
+  },
+  {
+    "id": "imp-nwsteg-balance",
+    "scope": "restricted",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "nwsteg"
+    ],
+    "date": "2026-12-31",
+    "predicate": {
+      "type": "prime_power_orientation"
+    },
+    "sources": [
+      {
+        "label_zh": "nwsteg · 素数幂周期与定向",
+        "label_en": "nwsteg · Prime-power periods and orientations",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/balance.md"
+      },
+      {
+        "label_zh": "普通分割的定向限制 · Lean 源码",
+        "label_en": "Orientations in ordinary dissections · Lean source",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/Balance.lean#L92-L110"
+      },
+      {
+        "label_zh": "同向份数的定义",
+        "label_en": "Definition of the orientation count",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/Balance.lean#L41-L46"
+      },
+      {
+        "label_zh": "正七边形的例子与公理查询",
+        "label_en": "Heptagon example and axiom queries",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/CheckPeriods.lean"
+      },
+      {
+        "label_zh": "带权覆盖的奇偶判据 · Lean 源码",
+        "label_en": "Parity criterion for signed covers · Lean source",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/Powers.lean#L52-L61"
+      }
+    ],
+    "title_zh": "素数幂周期下的两种定向各占一半",
+    "title_en": "Equal orientation counts for a prime-power period",
+    "scope_zh": "$n\\geqslant5$, $3\\leqslant k < p$, 共同周期为素数幂 $p^e$",
+    "scope_en": "$n\\geqslant5$, $3\\leqslant k < p$, common period a prime power $p^e$",
+    "brief_zh": "若同向放置间的转角都是 $2\\pi/p^e$ 的整数倍, 且素数 $p$ 大于份数, 则同向和反向的份数相等.",
+    "brief_en": "If direct relative angles are multiples of $2\\pi/p^e$ for a prime $p$ larger than the number of parts, the two orientations occur equally often.",
+    "statement_zh": "设正 $n$ 边形分成 $k$ 个全等部分, $n\\geqslant5$. 取素数 $p$ 和正整数 $e$, 满足 $3\\leqslant k < p$. 若同向放置之间的相对转角都是 $2\\pi/p^e$ 的整数倍, 则任取一份作参照, 恰有一半与它同向, 包括它自身. 另一半与它反向. 因此 $k$ 必为偶数.",
+    "statement_en": "Let a regular $n$-gon with $n\\geqslant5$ be dissected into $k$ congruent parts. Take a prime $p$ and a positive integer $e$ with $3\\leqslant k < p$. Suppose all direct relative angles are multiples of $2\\pi/p^e$. Relative to any one part, exactly half the placements preserve orientation, including that part itself. The other half reverse orientation. In particular, $k$ is even.",
+    "restriction_zh": "素数 $p$ 来自转角条件, 不要求等于边数. 例如正七边形六份若有共同周期 $49$, 则两种定向各三份. 这不要求三对拼块关于母图的对称轴互为镜像.",
+    "restriction_en": "The prime $p$ comes from the angles and need not equal the number of sides. For six parts of a regular heptagon with common period $49$, the split must be three and three. This does not imply three mirror pairs across symmetry axes of the heptagon.",
+    "method_zh": "作者比较各方向的端点方程, 在模 $p$ 下利用旋转算子减去恒等算子后的幂零性. 若改为允许负整数权的覆盖, 要求非零权点的每个像都在母图内, 则在上述周期和份数条件下, 正 $p$ 边形与正 $2p$ 边形各自存在这种覆盖的充要条件都是 $k$ 为偶数.",
+    "method_en": "The argument compares endpoint equations and uses nilpotence of the rotation operator minus the identity modulo $p$. In the signed variant every image of a point with nonzero integer weight must stay inside the target. Under the stated period and count assumptions, a signed cover of either the regular $p$-gon or the regular $2p$-gon exists exactly when $k$ is even.",
+    "formalization_note_zh": "公开稿附 Lean 源码. 本站核对了分割和带权覆盖的定理陈述, 尚未独立重编和核查公理.",
+    "formalization_note_en": "The manuscript includes Lean sources. We checked the statements for both dissections and signed covers. Independent compilation and axiom checks are pending."
   },
   {
     "track": "ai_ladder",

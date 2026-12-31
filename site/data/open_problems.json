@@ -308,8 +308,8 @@
       "title_zh": "小份数的分类",
       "statement_en": "Which regular $n$-gons admit dissections into $k = 5$, $6$, or $7$ congruent parts? Beyond $n = 3$, can any odd $n$ not divisible by $5$ be dissected into $5$ parts? Can a regular pentagon be divided into $6$ parts, or an equilateral triangle into $7$?",
       "statement_zh": "哪些正 $n$ 边形能作 5 等分, 6 等分或 7 等分? 除 $n = 3$ 外, 是否存在不被 5 整除的奇数边正多边形能五等分? 正五边形能否六等分, 正三角形能否七等分?",
-      "known_en": "Trisection ($k = 3$) is completely classified, and $k = 4$ is possible for all $n \\geqslant 3$. For $k = 5$, $(3, 5)$ and $(6, 5)$ are known. Libra published a Lean 4 proof excluding $(7,5)$ and computer-assisted proof drafts excluding $(11,5)$ and $(13,5)$. Libra now lists $(17,5)$ among the draft impossibility proofs. The draft obstruction for $(19,5)$ awaits review. Libra still lists the case as open. For two specified placements of five congruent parts in a regular nonagon, the coverage fraction can approach 1 arbitrarily closely. Whether an exact dissection exists remains open. For any prime $p$, even $4\\leqslant k < p$ and target fraction below one, nwsteg gives a single list of $k$ motions for the regular $p$-gon and $2p$-gon. With separate prototypes, both packings have disjoint interiors and beat the target. They may leave gaps.",
-      "known_zh": "三等分已完全分类, 四等分对一切 $n \\geqslant 3$ 均成立. 五等分已知 $(3, 5)$ 与 $(6, 5)$. Libra 公开了 $(7,5)$ 不可分的 Lean 4 证明及 $(11,5)$ 和 $(13,5)$ 不可分的计算机辅助证明稿. 作者现将 $(17,5)$ 列入不可分性证明稿. $(19,5)$ 的反证初稿待核, Libra 仍列为未解. 正九边形五等分有两种指定摆法可以使覆盖率任意接近 1. 尚不知是否存在精确分割. nwsteg 的逼近结果适用于素数 $p$ 和偶数 $4\\leqslant k < p$. 给定任意小于 1 的覆盖率目标, 正 $p$ 边形和正 $2p$ 边形可使用同一组 $k$ 个运动, 分别选取原型, 使两图各份内部不交且覆盖率都超过目标. 这仍允许空隙.",
+      "known_en": "Trisection ($k = 3$) is completely classified, and $k = 4$ is possible for all $n \\geqslant 3$. For $k = 5$, $(3, 5)$ and $(6, 5)$ are known. Libra published a Lean 4 proof excluding $(7,5)$ and computer-assisted proof drafts excluding $(11,5)$ and $(13,5)$. Libra now lists $(17,5)$ among the draft impossibility proofs. The draft obstruction for $(19,5)$ awaits review. Libra still lists the case as open. For two specified placements of five congruent parts in a regular nonagon, the coverage fraction can approach 1 arbitrarily closely. Whether an exact dissection exists remains open. For prime $p$ and even $4\\leqslant k < p$, nwsteg gives two results. For each target fraction below one, a single list of $k$ motions works for the regular $p$-gon and $2p$-gon. With separate prototypes, both packings have disjoint interiors and beat the target. The same motions also admit different patterns with signed integer weights. Every point of nonzero weight must land in the target under every motion. Off finitely many lines the total weight equals the target indicator. For the regular $p$-gon and a positive integer $q$, such a signed cover with all direct relative rotation angles multiples of $2\\pi/q$ exists exactly when $p$ divides $q$. The packings may leave gaps and the signed covers allow cancellation. Exact ordinary dissections remain a separate question.",
+      "known_zh": "三等分已完全分类, 四等分对一切 $n \\geqslant 3$ 均成立. 五等分已知 $(3, 5)$ 与 $(6, 5)$. Libra 公开了 $(7,5)$ 不可分的 Lean 4 证明及 $(11,5)$ 和 $(13,5)$ 不可分的计算机辅助证明稿. 作者现将 $(17,5)$ 列入不可分性证明稿. $(19,5)$ 的反证初稿待核, Libra 仍列为未解. 正九边形五等分有两种指定摆法可以使覆盖率任意接近 1. 尚不知是否存在精确分割. 对素数 $p$ 和偶数 $4\\leqslant k < p$, nwsteg 的公开稿给出两项结果. 给定任意小于 1 的覆盖率目标, 正 $p$ 边形和正 $2p$ 边形可共用一组 $k$ 个运动, 各选一个拼块, 使内部两两不交且覆盖率均超过目标. 同一组运动也可用于整数权覆盖. 这时可另选图样, 允许负权, 每个非零权点在每次运动后都须落在母图内. 除有限条直线外, 各份权重之和等于母图的示性函数. 对正 $p$ 边形, 存在这种带权覆盖且同向放置间的相对转角均为 $2\\pi/q$ 的整数倍, 当且仅当正整数 $q$ 被 $p$ 整除. 普通摆放仍允许空隙, 带权覆盖又允许相消, 因而都没有给出一般的精确等分.",
       "related_cells": [
         [
           3,
@@ -393,6 +393,21 @@
           "label_zh": "nwsteg · 两个正多边形共用一组运动",
           "label_en": "nwsteg · Simultaneous packing in Lean",
           "url": "https://github.com/nwsteg/ngon-dissections/blob/ee80114ecc8556485b189039de9c019ba297bdc3/six/lean/PrimePacking.lean#L72"
+        },
+        {
+          "label_zh": "nwsteg · 偶数份的带权覆盖与逼近",
+          "label_en": "nwsteg · Signed covers and packings for even counts",
+          "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/all-even.md"
+        },
+        {
+          "label_zh": "两种覆盖共用一组运动 · Lean 源码",
+          "label_en": "Shared motions for both constructions · Lean source",
+          "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/lean/PrimeSigned.lean#L61-L87"
+        },
+        {
+          "label_zh": "带权覆盖的周期判据 · Lean 源码",
+          "label_en": "Period criterion for signed covers · Lean source",
+          "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/lean/PrimeSigned.lean#L89-L101"
         }
       ]
     },
@@ -1029,8 +1044,8 @@
       "k": 6,
       "status_en": "Open $k = 6$ case for the regular heptagon",
       "status_zh": "正七边形六等分未决情形",
-      "progress_en": "Several concentric angles excluded; diameter shortening and mixed orientations required (yingqi-z20, public draft). Libra argues that the order of a finite relative rotation group must be divisible by 7. Qianli Zeng further asks whether, for placements in symmetry directions of the parent polygon paired across a common mirror axis, the origin can be shifted along that axis so that all translation parameters lie in the seventh cyclotomic field. A manuscript by nwsteg extends the period restriction to general counts. For a specified set of six motions, exact coverage requires negative weights. Within the stated one-parameter family, the infimum of the uncovered fraction is $\\Theta(1/M)$ for at most $M$ convex polygons per part. These packings only approach full coverage.",
-      "progress_zh": "已排除一批共心角度, 需缩短直径并混用定向 (yingqi-z20, 公开稿). Libra 给出有限相对旋转群的阶须被 7 整除的论证. Qianli Zeng 进一步询问, 在母图对称方向且关于同一镜轴配对时, 能否沿镜轴移动原点, 使平移参数都落在七次圆分域中. nwsteg 的公开稿将周期限制推广到一般份数. 对文中指定的六个运动, 精确覆盖必须用到负权. 在文中给定的单参数运动族内, 若每份至多用 $M$ 个凸多边形, 未覆盖面积占比的下确界为 $\\Theta(1/M)$. 这只给出了趋近满覆盖的摆法.",
+      "progress_en": "Several concentric angles excluded; diameter shortening and mixed orientations required (yingqi-z20, public draft). Libra argues that the order of a finite relative rotation group must be divisible by 7. Qianli Zeng further asks whether, for placements in symmetry directions of the parent polygon paired across a common mirror axis, the origin can be shifted along that axis so that all translation parameters lie in the seventh cyclotomic field. A manuscript by nwsteg extends the period restriction to general counts. For a specified set of six motions, exact coverage requires negative weights. Within the stated one-parameter family, the infimum of the uncovered fraction is $\\Theta(1/M)$ for at most $M$ convex polygons per part. These packings only approach full coverage. The newer result allows the motions to depend on the accuracy. One list then works for near packings and exact signed covers of both the heptagon and the tetradecagon. A dissection with common period $7^e$ for a positive integer $e$ must have three placements of each orientation.",
+      "progress_zh": "已排除一批共心角度, 需缩短直径并混用定向 (yingqi-z20, 公开稿). Libra 给出有限相对旋转群的阶须被 7 整除的论证. Qianli Zeng 进一步询问, 在母图对称方向且关于同一镜轴配对时, 能否沿镜轴移动原点, 使平移参数都落在七次圆分域中. nwsteg 的公开稿将周期限制推广到一般份数. 对文中指定的六个运动, 精确覆盖必须用到负权. 在文中给定的单参数运动族内, 若每份至多用 $M$ 个凸多边形, 未覆盖面积占比的下确界为 $\\Theta(1/M)$. 这只给出了趋近满覆盖的摆法. 另有一组可随精度选择的运动, 同时适用于正七边形和正十四边形的近似摆放及带权精确覆盖. 若六等分有共同周期 $7^e$ 且 $e$ 为正整数, 则两种定向必须各有三份.",
       "missing_en": "General non-concentric angles and translations.",
       "missing_zh": "一般非共心转角与平移.",
       "sources": [
@@ -1083,6 +1098,26 @@
           "label_zh": "nwsteg · 素数和两倍素数边形的逼近",
           "label_en": "nwsteg · Packings for primes and twice primes",
           "url": "https://github.com/nwsteg/ngon-dissections/blob/ee80114ecc8556485b189039de9c019ba297bdc3/six/many.md"
+        },
+        {
+          "label_zh": "nwsteg · 偶数份的带权覆盖与逼近",
+          "label_en": "nwsteg · Signed covers and packings for even counts",
+          "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/all-even.md"
+        },
+        {
+          "label_zh": "两种覆盖共用一组运动 · Lean 源码",
+          "label_en": "Shared motions for both constructions · Lean source",
+          "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/lean/PrimeSigned.lean#L61-L87"
+        },
+        {
+          "label_zh": "nwsteg · 素数幂周期与定向",
+          "label_en": "nwsteg · Prime-power periods and orientations",
+          "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/balance.md"
+        },
+        {
+          "label_zh": "普通分割的定向限制 · Lean 源码",
+          "label_en": "Orientations in ordinary dissections · Lean source",
+          "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/Balance.lean#L92-L110"
         }
       ]
     },
@@ -1091,8 +1126,8 @@
       "k": 6,
       "status_en": "First even-sided case for six parts lacking a verified or explicit dissection",
       "status_zh": "偶数边形六等分中首个尚无已核或具体分割的例子",
-      "progress_en": "Straight-edge local building blocks and restricted motion obstructions have been analyzed (yingqi-z20, public draft). Separately, the public AI candidate proof for $\\gcd(n,k)\\geqslant 2$ (Lv.1, awaiting verification) covers $\\gcd(14,6)=2$, giving a general existence argument in a model allowing disconnected polygonal unions and whole-piece reflections without explicit coordinates or new figures. Separately, nwsteg gives a packing with six motions shared by the regular heptagon and tetradecagon. With a different prototype for each polygon, both covered fractions can approach one. Gaps are allowed.",
-      "progress_zh": "已分析直边局部构件与特定运动限制 (yingqi-z20, 公开稿). 此外, 针对 $\\gcd(n,k)\\geqslant 2$ 的公开 AI 候选证明 (Lv.1, 待核) 覆盖 $\\gcd(14,6)=2$, 在允许不连通多边形并与整份反射的模型下给出一般存在性论证, 未提供具体坐标或新图. nwsteg 另给出逼近构造. 正七边形和正十四边形可共用六个运动, 分别选取拼块, 使两图的覆盖率同时任意接近 1. 这项结果仍允许空隙.",
+      "progress_en": "Straight-edge local building blocks and restricted motion obstructions have been analyzed (yingqi-z20, public draft). Separately, the public AI candidate proof for $\\gcd(n,k)\\geqslant 2$ (Lv.1, awaiting verification) covers $\\gcd(14,6)=2$, giving a general existence argument in a model allowing disconnected polygonal unions and whole-piece reflections without explicit coordinates or new figures. Separately, nwsteg gives a packing with six motions shared by the regular heptagon and tetradecagon. With a different prototype for each polygon, both covered fractions can approach one. Gaps are allowed. The same motions also allow exact signed covers of both polygons using negative weights.",
+      "progress_zh": "已分析直边局部构件与特定运动限制 (yingqi-z20, 公开稿). 此外, 针对 $\\gcd(n,k)\\geqslant 2$ 的公开 AI 候选证明 (Lv.1, 待核) 覆盖 $\\gcd(14,6)=2$, 在允许不连通多边形并与整份反射的模型下给出一般存在性论证, 未提供具体坐标或新图. nwsteg 另给出逼近构造. 正七边形和正十四边形可共用六个运动, 分别选取拼块, 使两图的覆盖率同时任意接近 1. 这项结果仍允许空隙. 同一组运动还可分别实现允许负权的精确覆盖.",
       "missing_en": "The candidate general existence argument allowing disconnected polygonal unions and whole-piece reflections still awaits independent verification. For $A(3)$, six-part dissections of all even-sided polygons correspond to the layer $t=2$.",
       "missing_zh": "允许不连通多边形并与整份反射的一般存在性候选稿仍待独立核验. 就 $A(3)$ 而言, 所有偶数边形的六等分对应 $t=2$ 这一层.",
       "sources": [
@@ -1115,6 +1150,16 @@
           "label_zh": "nwsteg · 两个正多边形共用一组运动",
           "label_en": "nwsteg · Simultaneous packing in Lean",
           "url": "https://github.com/nwsteg/ngon-dissections/blob/ee80114ecc8556485b189039de9c019ba297bdc3/six/lean/PrimePacking.lean#L72"
+        },
+        {
+          "label_zh": "nwsteg · 偶数份的带权覆盖与逼近",
+          "label_en": "nwsteg · Signed covers and packings for even counts",
+          "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/all-even.md"
+        },
+        {
+          "label_zh": "两种覆盖共用一组运动 · Lean 源码",
+          "label_en": "Shared motions for both constructions · Lean source",
+          "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/lean/PrimeSigned.lean#L61-L87"
         }
       ]
     },

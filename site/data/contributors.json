@@ -1424,8 +1424,8 @@
       "construction",
       "restricted_theory"
     ],
-    "summary_zh": "受 Cinna Davis 的动画启发, 独立生成了正七边形 42 等分的坐标, 并制作了动画. 还补充了仓库画廊的图例, 修正了四份特殊格式数据的核验入口. 另有相对转角的周期限制和全等拼块逼近满覆盖的研究稿, 附 Lean 源码.",
-    "summary_en": "Inspired by Cinna Davis’s animation, independently generated coordinates and an animation for a regular heptagon in 42 congruent parts. Also added the example to the repository gallery and routed four special data files to their dedicated checkers. A subsequent manuscript with Lean sources studies common rotation periods and packings that approach full coverage.",
+    "summary_zh": "受 Cinna Davis 的动画启发, 独立生成了正七边形 42 等分的坐标, 并制作了动画. 还补充了仓库画廊的图例, 修正了四份特殊格式数据的核验入口. 另有相对转角的周期与定向限制, 带权覆盖和全等拼块逼近满覆盖的研究稿, 附 Lean 源码.",
+    "summary_en": "Inspired by Cinna Davis’s animation, independently generated coordinates and an animation for a regular heptagon in 42 congruent parts. Also added the example to the repository gallery and routed four special data files to their dedicated checkers. A subsequent manuscript with Lean sources studies common rotation periods, orientations, signed covers and packings that approach full coverage.",
     "links": [
       {
         "label_zh": "nwsteg 的构造说明",
@@ -1471,6 +1471,31 @@
         "label_zh": "nwsteg · 素数和两倍素数边形的逼近",
         "label_en": "nwsteg · Packings for primes and twice primes",
         "url": "https://github.com/nwsteg/ngon-dissections/blob/ee80114ecc8556485b189039de9c019ba297bdc3/six/many.md"
+      },
+      {
+        "label_zh": "nwsteg · 偶数份的带权覆盖与逼近",
+        "label_en": "nwsteg · Signed covers and packings for even counts",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/all-even.md"
+      },
+      {
+        "label_zh": "带权覆盖的周期判据 · Lean 源码",
+        "label_en": "Period criterion for signed covers · Lean source",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/lean/PrimeSigned.lean#L89-L101"
+      },
+      {
+        "label_zh": "nwsteg · 素数幂周期与定向",
+        "label_en": "nwsteg · Prime-power periods and orientations",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/balance.md"
+      },
+      {
+        "label_zh": "普通分割的定向限制 · Lean 源码",
+        "label_en": "Orientations in ordinary dissections · Lean source",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/Balance.lean#L92-L110"
+      },
+      {
+        "label_zh": "带权覆盖的奇偶判据 · Lean 源码",
+        "label_en": "Parity criterion for signed covers · Lean source",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/Powers.lean#L52-L61"
       }
     ]
   },
