@@ -4288,6 +4288,90 @@
     }
   },
   {
+    "id": "pentagon-4-cat-state-77",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cat-state"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "label_zh": "cat-state · 206 个凸多边形的坐标",
+        "label_en": "cat-state · Coordinates of 206 convex polygons",
+        "url": "https://github.com/cat-state/pent/blob/4b161bf9c27cc2eb7b48aa1e599103eabbb6e5906f4543d763161e6ed67d9c0e/lean/prototype_beta0_1.txt"
+      },
+      {
+        "label_zh": "cat-state · 77 个内部分支的道路连通构造",
+        "label_en": "cat-state · Path-connected construction with 77 interior components",
+        "url": "https://github.com/cat-state/pent/blob/4b161bf9c27cc2eb7b48aa1e599103eabbb6e5906f4543d763161e6ed67d9c0e/lean/Pentagon.lean#L447-L467"
+      },
+      {
+        "label_zh": "Lean 中的顶点坐标",
+        "label_en": "Vertex coordinates in Lean",
+        "url": "https://github.com/cat-state/pent/blob/4b161bf9c27cc2eb7b48aa1e599103eabbb6e5906f4543d763161e6ed67d9c0e/lean/Pentagon/Data.lean#L30"
+      },
+      {
+        "label_zh": "凸多边形与边界的精确数据",
+        "label_en": "Exact polygons and boundary cycles",
+        "url": "https://github.com/cat-state/pent/blob/4b161bf9c27cc2eb7b48aa1e599103eabbb6e5906f4543d763161e6ed67d9c0e/beta0_1_certificate_q_sqrt5.json"
+      },
+      {
+        "label_zh": "Antigravity 和 cat-state 的署名说明",
+        "label_en": "Antigravity and cat-state · Credits",
+        "url": "https://github.com/cat-state/pent/blob/4b161bf9c27cc2eb7b48aa1e599103eabbb6e5906f4543d763161e6ed67d9c0e/README.md#credits"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 77 interior components and 17 holes per part",
+    "title_zh": "正五边形四等分 · 每份 77 个内部分支, 17 个洞",
+    "principle_en": "Each part is the union of 206 closed convex polygons. Its interior has 77 components. Including the boundary makes the whole part path-connected. Of the 77 component closures, 76 have no holes and one has a single hole. The complement of the entire closed part has 17 bounded components.",
+    "principle_zh": "每份由 206 个闭凸多边形组成. 内部有 77 个连通分支, 计入边界后整份道路连通. 单看各分支的闭包, 其中 76 个没有洞, 另一个有 1 个洞. 把它们合在一起, 整份闭拼块的补集有 17 个有界连通分支.",
+    "license_note_en": "Redrawn from public exact data. Source credit: Antigravity, prompted and guided by cat-state.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 Antigravity (由 cat-state 提示并指导).",
+    "topology": {
+      "raw_cells": 206,
+      "merged_polygons": 206,
+      "closed_components": 1,
+      "edge_components": 77,
+      "total_vertices": 784,
+      "vertices": 784,
+      "connected": true,
+      "path_connected": true,
+      "simply_connected": false,
+      "orientation_preserving": false,
+      "boundary_corners": 351,
+      "corner_locations": 261,
+      "holes": 17
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-cat-state-77.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_zh": "精确坐标",
+      "badge_en": "Exact coordinates",
+      "details_zh": "已将 784 个顶点记录与 Lean 数据逐项核对. 四份的内部有向边完全相消, 只余正五边形外边界. 用欧拉公式和直接计数补集分支两种方法均得到 17 个洞. 每份的 351 个边界拐角分布在 261 个位置. 作者附有道路连通性的 Lean 证明, 本站未独立重编.",
+      "details_en": "All 784 vertex entries match the Lean data. The directed internal edges of the four copies cancel exactly, leaving the pentagon boundary. Euler’s formula and a separate count of complementary components both give 17 holes. Each part has 351 corners at 261 distinct locations. This atlas has not independently rebuilt the accompanying Lean proof of path connectivity."
+    },
+    "credit_roles": {
+      "cat-state": {
+        "role_en": "Construction",
+        "role_zh": "构造",
+        "name_en": "Antigravity, prompted and guided by cat-state",
+        "name_zh": "Antigravity (由 cat-state 提示并指导)"
+      }
+    }
+  },
+  {
     "id": "pentagon-4-cassidy-438",
     "n": 5,
     "k": 4,

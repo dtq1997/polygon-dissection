@@ -790,8 +790,8 @@
     "roles": [
       "construction"
     ],
-    "summary_en": "cat-state prompted and guided Antigravity in constructing a dissection of the regular pentagon into four path-connected congruent parts, reducing the number of interior components per part from 1,417 to 583, to 151 and then to 84. The new version adds a Lean proof of path connectivity to dtq1997's geometric verification framework. The source published the path-connectivity theorem on December 30. This site did not independently rebuild the Lean proof.",
-    "summary_zh": "Antigravity 在 cat-state 的提示和指导下构造了正五边形的道路连通四等分, 将每份的内部分支从 1,417 个减至 583 个, 再减至 151 个, 最新构造为 84 个. 新版在 dtq1997 的几何验证框架上增加了道路连通性的 Lean 证明. 该 Lean 定理于 12 月 30 日公开. 本站未独立重编该证明.",
+    "summary_en": "cat-state prompted and guided Antigravity in constructing a dissection of the regular pentagon into four path-connected congruent parts, reducing the number of interior components per part from 1,417 to 583, then to 151, 84 and 77. The 77-component construction published on December 31 includes a Lean proof of path connectivity built on dtq1997's geometric verification framework. This site did not independently rebuild the Lean proof.",
+    "summary_zh": "Antigravity 在 cat-state 的提示和指导下构造了正五边形的道路连通四等分, 将每份的内部分支从 1,417 个减至 583 个, 再依次减至 151 个, 84 个和 77 个. 12 月 31 日公开的 77 分支构造在 dtq1997 的几何验证框架上增加了道路连通性的 Lean 证明. 本站未独立重编该证明.",
     "links": [
       {
         "label_en": "cat-state · Construction and restricted cases",
@@ -827,6 +827,21 @@
         "label_zh": "Antigravity 和 cat-state 的署名说明",
         "label_en": "Antigravity and cat-state · Credits",
         "url": "https://github.com/cat-state/pent/blob/1964d6cdde5c1cdbe53f692ec7185d12332315b2d4f0311ec466863cb5c0c5c0/README.md#credits"
+      },
+      {
+        "label_zh": "cat-state · 206 个凸多边形的坐标",
+        "label_en": "cat-state · Coordinates of 206 convex polygons",
+        "url": "https://github.com/cat-state/pent/blob/4b161bf9c27cc2eb7b48aa1e599103eabbb6e5906f4543d763161e6ed67d9c0e/lean/prototype_beta0_1.txt"
+      },
+      {
+        "label_zh": "cat-state · 77 个内部分支的道路连通构造",
+        "label_en": "cat-state · Path-connected construction with 77 interior components",
+        "url": "https://github.com/cat-state/pent/blob/4b161bf9c27cc2eb7b48aa1e599103eabbb6e5906f4543d763161e6ed67d9c0e/lean/Pentagon.lean#L447-L467"
+      },
+      {
+        "label_zh": "Antigravity 和 cat-state 的署名说明",
+        "label_en": "Antigravity and cat-state · Credits",
+        "url": "https://github.com/cat-state/pent/blob/4b161bf9c27cc2eb7b48aa1e599103eabbb6e5906f4543d763161e6ed67d9c0e/README.md#credits"
       }
     ],
     "short_en": "cat-state",
@@ -1229,8 +1244,8 @@
     "name_zh": "wanghuan-520 与 Codex (GPT-6)",
     "short_en": "wanghuan-520 & Codex (GPT-6)",
     "short_zh": "wanghuan-520 与 Codex (GPT-6)",
-    "summary_en": "wanghuan-520 reports a replay for side 27 and credits Codex (GPT-6) with symmetry counts for independent choices of pinwheel handedness in Ferudun’s construction.",
-    "summary_zh": "wanghuan-520 报告了边长 27 的复算, 并注明 Codex (GPT-6) 给出了 Ferudun 构造中各处独立选取旋向时的对称性计数.",
+    "summary_en": "wanghuan-520 reports a replay for side 27 and credits Codex (GPT-6) with symmetry counts for independent choices of pinwheel handedness in Ferudun’s construction. In Ferudun’s prime-side problem, wanghuan-520 proposed an obstruction for placements sharing a coordinate. A separate draft excludes straight strips even when all three directions are available.",
+    "summary_zh": "wanghuan-520 报告了边长 27 的复算, 并注明 Codex (GPT-6) 给出了 Ferudun 构造中各处独立选取旋向时的对称性计数. 在 Ferudun 的素数边长问题中提出共同坐标限制. 另有证明稿排除直条形拼块, 允许沿三种方向摆放.",
     "links": [
       {
         "label_en": "wanghuan-520 · Symmetry counts",
@@ -1246,6 +1261,16 @@
         "label_en": "Orbit counts · Partial checks",
         "label_zh": "等价类计数 · 局部核验",
         "url": "https://github.com/lean4human/L4H-20261227-044557-0CE2-FerudunTriangleTilingOrbits/issues/2"
+      },
+      {
+        "label_zh": "wanghuan-520 · 共同坐标限制",
+        "label_en": "wanghuan-520 · Common coordinate obstruction",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/issues/2"
+      },
+      {
+        "label_zh": "wanghuan-520 · 直条形拼块",
+        "label_en": "wanghuan-520 · Straight strips",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/issues/2#issuecomment-8211150636"
       }
     ]
   },
@@ -1810,5 +1835,214 @@
     "short_en": "KiringYJ",
     "summary_zh": "在 fidelitylib 提出核对 dtq1997 的三等分判据与四等分定理, 以及 kermanx 的道路连通构造, 讨论能否共用平面几何定义. 目前是公开的移植提议, 尚未完成移植或独立验证.",
     "summary_en": "An open fidelitylib issue proposes comparing dtq1997’s trisection criterion and four-part theorem with kermanx’s path-connected constructions for a common planar geometry interface. The proposal has yet to produce a port or independent verification."
+  },
+  {
+    "id": "jason-aelf",
+    "handle": "jason-aelf",
+    "period": "Dec 2026",
+    "roles": [
+      "restricted_theory",
+      "formalization"
+    ],
+    "links": [
+      {
+        "label_zh": "jason-aelf · 排除三重旋转对称",
+        "label_en": "jason-aelf · Threefold rotation obstruction",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/issues/2#issuecomment-8198340487"
+      },
+      {
+        "label_zh": "jason-aelf · 旋转限制的 Lean 源码",
+        "label_en": "jason-aelf · Rotation obstruction in Lean",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/issues/2#issuecomment-8198674734"
+      },
+      {
+        "label_zh": "jason-aelf · 切角拼块",
+        "label_en": "jason-aelf · Corner cuts",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/issues/2#issuecomment-8212028230"
+      },
+      {
+        "label_zh": "jason-aelf · 切角限制的 Lean 源码",
+        "label_en": "jason-aelf · Clipped corners in Lean",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/issues/2#issuecomment-8213638920"
+      },
+      {
+        "label_zh": "Ferudun 猜想 · 网格和全等的定义",
+        "label_en": "Ferudun’s conjecture · Grid and congruence definitions",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/blob/577514ce35403889b9ad0afa7cc3aa3b562f442f/lean/targets/proposition/Target.lean"
+      }
+    ],
+    "name_zh": "jason-aelf",
+    "name_en": "jason-aelf",
+    "short_zh": "jason-aelf",
+    "short_en": "jason-aelf",
+    "summary_zh": "在 Ferudun 的三角格问题中, jason-aelf 给出排除整体 $120^\\circ$ 旋转对称的论证, 并研究了从三角形切去角部得到的一类拼块. 讨论串附有使用 Codex (GPT-6) 完成的 Lean 源码. 一般猜想仍未解决.",
+    "summary_en": "For Ferudun’s triangular grid, jason-aelf rules out a partition invariant under a $120^\\circ$ rotation in a public draft and studies a family of tiles with corners removed. The discussion includes Lean code developed with Codex (GPT-6). The general conjecture remains open."
+  },
+  {
+    "id": "loning",
+    "handle": "loning",
+    "period": "Dec 2026",
+    "roles": [
+      "restricted_theory",
+      "formalization"
+    ],
+    "links": [
+      {
+        "label_zh": "loning · 投影多项式",
+        "label_en": "loning · Projection polynomials",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/issues/2#issuecomment-8129986502"
+      },
+      {
+        "label_zh": "loning · 排除镜面对称",
+        "label_en": "loning · Reflection obstruction",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/issues/2#issuecomment-8230097387"
+      },
+      {
+        "label_zh": "loning · 沿三轴作周期投影",
+        "label_en": "loning · Cyclic projections along three axes",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/issues/2#issuecomment-8239901515"
+      },
+      {
+        "label_zh": "loning · 四类奇偶着色",
+        "label_en": "loning · Four parity classes",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/issues/2#issuecomment-8240042173"
+      },
+      {
+        "label_zh": "Ferudun 猜想 · 网格和全等的定义",
+        "label_en": "Ferudun’s conjecture · Grid and congruence definitions",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/blob/577514ce35403889b9ad0afa7cc3aa3b562f442f/lean/targets/proposition/Target.lean"
+      }
+    ],
+    "name_zh": "loning",
+    "name_en": "loning",
+    "short_zh": "loning",
+    "short_en": "loning",
+    "summary_zh": "在 Ferudun 的三角格问题中, loning 形式化了共同坐标论证中的多项式步骤, 并提出关于镜面对称, 周期投影和奇偶着色的必要条件. 公开讨论标明使用 Codex (GPT-6). 镜面对称论证附有部分引理的 Lean 源码.",
+    "summary_en": "For Ferudun’s grid problem, loning formalized the polynomial step of the common coordinate argument and proposed tests using reflection symmetry, cyclic projections and parity. The posts disclose Codex (GPT-6) assistance. Lean code covers auxiliary lemmas of the reflection argument."
+  },
+  {
+    "id": "iandoxsee",
+    "handle": "iandoxsee",
+    "period": "Dec 2026",
+    "roles": [
+      "restricted_theory"
+    ],
+    "links": [
+      {
+        "label_zh": "Doxsee · 分类稿和外部假设",
+        "label_en": "Doxsee · Draft and external inputs",
+        "url": "https://github.com/iandoxsee/polygon-tilings/blob/7fb49113a25f3f356b93d11e5e931ceb48517925/scalene/argument.md"
+      },
+      {
+        "label_zh": "Doxsee · 十份证书的核验记录",
+        "label_en": "Doxsee · Replay log for ten certificates",
+        "url": "https://github.com/iandoxsee/polygon-tilings/blob/7fb49113a25f3f356b93d11e5e931ceb48517925/scalene/replay-log.txt"
+      },
+      {
+        "label_zh": "Doxsee · 前人工作与范围",
+        "label_en": "Doxsee · Prior work and scope",
+        "url": "https://github.com/iandoxsee/polygon-tilings/blob/7fb49113a25f3f356b93d11e5e931ceb48517925/LITERATURE.md#L67-L76"
+      }
+    ],
+    "name_zh": "Ian Doxsee",
+    "name_en": "Ian Doxsee",
+    "short_zh": "Ian Doxsee",
+    "short_en": "Ian Doxsee",
+    "summary_zh": "Doxsee 研究用全等不等边三角形铺满正三角形的份数, 给出十组计算证书和重放程序. 稿中另行说明了 135 份所需的外部结果. 作者披露使用了 AI 辅助.",
+    "summary_en": "Doxsee studies counts of congruent scalene triangles tiling an equilateral triangle. The draft includes ten computational certificates, a replay program and a separate account of the external result for 135. The author discloses AI assistance."
+  },
+  {
+    "id": "elvec1o",
+    "handle": "ElVec1o",
+    "period": "Oct–Dec 2026",
+    "roles": [
+      "restricted_theory",
+      "formalization"
+    ],
+    "links": [
+      {
+        "label_zh": "Bonfioli · 135 份的排除",
+        "label_en": "Bonfioli · Exclusion at 135",
+        "url": "https://github.com/ElVec1o/erdos634_primes_and_N200/blob/3680042ed966dd9b1ad052950b1e971fb2236e95/paper/erdos634_primes_and_N200_v1.tex#L1034-L1056"
+      },
+      {
+        "label_zh": "Bonfioli · 135 份的 Lean 源码",
+        "label_en": "Bonfioli · Lean source for 135",
+        "url": "https://github.com/ElVec1o/erdos634_primes_and_N200/blob/3680042ed966dd9b1ad052950b1e971fb2236e95/lean/Erdos634/Draft/N135Final.lean#L68-L73"
+      },
+      {
+        "label_zh": "历版存档",
+        "label_en": "Archived versions",
+        "url": "https://doi.org/10.5281/zenodo.23400433"
+      }
+    ],
+    "name_zh": "Vico Bonfioli",
+    "name_en": "Vico Bonfioli",
+    "short_zh": "Vico Bonfioli",
+    "short_en": "Vico Bonfioli",
+    "summary_zh": "Bonfioli 研究三角形分割成全等三角形的可能份数. 其中 135 份的排除有公开 Lean 源码, 被 Doxsee 的正三角形分类稿引用. 作者注明使用 Claude 辅助.",
+    "summary_en": "Bonfioli studies possible tile counts for dissections of triangles into congruent triangles. The published Lean source includes the exclusion at 135 cited in Doxsee’s study of the equilateral case. The author credits Claude assistance."
+  },
+  {
+    "id": "edsaperia",
+    "handle": "edsaperia",
+    "period": "Dec 2026",
+    "roles": [
+      "illustrated_report"
+    ],
+    "links": [
+      {
+        "label_zh": "Edward Saperia · 四等分图与打印计划",
+        "label_en": "Edward Saperia · Dissection image and 3D printing",
+        "url": "https://x.com/edsaperia/status/2138029252830494985"
+      },
+      {
+        "label_zh": "nama · cat-state 的连通构造",
+        "label_en": "nama · The connected example from cat-state",
+        "url": "https://x.com/aman_gif/status/2138361717465747576"
+      },
+      {
+        "label_zh": "Edward Saperia · 回复",
+        "label_en": "Edward Saperia · Reply",
+        "url": "https://x.com/edsaperia/status/2138369797339726150"
+      },
+      {
+        "label_zh": "Edward Saperia · 三维模型截图",
+        "label_en": "Edward Saperia · 3D model screenshot",
+        "url": "https://x.com/edsaperia/status/2138421852079055212"
+      }
+    ],
+    "name_zh": "Edward Saperia",
+    "name_en": "Edward Saperia",
+    "short_zh": "Edward Saperia",
+    "short_en": "Edward Saperia",
+    "summary_zh": "Saperia 展示了 dtq1997 的正五边形四等分图, 并称正在尝试 3D 打印. 他与 nama 讨论了连通拼块, 此后发布了一张三维模型截图. 尚未核实模型采用的坐标或打印成品.",
+    "summary_en": "Saperia shared dtq1997’s four-part pentagon diagram and reported working on a 3D print. He discussed connected pieces with nama and later posted a 3D model screenshot. The coordinates used in the model and a completed print have not been verified."
+  },
+  {
+    "id": "oreha-senpai",
+    "handle": "oreha_senpai",
+    "period": "Dec 2026",
+    "roles": [
+      "illustrated_report"
+    ],
+    "links": [
+      {
+        "label_zh": "@oreha_senpai · 正五边形四等分图示",
+        "label_en": "@oreha_senpai · Four-part pentagon illustration",
+        "url": "https://x.com/oreha_senpai/status/2138200875214704715"
+      },
+      {
+        "label_zh": "２時にはねる · 原图",
+        "label_en": "２時にはねる · Original image",
+        "url": "https://pbs.twimg.com/media/HaxqNxKaIAAgj_g.png?name=orig"
+      }
+    ],
+    "name_zh": "２時にはねる",
+    "name_en": "２時にはねる",
+    "short_zh": "２時にはねる",
+    "short_en": "２時にはねる",
+    "summary_zh": "发布了一张正五边形四等分的四色图, 中央区域的图案尤其密集. 原帖未附精确坐标和整份的运动数据. 这里只记录图示, 未计入已核构造.",
+    "summary_en": "Shared a four-color illustration of a pentagon dissection with a dense central pattern. The post supplies no exact coordinates or placements of the complete parts. The image is listed here as an illustration only."
   }
 ]

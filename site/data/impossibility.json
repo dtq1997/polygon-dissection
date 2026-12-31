@@ -1816,5 +1816,76 @@
     "restriction_en": "Each copy is obtained by translating the entire prototype.",
     "method_zh": "正方形可平分为平行条带. 反向推导排除其他正多边形.",
     "method_en": "Parallel strips work for the square. The converse rules out every other regular polygon."
+  },
+  {
+    "id": "imp-doxsee-scalene",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "iandoxsee",
+      "elvec1o"
+    ],
+    "date": "2026-12-27",
+    "predicate": {
+      "type": "asymptotic_only"
+    },
+    "scope": "restricted",
+    "sources": [
+      {
+        "label_zh": "Doxsee · 分类稿和外部假设",
+        "label_en": "Doxsee · Draft and external inputs",
+        "url": "https://github.com/iandoxsee/polygon-tilings/blob/7fb49113a25f3f356b93d11e5e931ceb48517925/scalene/argument.md"
+      },
+      {
+        "label_zh": "Doxsee · 十份证书的核验记录",
+        "label_en": "Doxsee · Replay log for ten certificates",
+        "url": "https://github.com/iandoxsee/polygon-tilings/blob/7fb49113a25f3f356b93d11e5e931ceb48517925/scalene/replay-log.txt"
+      },
+      {
+        "label_zh": "Doxsee · 前人工作与范围",
+        "label_en": "Doxsee · Prior work and scope",
+        "url": "https://github.com/iandoxsee/polygon-tilings/blob/7fb49113a25f3f356b93d11e5e931ceb48517925/LITERATURE.md#L67-L76"
+      },
+      {
+        "label_zh": "Bonfioli · 135 份的排除",
+        "label_en": "Bonfioli · Exclusion at 135",
+        "url": "https://github.com/ElVec1o/erdos634_primes_and_N200/blob/3680042ed966dd9b1ad052950b1e971fb2236e95/paper/erdos634_primes_and_N200_v1.tex#L1034-L1056"
+      },
+      {
+        "label_zh": "Bonfioli · 135 份的 Lean 源码",
+        "label_en": "Bonfioli · Lean source for 135",
+        "url": "https://github.com/ElVec1o/erdos634_primes_and_N200/blob/3680042ed966dd9b1ad052950b1e971fb2236e95/lean/Erdos634/Draft/N135Final.lean#L68-L73"
+      },
+      {
+        "label_zh": "Beeson · 分类与整除条件",
+        "label_en": "Beeson · Classification and divisibility",
+        "url": "https://arxiv.org/abs/1812.07014v4"
+      }
+    ],
+    "credit_roles": {
+      "iandoxsee": {
+        "role_zh": "不等边三角形分类稿",
+        "role_en": "Scalene classification draft"
+      },
+      "elvec1o": {
+        "role_zh": "外部结果, 排除 135 份",
+        "role_en": "External exclusion at 135"
+      }
+    },
+    "title_zh": "正三角形能分成多少个全等的不等边三角形?",
+    "title_en": "How many congruent scalene triangles can tile an equilateral triangle?",
+    "scope_zh": "$n=3$, $1\\leqslant k\\leqslant134$. 引用外部结果后至 $159$ 份.",
+    "scope_en": "$n=3$, $1\\leqslant k\\leqslant134$. An external result extends the range to $159$.",
+    "statement_zh": "Doxsee 的证明稿主张, 在 $1\\leqslant k\\leqslant134$ 内, 恰好 $k=2m^2$ 或 $k=6m^2$ 时可分, 其中 $m$ 为正整数. 所用拼块的三个角只能是 $30^\\circ$, $60^\\circ$ 和 $90^\\circ$. 再引用 Bonfioli 对 135 份的排除, 同一分类可延至 159 份, 新增可行份数为 $150$.",
+    "statement_en": "Doxsee’s draft gives precisely $k=2m^2$ or $k=6m^2$ for $1\\leqslant k\\leqslant134$, with $m$ a positive integer. The tiles must have angles $30^\\circ$, $60^\\circ$ and $90^\\circ$. Invoking Bonfioli’s exclusion at 135 extends the proposed classification through 159, adding $150$ to the list of feasible counts.",
+    "restriction_zh": "每份必须是三边互不相等的单个三角形. 允许反射, 顶点也可以落在另一份的边中间. 这些排除不适用于任意多边形拼块.",
+    "restriction_en": "Each part must be a single triangle with three distinct side lengths. Reflections and vertices in the interiors of other edges are allowed. The exclusions do not apply to general polygonal parts.",
+    "brief_zh": "不等边三角形拼块的有限范围分类稿, 允许翻面.",
+    "brief_en": "A proposed classification over a finite range for scalene tiles, allowing reflections.",
+    "method_zh": "先分成 $m^2$ 个正三角形, 再把每个沿一条高或全部中线分开, 可得两族构造. 排除其余形状时, 稿件借助 Beeson 整理的 Laczkovich 分类和 Harries 整除条件, 对十组非直角候选逐组给出证书.",
+    "method_en": "Divide the board into $m^2$ equilateral triangles, then cut each by one altitude or all three medians. For the converse, the draft uses Laczkovich’s classification and Harries’s divisibility condition as presented by Beeson. Ten non-right candidates have separate certificates.",
+    "formalization_note_zh": "本站核对了十份证书的记录数及 135 份的外部定理陈述, 未重放全部几何检验或重编 Lean. 135 份不在这十份证书之内. 据 Doxsee 所引记录, D. Paliy 曾更早宣布 135 份的排除.",
+    "formalization_note_en": "The atlas checked the record counts of the ten files and the external theorem statement for 135. It did not replay the geometric checks or rebuild Lean. The ten certificates do not cover 135. Doxsee credits D. Paliy with an earlier announcement of that exclusion."
   }
 ]
