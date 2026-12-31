@@ -1044,8 +1044,8 @@
       "k": 6,
       "status_en": "Open $k = 6$ case for the regular heptagon",
       "status_zh": "正七边形六等分未决情形",
-      "progress_en": "Several concentric angles excluded; diameter shortening and mixed orientations required (yingqi-z20, public draft). Libra argues that the order of a finite relative rotation group must be divisible by 7. Qianli Zeng further asks whether, for placements in symmetry directions of the parent polygon paired across a common mirror axis, the origin can be shifted along that axis so that all translation parameters lie in the seventh cyclotomic field. A manuscript by nwsteg extends the period restriction to general counts. For a specified set of six motions, exact coverage requires negative weights. Within the stated one-parameter family, the infimum of the uncovered fraction is $\\Theta(1/M)$ for at most $M$ convex polygons per part. These packings only approach full coverage. The newer result allows the motions to depend on the accuracy. One list then works for near packings and exact signed covers of both the heptagon and the tetradecagon. A dissection with common period $7^e$ for a positive integer $e$ must have three placements of each orientation.",
-      "progress_zh": "已排除一批共心角度, 需缩短直径并混用定向 (yingqi-z20, 公开稿). Libra 给出有限相对旋转群的阶须被 7 整除的论证. Qianli Zeng 进一步询问, 在母图对称方向且关于同一镜轴配对时, 能否沿镜轴移动原点, 使平移参数都落在七次圆分域中. nwsteg 的公开稿将周期限制推广到一般份数. 对文中指定的六个运动, 精确覆盖必须用到负权. 在文中给定的单参数运动族内, 若每份至多用 $M$ 个凸多边形, 未覆盖面积占比的下确界为 $\\Theta(1/M)$. 这只给出了趋近满覆盖的摆法. 另有一组可随精度选择的运动, 同时适用于正七边形和正十四边形的近似摆放及带权精确覆盖. 若六等分有共同周期 $7^e$ 且 $e$ 为正整数, 则两种定向必须各有三份.",
+      "progress_en": "Several concentric angles excluded; diameter shortening and mixed orientations required (yingqi-z20, public draft). Libra argues that the order of a finite relative rotation group must be divisible by 7. Qianli Zeng further asks whether, for placements in symmetry directions of the parent polygon paired across a common mirror axis, the origin can be shifted along that axis so that all translation parameters lie in the seventh cyclotomic field. A manuscript by nwsteg extends the period restriction to general counts. For a specified set of six motions, exact coverage requires negative weights. Within the stated one-parameter family, the infimum of the uncovered fraction is $\\Theta(1/M)$ for at most $M$ convex polygons per part. These packings only approach full coverage. The newer result allows the motions to depend on the accuracy. One list then works for near packings and exact signed covers of both the heptagon and the tetradecagon. For a common period $7^e$ with $e$ a positive integer, the general orientation theorem of nwsteg gives three placements of each orientation. Libra obtained this split earlier for six parts and derived pairing by a single reflection when the rotation subgroup has order a positive power of seven.",
+      "progress_zh": "已排除一批共心角度, 需缩短直径并混用定向 (yingqi-z20, 公开稿). Libra 给出有限相对旋转群的阶须被 7 整除的论证. Qianli Zeng 进一步询问, 在母图对称方向且关于同一镜轴配对时, 能否沿镜轴移动原点, 使平移参数都落在七次圆分域中. nwsteg 的公开稿将周期限制推广到一般份数. 对文中指定的六个运动, 精确覆盖必须用到负权. 在文中给定的单参数运动族内, 若每份至多用 $M$ 个凸多边形, 未覆盖面积占比的下确界为 $\\Theta(1/M)$. 这只给出了趋近满覆盖的摆法. 另有一组可随精度选择的运动, 同时适用于正七边形和正十四边形的近似摆放及带权精确覆盖. 对共同周期为 $7^e$ 的六等分, $e$ 为正整数, nwsteg 的一般定向定理给出两种定向各三份. Libra 的六等分研究稿更早得到了这一限制, 并在旋转子群的阶为 $7$ 的正整数次幂时推出三对共用同一条反射轴.",
       "missing_en": "General non-concentric angles and translations.",
       "missing_zh": "一般非共心转角与平移.",
       "sources": [
@@ -1053,6 +1053,11 @@
           "label_en": "yingqi-z20 (pent6/)",
           "label_zh": "yingqi-z20 (pent6/)",
           "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/pent6/README.md"
+        },
+        {
+          "label_zh": "Libra · 六份的定向与镜像配对",
+          "label_en": "Libra · Orientations and reflection pairs for six parts",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/pent6/%E7%B4%A0%E6%95%B0%E5%B9%82%E6%97%8B%E8%BD%AC%E7%BE%A4.md#L5-L10"
         },
         {
           "label_en": "Libra · Open problems",
