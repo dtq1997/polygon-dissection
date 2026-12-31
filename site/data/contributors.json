@@ -769,8 +769,8 @@
     "roles": [
       "construction"
     ],
-    "summary_en": "cat-state prompted and guided Antigravity in constructing a dissection of the regular pentagon into four path-connected congruent parts, reducing the number of interior components per part from 1,417 to 583 and then to 151. The new version adds a Lean proof of path connectivity to dtq1997's geometric verification framework. The source published the path-connectivity theorem on December 30. This site did not independently rebuild the Lean proof.",
-    "summary_zh": "Antigravity 在 cat-state 的提示和指导下构造了正五边形的道路连通四等分, 将每份的内部分支从 1,417 个减至 583 个, 再减至 151 个. 新版在 dtq1997 的几何验证框架上增加了道路连通性的 Lean 证明. 该 Lean 定理于 12 月 30 日公开. 本站未独立重编该证明.",
+    "summary_en": "cat-state prompted and guided Antigravity in constructing a dissection of the regular pentagon into four path-connected congruent parts, reducing the number of interior components per part from 1,417 to 583, to 151 and then to 84. The new version adds a Lean proof of path connectivity to dtq1997's geometric verification framework. The source published the path-connectivity theorem on December 30. This site did not independently rebuild the Lean proof.",
+    "summary_zh": "Antigravity 在 cat-state 的提示和指导下构造了正五边形的道路连通四等分, 将每份的内部分支从 1,417 个减至 583 个, 再减至 151 个, 最新构造为 84 个. 新版在 dtq1997 的几何验证框架上增加了道路连通性的 Lean 证明. 该 Lean 定理于 12 月 30 日公开. 本站未独立重编该证明.",
     "links": [
       {
         "label_en": "cat-state · Construction and restricted cases",
@@ -791,6 +791,21 @@
         "label_en": "Path-connectivity theorem",
         "label_zh": "道路连通总定理",
         "url": "https://github.com/cat-state/pent/blob/f8750a7fda3d893015de52394ef8a574912f3117e2dbf01099f5b6f7f8f003c2/lean/Pentagon.lean"
+      },
+      {
+        "label_zh": "cat-state · 217 个凸多边形的坐标",
+        "label_en": "cat-state · Coordinates of the 217 convex polygons",
+        "url": "https://github.com/cat-state/pent/blob/1964d6cdde5c1cdbe53f692ec7185d12332315b2d4f0311ec466863cb5c0c5c0/lean/prototype_beta0_1.txt"
+      },
+      {
+        "label_zh": "cat-state · 道路连通四等分",
+        "label_en": "cat-state · Path-connected dissection",
+        "url": "https://github.com/cat-state/pent/blob/1964d6cdde5c1cdbe53f692ec7185d12332315b2d4f0311ec466863cb5c0c5c0/lean/Pentagon.lean#L447"
+      },
+      {
+        "label_zh": "Antigravity 和 cat-state 的署名说明",
+        "label_en": "Antigravity and cat-state · Credits",
+        "url": "https://github.com/cat-state/pent/blob/1964d6cdde5c1cdbe53f692ec7185d12332315b2d4f0311ec466863cb5c0c5c0/README.md#credits"
       }
     ],
     "short_en": "cat-state",
@@ -1406,10 +1421,11 @@
     "handle": "nwsteg",
     "period": "Dec 2026",
     "roles": [
-      "construction"
+      "construction",
+      "restricted_theory"
     ],
-    "summary_zh": "受 Cinna Davis 的动画启发, 独立生成了正七边形 42 等分的坐标, 并制作了动画. 还补充了仓库画廊的图例, 修正了四份特殊格式数据的核验入口.",
-    "summary_en": "Inspired by Cinna Davis’s animation, independently generated coordinates and an animation for a regular heptagon in 42 congruent parts. Also added the example to the repository gallery and routed four special data files to their dedicated checkers.",
+    "summary_zh": "受 Cinna Davis 的动画启发, 独立生成了正七边形 42 等分的坐标, 并制作了动画. 还补充了仓库画廊的图例, 修正了四份特殊格式数据的核验入口. 另有相对转角的周期限制和全等拼块逼近满覆盖的研究稿, 附 Lean 源码.",
+    "summary_en": "Inspired by Cinna Davis’s animation, independently generated coordinates and an animation for a regular heptagon in 42 congruent parts. Also added the example to the repository gallery and routed four special data files to their dedicated checkers. A subsequent manuscript with Lean sources studies common rotation periods and packings that approach full coverage.",
     "links": [
       {
         "label_zh": "nwsteg 的构造说明",
@@ -1435,6 +1451,26 @@
         "label_zh": "核验程序修正",
         "label_en": "Gallery checker fix",
         "url": "https://github.com/dtq1997/polygon-dissection/commit/fe1ce7391c9a86f60004c4bafb3e27696c44b395"
+      },
+      {
+        "label_zh": "nwsteg · 稿件和方法来源",
+        "label_en": "nwsteg · Manuscripts and credits",
+        "url": "https://github.com/nwsteg/ngon-dissections/pull/1"
+      },
+      {
+        "label_zh": "nwsteg · 转角的共同周期",
+        "label_en": "nwsteg · Common rotation periods",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/ee80114ecc8556485b189039de9c019ba297bdc3/six/orders.md"
+      },
+      {
+        "label_zh": "nwsteg · 正七边形六份摆放的空隙估计",
+        "label_en": "nwsteg · Six-copy packing bounds for the heptagon",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/ee80114ecc8556485b189039de9c019ba297bdc3/six/stripes.md"
+      },
+      {
+        "label_zh": "nwsteg · 素数和两倍素数边形的逼近",
+        "label_en": "nwsteg · Packings for primes and twice primes",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/ee80114ecc8556485b189039de9c019ba297bdc3/six/many.md"
       }
     ]
   }

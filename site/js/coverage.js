@@ -239,6 +239,13 @@ export function evalPredicate(pred, n, k) {
       return true;
     case "even_angles":
       return n >= 5 && n % 2 === 1 && k >= 6 && k % 2 === 0;
+    case "coprime_rotation_period": {
+      // Show the restriction only where it excludes a coprime period.
+      if (n < 5 || k < 3 || k >= n) return false;
+      let odd = n;
+      while (odd % 2 === 0) odd /= 2;
+      return k < totient(n) + (odd > 1 ? 1 : 0);
+    }
     case "reflection_pair_five":
       return k === 5 && n >= 11 && gcd(n, 30) === 1 &&
         2 * totient(n) - n >= (n % 7 === 0 ? 11 : 9);

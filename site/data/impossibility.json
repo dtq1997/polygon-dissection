@@ -673,6 +673,66 @@
     "formalization_note_zh": "原几何命题已完整通过 Lean 4 检验, 仅使用标准公理."
   },
   {
+    "id": "imp-nwsteg-period",
+    "scope": "restricted",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "nwsteg"
+    ],
+    "date": "2026-12-31",
+    "predicate": {
+      "type": "coprime_rotation_period"
+    },
+    "sources": [
+      {
+        "label_zh": "nwsteg · 转角的共同周期",
+        "label_en": "nwsteg · Common rotation periods",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/ee80114ecc8556485b189039de9c019ba297bdc3/six/orders.md"
+      },
+      {
+        "label_zh": "nwsteg · 欧拉函数下界的 Lean 陈述和证明",
+        "label_en": "nwsteg · Totient bound in Lean",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/ee80114ecc8556485b189039de9c019ba297bdc3/six/lean/Obstruction.lean#L20"
+      },
+      {
+        "label_zh": "共同周期的定义",
+        "label_en": "Definition of a common period",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/ee80114ecc8556485b189039de9c019ba297bdc3/six/lean/Normalize.lean#L22"
+      },
+      {
+        "label_zh": "Libra · 正七边形六份的早期限制",
+        "label_en": "Libra · Earlier six-copy heptagon restriction",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/tree/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/heptagon6"
+      },
+      {
+        "label_zh": "dtq1997/polygon-dissection · 几何定义和端点论证",
+        "label_en": "dtq1997/polygon-dissection · Geometry and endpoint arguments",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/7f0f42cca576c917f46c061e6981f21f323a70de/RegThree"
+      },
+      {
+        "label_zh": "nwsteg · 稿件和方法来源",
+        "label_en": "nwsteg · Manuscripts and credits",
+        "url": "https://github.com/nwsteg/ngon-dissections/pull/1"
+      }
+    ],
+    "title_zh": "相对转角的共同周期与份数下界",
+    "title_en": "Common rotation periods and a lower bound on the number of parts",
+    "scope_zh": "$n\\geqslant5$, $k\\geqslant3$, 共同周期 $q$ 与 $n$ 互素",
+    "scope_en": "$n\\geqslant5$, $k\\geqslant3$, common period $q$ coprime to $n$",
+    "brief_zh": "当共同周期与边数互素时, 至少要分成 $\\varphi(n)$ 份. 若 $n$ 有大于 1 的奇因子, 还要再加一份.",
+    "brief_en": "A common period coprime to $n$ requires at least $\\varphi(n)$ parts, or at least $\\varphi(n)+1$ if $n$ has an odd factor greater than one.",
+    "statement_zh": "设正 $n$ 边形分成 $k$ 个全等部分, $n\\geqslant5$, $k\\geqslant3$. 如果每两份同向放置之间的相对转角都是 $2\\pi/q$ 的整数倍, 就称正整数 $q$ 为共同周期. 若 $\\gcd(n,q)=1$, 则 $k\\geqslant\\varphi(n)$. 当 $n$ 有大于 1 的奇因子时, 还有 $k\\geqslant\\varphi(n)+1$. 因此当 $n$ 是素数且 $3\\leqslant k < n$ 时, 每一个共同周期都被 $n$ 整除.",
+    "statement_en": "Let a regular $n$-gon be dissected into $k$ congruent parts, with $n\\geqslant5$ and $k\\geqslant3$. A positive integer $q$ is a common period if every relative rotation between placements of like orientation is a multiple of $2\\pi/q$. If $\\gcd(n,q)=1$, then $k\\geqslant\\varphi(n)$. If $n$ also has an odd factor greater than one, then $k\\geqslant\\varphi(n)+1$. Thus for prime $n$ and $3\\leqslant k < n$, every common period is divisible by $n$.",
+    "restriction_zh": "允许反射和不连通的拼块. 转角未必有共同周期. 这一条件不能排除正七边形六等分.",
+    "restriction_en": "Reflections and disconnected parts are allowed. A common period need not exist. This test leaves the six-part heptagon problem open.",
+    "method_zh": "nwsteg 从 dtq1997/polygon-dissection 中的分割定义和端点论证出发, 比较各方向的边界计数, 用矩阵的秩限制份数. 正七边形六份的周期限制此前由 Libra 给出.",
+    "method_en": "Starting from the dissection definition and endpoint arguments in dtq1997/polygon-dissection, nwsteg compares boundary counts in different directions and uses matrix rank to bound the number of parts. Libra previously gave the period restriction for the six-part heptagon.",
+    "formalization_note_zh": "公开稿附 Lean 源码, 主定理直接以分割为前提. 本站核对了陈述, 尚未独立重编和核查公理.",
+    "formalization_note_en": "The manuscript includes Lean sources. The main statement takes an actual dissection as input. We checked the statement. An independent build and axiom check are pending."
+  },
+  {
     "track": "ai_ladder",
     "level": "Lv.1",
     "covers_full_statement": false,

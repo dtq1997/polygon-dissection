@@ -4166,6 +4166,85 @@
     }
   },
   {
+    "id": "pentagon-4-cat-state-84",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "cat-state"
+    ],
+    "contribution_type": "construction",
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "label_zh": "cat-state · 217 个凸多边形的坐标",
+        "label_en": "cat-state · Coordinates of the 217 convex polygons",
+        "url": "https://github.com/cat-state/pent/blob/1964d6cdde5c1cdbe53f692ec7185d12332315b2d4f0311ec466863cb5c0c5c0/lean/prototype_beta0_1.txt"
+      },
+      {
+        "label_zh": "cat-state · 道路连通四等分",
+        "label_en": "cat-state · Path-connected dissection",
+        "url": "https://github.com/cat-state/pent/blob/1964d6cdde5c1cdbe53f692ec7185d12332315b2d4f0311ec466863cb5c0c5c0/lean/Pentagon.lean#L447"
+      },
+      {
+        "label_zh": "Lean 中的顶点坐标",
+        "label_en": "Vertex coordinates in Lean",
+        "url": "https://github.com/cat-state/pent/blob/1964d6cdde5c1cdbe53f692ec7185d12332315b2d4f0311ec466863cb5c0c5c0/lean/Pentagon/Data.lean#L30"
+      },
+      {
+        "label_zh": "Antigravity 和 cat-state 的署名说明",
+        "label_en": "Antigravity and cat-state · Credits",
+        "url": "https://github.com/cat-state/pent/blob/1964d6cdde5c1cdbe53f692ec7185d12332315b2d4f0311ec466863cb5c0c5c0/README.md#credits"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      }
+    ],
+    "title_en": "Regular pentagon in four parts · 84 interior components per part",
+    "title_zh": "正五边形四等分 · 每份 84 个内部分支",
+    "principle_en": "Each part consists of 217 convex polygons and is path-connected with its boundary included. Its interior has 84 components. The closure of each component has no holes. Together they meet at vertices and enclose 19 bounded components of the complement of the closed part.",
+    "principle_zh": "每份由 217 个凸多边形组成, 计入边界后道路连通. 内部有 84 个连通分支. 各个分支的闭包都没有洞, 但它们在一些顶点相接, 使整份闭拼块的补集有 19 个有界连通分支.",
+    "license_note_en": "Redrawn from public exact data. Source credit: Antigravity, prompted and guided by cat-state.",
+    "license_note_zh": "据公开精确数据重绘. 坐标来源署名为 Antigravity (由 cat-state 提示并指导).",
+    "topology": {
+      "raw_cells": 217,
+      "merged_polygons": 217,
+      "closed_components": 1,
+      "edge_components": 84,
+      "total_vertices": 814,
+      "vertices": 814,
+      "connected": true,
+      "path_connected": true,
+      "simply_connected": false,
+      "orientation_preserving": false,
+      "boundary_corners": 402,
+      "corner_locations": 305,
+      "holes": 19
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-cat-state-84.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_zh": "精确坐标",
+      "badge_en": "Exact coordinates",
+      "details_zh": "逐项核对了 Lean 源码中的 814 个顶点记录. 四份的内部有向边相消, 只余正五边形外边界. 由欧拉公式和直接数补集分支均得 19 个洞. 作者另附道路连通性的 Lean 证明, 本站未独立重编.",
+      "details_en": "All 814 vertex entries agree with the Lean data. The directed edges cancel except on the pentagon boundary. Euler’s formula and a direct count of complementary components both give 19 holes. The accompanying Lean proof of path connectivity has not been independently rebuilt here."
+    },
+    "credit_roles": {
+      "cat-state": {
+        "role_en": "Construction",
+        "role_zh": "构造",
+        "name_en": "Antigravity, prompted and guided by cat-state",
+        "name_zh": "Antigravity (由 cat-state 提示并指导)"
+      }
+    }
+  },
+  {
     "id": "pentagon-4-davis-327",
     "n": 5,
     "k": 4,
