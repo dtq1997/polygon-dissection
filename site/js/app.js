@@ -2292,12 +2292,13 @@ async function renderConstructionDetail() {
       ${renderMinimalMotionBar()}`;
   } else if (isStaticMedia) {
     const fullHref = c.viewer.original_url || c.viewer.file;
+    const imageLabel = /\.svg(?:[?#]|$)/i.test(fullHref) ? "common.openOriginalSvg" : "common.openFullImage";
     stageHtml = `
       <div class="viewer-stage-box">
         <img src="${escapeHtml(c.viewer.file)}" alt="${escapeHtml(pick(c, "title", state.lang))}">
       </div>
       <div class="viewer-bar" style="flex-direction:row;justify-content:flex-end">
-        <a class="link-pill" href="${escapeHtml(fullHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t("common.openOriginalSvg"))} ↗</a>
+        <a class="link-pill" href="${escapeHtml(fullHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t(imageLabel))} ↗</a>
       </div>`;
   } else {
     stageHtml = `

@@ -550,6 +550,16 @@
         "label_en": "Coordinates (14, 21)",
         "label_zh": "精确坐标 (14, 21)",
         "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/14-21/two.json"
+      },
+      {
+        "label_zh": "Analysis 画廊",
+        "label_en": "Analysis gallery",
+        "url": "https://analysis196884.github.io/polygon-dissections-and-beyond/"
+      },
+      {
+        "label_zh": "Analysis 研究笔记",
+        "label_en": "Analysis’s notes",
+        "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.pdf"
       }
     ],
     "parametric_generator": null,

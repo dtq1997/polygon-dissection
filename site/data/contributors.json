@@ -504,9 +504,29 @@
       "independent_discovery",
       "generalization"
     ],
-    "summary_en": "In Chaoli #12478 post #9 (Dec 26–27, 2026), shared two 16-part constructions of the regular dodecagon and constructed two-piece triangle-and-hexagon dissections of regular $2b$-gons into $3b$ parts for every odd $b \\geqslant 3$, illustrated by $(10, 15)$ and $(14, 21)$ and complementing 4454aa's $(4m, 6m)$ family to cover all $(2m, 3m)$. In post #18 (Dec 28, 2026), presented six single-tile equilateral-polygon glide-reflection dissections of $(n, 3n)$: an equilateral 7-gon for $(5, 15)$, an equilateral 9-gon for $(7, 21)$, an equilateral 11-gon for the even case $(8, 24)$, and three distinct equilateral prototiles of 7, 9, and 13 sides for $(9, 27)$, with a general unified writeup under preparation.",
-    "summary_zh": "2026 年 12 月 26 至 27 日在超理论坛 #12478 第 9 楼分享了两种正十二边形 16 等分方案, 并对所有奇数 $b \\geqslant 3$ 构造了正 $2b$ 边形的 $3b$ 等分, 每份仅由 1 个三角形与 1 个六边形组成, 以 $(10, 15)$ 与 $(14, 21)$ 为例, 与 4454aa 的 $(4m, 6m)$ 族合并覆盖全部 $(2m, 3m)$. 12 月 28 日又在第 18 楼给出了六组单块等边多边形的 $(n, 3n)$ 滑移反射构造, 包括 $(5, 15)$ 的等边七边形, $(7, 21)$ 的等边九边形, 偶数边情形 $(8, 24)$ 的等边十一边形, 以及 $(9, 27)$ 的等边七边形, 等边九边形与等边十三边形三种方案, 对应的一般性统一构造仍在整理中.",
+    "summary_en": "In Chaoli #12478 post #9 (Dec 26–27, 2026), shared two 16-part constructions of the regular dodecagon and constructed two-piece triangle-and-hexagon dissections of regular $2b$-gons into $3b$ parts for every odd $b \\geqslant 3$, illustrated by $(10, 15)$ and $(14, 21)$ and complementing 4454aa's $(4m, 6m)$ family to cover all $(2m, 3m)$. In post #18 (Dec 28, 2026), presented six single-tile equilateral-polygon glide-reflection dissections of $(n, 3n)$: an equilateral 7-gon for $(5, 15)$, an equilateral 9-gon for $(7, 21)$, an equilateral 11-gon for the even case $(8, 24)$, and three distinct equilateral prototiles of 7, 9, and 13 sides for $(9, 27)$. Post 24 links to an interactive gallery and AI-assisted notes on local exchanges between dissections with fixed placements, inspired by kermanx’s observations.",
+    "summary_zh": "2026 年 12 月 26 至 27 日在超理论坛 #12478 第 9 楼分享了两种正十二边形 16 等分方案, 并对所有奇数 $b \\geqslant 3$ 构造了正 $2b$ 边形的 $3b$ 等分, 每份仅由 1 个三角形与 1 个六边形组成, 以 $(10, 15)$ 与 $(14, 21)$ 为例, 与 4454aa 的 $(4m, 6m)$ 族合并覆盖全部 $(2m, 3m)$. 12 月 28 日又在第 18 楼给出了六组单块等边多边形的 $(n, 3n)$ 滑移反射构造, 包括 $(5, 15)$ 的等边七边形, $(7, 21)$ 的等边九边形, 偶数边情形 $(8, 24)$ 的等边十一边形, 以及 $(9, 27)$ 的等边七边形, 等边九边形与等边十三边形三种方案. 第 24 楼公布了交互画廊和 AI 辅助的研究笔记, 讨论固定各份的摆放方式后, 不同分割能否通过局部交换互相转化. 局部交换的思路受 kermanx 启发.",
     "links": [
+      {
+        "label_zh": "Analysis 画廊",
+        "label_en": "Analysis gallery",
+        "url": "https://analysis196884.github.io/polygon-dissections-and-beyond/"
+      },
+      {
+        "label_zh": "Analysis 研究笔记",
+        "label_en": "Analysis’s notes",
+        "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.pdf"
+      },
+      {
+        "label_zh": "超理第 24 楼",
+        "label_en": "Chaoli, post 24",
+        "url": "https://chaoli.club/index.php/12478/p2"
+      },
+      {
+        "label_zh": "项目与致谢",
+        "label_en": "Project and credits",
+        "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond"
+      },
       {
         "label_en": "Chaoli #12478 post #9",
         "label_zh": "超理论坛 #12478 第 9 楼",
@@ -775,8 +795,8 @@
     "roles": [
       "construction"
     ],
-    "summary_en": "Cinna Davis proposed simplifying dtq1997's four-part pentagon dissection and comparing visual complexity. OpenAI Codex searched for constructions, checked coordinates and developed the arguments. Their joint work includes a $168$-segment construction, a draft general lower bound of $19$ segments, connectivity results, a continuous family with a $72^\\circ$ turn, alternative centers for $144^\\circ$ turns, and lower bounds with fixed windows. Their unreviewed public draft, with no Lean proof, argues that each tile has disconnected interior for arbitrary motions, without ruling out path-connected closed tiles.",
-    "summary_zh": "Cinna Davis 提议简化 dtq1997 的正五边形四等分并比较图形的视觉复杂度. OpenAI Codex 搜索构造, 核验坐标并给出论证. 联合成果包括 $168$ 条内部线段的构造, 一般下界 $19$ 条的待核证明稿, 连通性结果, 旋转 $72^\\circ$ 的连续构造族, 旋转 $144^\\circ$ 的其他中心以及固定窗口下的复杂度下界. 他们的公开稿主张, 无论采用哪些运动, 每份的内部都不连通. 该稿待核, 尚无 Lean 证明. 这不排除道路连通的闭拼块.",
+    "summary_en": "Cinna Davis proposed simplifying dtq1997's four-part pentagon dissection and comparing visual complexity. OpenAI Codex searched for constructions, checked coordinates and developed the arguments. Their joint work includes a $168$-segment construction, a draft general lower bound of $19$ segments, connectivity results, a continuous family with a $72^\\circ$ turn, alternative centers for $144^\\circ$ turns, and lower bounds with fixed windows. Their unreviewed public draft, with no Lean proof, argues that each tile has disconnected interior for arbitrary motions, without ruling out path-connected closed tiles. Cinna Davis also posted an animation of a heptagon in 42 parts, crediting Astra.",
+    "summary_zh": "Cinna Davis 提议简化 dtq1997 的正五边形四等分并比较图形的视觉复杂度. OpenAI Codex 搜索构造, 核验坐标并给出论证. 联合成果包括 $168$ 条内部线段的构造, 一般下界 $19$ 条的待核证明稿, 连通性结果, 旋转 $72^\\circ$ 的连续构造族, 旋转 $144^\\circ$ 的其他中心以及固定窗口下的复杂度下界. 他们的公开稿主张, 无论采用哪些运动, 每份的内部都不连通. 该稿待核, 尚无 Lean 证明. 这不排除道路连通的闭拼块. Cinna Davis 另发布了正七边形 42 等分的动画, 并致谢 Astra.",
     "links": [
       {
         "label_en": "Cinna Davis",
@@ -852,6 +872,21 @@
         "label_en": "OpenAI Codex and Cinna Davis · 19 cuts with a common mirror",
         "label_zh": "OpenAI Codex 与 Cinna Davis · 同一镜轴下 19 条",
         "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/9411a9ea1114d392654f5eb730e8beda14c59b9a/Nineteen.md"
+      },
+      {
+        "label_zh": "Cinna Davis 的动画",
+        "label_en": "Cinna Davis’s animation",
+        "url": "https://x.com/1337isnot1337/status/2138311656354529551"
+      },
+      {
+        "label_zh": "动画制作说明",
+        "label_en": "Animation credits",
+        "url": "https://x.com/1337isnot1337/status/2138311660918215153"
+      },
+      {
+        "label_zh": "Cinna Davis 的收缩动画",
+        "label_en": "Contraction animation by Cinna Davis",
+        "url": "https://x.com/1337isnot1337/status/2138395666435190946"
       }
     ],
     "short_en": "OpenAI Codex and Cinna Davis",
@@ -1309,5 +1344,73 @@
     ],
     "short_en": "Lattice Defect & Claude Opus 5.6",
     "short_zh": "Lattice Defect 与 Claude Opus 5.6"
+  },
+  {
+    "id": "sadharabbit-beep",
+    "name_zh": "sadharabbit-beep",
+    "name_en": "sadharabbit-beep",
+    "short_zh": "sadharabbit-beep",
+    "short_en": "sadharabbit-beep",
+    "handle": "sadharabbit-beep",
+    "period": "Dec 2026",
+    "roles": [
+      "construction",
+      "generalization"
+    ],
+    "summary_zh": "在 OpenAI Codex 协助下, 给出三组正五边形四等分的精确坐标. 保持旋转角和镜轴不变, 将旋转中心沿同一射线向外移. 另有一份可行中心的分类稿, 尚待独立复核.",
+    "summary_en": "With assistance from OpenAI Codex, gave three exact four-part dissections of a regular pentagon, moving the pivot out along one ray while keeping the rotation angle and mirror axis fixed. The proposed classification of pivots awaits independent review.",
+    "links": [
+      {
+        "label_zh": "三个外移构造",
+        "label_en": "Three outward pivots",
+        "url": "https://github.com/sadharabbit-beep/polygon-dissection-notes/blob/340842706bece88a9a11cf295d2634496182cf8e/examples/README.md"
+      },
+      {
+        "label_zh": "旋转中心分类稿",
+        "label_en": "Classification draft",
+        "url": "https://github.com/sadharabbit-beep/polygon-dissection-notes/blob/340842706bece88a9a11cf295d2634496182cf8e/classification/Pentagon-classification.md"
+      },
+      {
+        "label_zh": "作者投稿 #7",
+        "label_en": "Submission #7",
+        "url": "https://github.com/dtq1997/polygon-dissection/issues/7"
+      },
+      {
+        "label_zh": "研究说明",
+        "label_en": "Overview",
+        "url": "https://github.com/sadharabbit-beep/polygon-dissection-notes/blob/340842706bece88a9a11cf295d2634496182cf8e/notes/Overview.zh-TW.md"
+      }
+    ]
+  },
+  {
+    "id": "nwsteg",
+    "name_zh": "nwsteg",
+    "name_en": "nwsteg",
+    "short_zh": "nwsteg",
+    "short_en": "nwsteg",
+    "handle": "nwsteg",
+    "period": "Dec 2026",
+    "roles": [
+      "construction"
+    ],
+    "summary_zh": "受 Cinna Davis 的动画启发, 独立生成了正七边形 42 等分的坐标, 并制作了动画.",
+    "summary_en": "Inspired by Cinna Davis’s animation, independently generated coordinates and an animation for a regular heptagon in 42 congruent parts.",
+    "links": [
+      {
+        "label_zh": "nwsteg 的构造说明",
+        "label_en": "Construction by nwsteg",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/61b605837a5b2b1186352dfe9c29790cbb2468b9/gallery/7-42/README.md"
+      },
+      {
+        "label_zh": "nwsteg 的动画",
+        "label_en": "Animation by nwsteg",
+        "url": "https://raw.githubusercontent.com/nwsteg/ngon-dissections/61b605837a5b2b1186352dfe9c29790cbb2468b9/videos/hd/7-42.mp4"
+      },
+      {
+        "label_zh": "构造方法",
+        "label_en": "Construction method",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/61b605837a5b2b1186352dfe9c29790cbb2468b9/construction.md"
+      }
+    ]
   }
 ]

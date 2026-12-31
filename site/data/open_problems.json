@@ -165,8 +165,8 @@
       "title_zh": "连通与单连通分割",
       "statement_en": "For which $(n, k)$ does a non-elementary dissection exist in which every part is path-connected, interior-connected, or simply connected? In particular, Patrakeev's 2017 question remains open: can an equilateral triangle be dissected into $5$ congruent connected open sets (up to their boundaries)?",
       "statement_zh": "对哪些 $(n, k)$ 存在每份道路连通, 内部连通或单连通的非平凡分割? 特别地, Patrakeev 在 2017 年提出的问题仍未解决: 正三角形能否划分为 5 个全等的连通开集 (不计边界)?",
-      "known_en": "Path-connected constructions exist for $(5,4)$, $(10,8)$ and $(12,16)$. In particular, $(5,4)$ and $(10,8)$ attain the minimum of one connected component per closed part. Simply connected non-elementary tilings exist for $(6,ts^2)$ and Kuyanov's odd-glide families. The five-part connected-open-set question for the equilateral triangle remains open. For $(5,4)$, an unreviewed public draft by OpenAI Codex and Cinna Davis, with no Lean proof, argues that each tile has disconnected interior regardless of the motions. This does not obstruct path connectivity of the closed tiles, since regions can meet at a point. Earlier arguments by cat-state for mirror-paired placements and for convex tiles await review. Starting from kermanx's path-connected construction, znhj reduced the interior component count per part from $91$ to $77$. For any two points in one closed part, znhj's exact Python calculation gives paths of at most $27$ segments in kermanx's construction and $28$ in znhj's, allowing passage through shared vertices. We reproduced both bounds. Neither is claimed to be minimal. Only kermanx's earlier bound of $44$ has a Lean proof. For Antigravity's construction, prompted and guided by cat-state, a public Lean theorem establishes path connectivity with $151$ interior components per part. Lattice Defect and Claude Opus 5.6 give another path-connected example with $171$ interior components per part. The atlas checked the exact coordinates of both examples but has not independently rebuilt either Lean proof. OpenAI Codex and Cinna Davis give path-connected constructions with $327$ and $363$ internal segments and respectively $70$ and $69$ interior components per part. They also give a family with a fixed mirror. Rotate one part by $72^\\circ$ about an off-center point, then reflect the pair. The argument that the dissection varies continuously with the rotation center awaits independent review. For the original four motions only, their drafts give $i\\geqslant8$ and $i+c\\geqslant10$, where $i$ and $c$ count components of the interior and of the closed part. A connected closed part therefore needs at least nine interior components under those motions.",
-      "known_zh": "已知 $(5,4), (10,8), (12,16)$ 有道路连通构造. 其中 $(5,4)$ 与 $(10,8)$ 均已达到每个闭拼块只有一个连通分支的最小值. $(6,ts^2)$ 与 Kuyanov 的奇数滑移反射族有单连通的非平凡铺砌. 正三角形能否分为五个全等连通开集仍未解决. 对 $(5,4)$, OpenAI Codex 与 Cinna Davis 在公开证明稿中主张, 无论采用哪些运动, 每份的内部都不连通. 该稿待独立审阅, 尚无 Lean 证明. 这不妨碍闭拼块道路连通, 因为不同区域可在一点相接. cat-state 关于镜像配对和凸拼块的早期论证仍待审阅. znhj 从 kermanx 的道路连通构造出发, 将每份的内部分支数从 $91$ 减至 $77$. 按 znhj 的方法用 Python 精确复算, 在同一闭拼块内任取两点, kermanx 的方案至多用 $27$ 条线段即可连通, znhj 的方案至多用 $28$ 条, 均允许经过共用顶点. 这两个上界不表示最少段数. 只有 kermanx 原有的 $44$ 段上界有 Lean 证明. Antigravity 在 cat-state 的提示和指导下给出了每份有 $151$ 个内部分支的构造, 已公开的 Lean 定理证明每份道路连通. Lattice Defect 与 Claude Opus 5.6 另给出每份有 $171$ 个内部分支的道路连通构造. 本站已复核两幅图的精确坐标, 尚未独立重编这两份 Lean 证明. OpenAI Codex 与 Cinna Davis 的两种构造中每份均道路连通, 用 $327$ 条和 $363$ 条内部线段时每份分别有 $70$ 个和 $69$ 个内部分支. 他们还给出一个固定镜轴的构造族, 取一份及其绕偏心点旋转 $72^\\circ$ 的像, 再将两份整体反射. 分割随旋转中心连续变化的论证仍待独立审阅. 仅对原图的四个运动, 他们的证明稿给出 $i\\geqslant8$ 和 $i+c\\geqslant10$, 其中 $i$ 为每份的内部分支数, $c$ 为闭拼块的连通分支数. 因此在这些运动下, 连通的闭拼块至少有九个内部分支.",
+      "known_en": "Path-connected constructions exist for $(5,4)$, $(10,8)$ and $(12,16)$. In particular, $(5,4)$ and $(10,8)$ attain the minimum of one connected component per closed part. Simply connected non-elementary tilings exist for $(6,ts^2)$ and Kuyanov's odd-glide families. The five-part connected-open-set question for the equilateral triangle remains open. For $(5,4)$, an unreviewed public draft by OpenAI Codex and Cinna Davis, with no Lean proof, argues that each tile has disconnected interior regardless of the motions. This does not obstruct path connectivity of the closed tiles, since regions can meet at a point. Earlier arguments by cat-state for mirror-paired placements and for convex tiles await review. Starting from kermanx's path-connected construction, znhj reduced the interior component count per part from $91$ to $77$. For any two points in one closed part, znhj's exact Python calculation gives paths of at most $27$ segments in kermanx's construction and $28$ in znhj's, allowing passage through shared vertices. We reproduced both bounds. Neither is claimed to be minimal. Only kermanx's earlier bound of $44$ has a Lean proof. For Antigravity's construction, prompted and guided by cat-state, a public Lean theorem establishes path connectivity with $151$ interior components per part. Lattice Defect and Claude Opus 5.6 give another path-connected example with $171$ interior components per part. The atlas checked the exact coordinates of both examples but has not independently rebuilt either Lean proof. OpenAI Codex and Cinna Davis give path-connected constructions with $327$ and $363$ internal segments and respectively $70$ and $69$ interior components per part. They also give a family with a fixed mirror. Rotate one part by $72^\\circ$ about an off-center point, then reflect the pair. The argument that the dissection varies continuously with the rotation center awaits independent review. For the original four motions only, their drafts give $i\\geqslant8$ and $i+c\\geqslant10$, where $i$ and $c$ count components of the interior and of the closed part. A connected closed part therefore needs at least nine interior components under those motions. In response to radokirov’s question about simply connected parts for $(5,4)$, Cinna Davis posted an animation joining 11 groups of polygons by 13 zero-width segments and contracting the resulting closed set to a point. Allowing extra segments changes the problem. The animation leaves open the case of finite unions of closed polygons with nonempty interiors.",
+      "known_zh": "已知 $(5,4), (10,8), (12,16)$ 有道路连通构造. 其中 $(5,4)$ 与 $(10,8)$ 均已达到每个闭拼块只有一个连通分支的最小值. $(6,ts^2)$ 与 Kuyanov 的奇数滑移反射族有单连通的非平凡铺砌. 正三角形能否分为五个全等连通开集仍未解决. 对 $(5,4)$, OpenAI Codex 与 Cinna Davis 在公开证明稿中主张, 无论采用哪些运动, 每份的内部都不连通. 该稿待独立审阅, 尚无 Lean 证明. 这不妨碍闭拼块道路连通, 因为不同区域可在一点相接. cat-state 关于镜像配对和凸拼块的早期论证仍待审阅. znhj 从 kermanx 的道路连通构造出发, 将每份的内部分支数从 $91$ 减至 $77$. 按 znhj 的方法用 Python 精确复算, 在同一闭拼块内任取两点, kermanx 的方案至多用 $27$ 条线段即可连通, znhj 的方案至多用 $28$ 条, 均允许经过共用顶点. 这两个上界不表示最少段数. 只有 kermanx 原有的 $44$ 段上界有 Lean 证明. Antigravity 在 cat-state 的提示和指导下给出了每份有 $151$ 个内部分支的构造, 已公开的 Lean 定理证明每份道路连通. Lattice Defect 与 Claude Opus 5.6 另给出每份有 $171$ 个内部分支的道路连通构造. 本站已复核两幅图的精确坐标, 尚未独立重编这两份 Lean 证明. OpenAI Codex 与 Cinna Davis 的两种构造中每份均道路连通, 用 $327$ 条和 $363$ 条内部线段时每份分别有 $70$ 个和 $69$ 个内部分支. 他们还给出一个固定镜轴的构造族, 取一份及其绕偏心点旋转 $72^\\circ$ 的像, 再将两份整体反射. 分割随旋转中心连续变化的论证仍待独立审阅. 仅对原图的四个运动, 他们的证明稿给出 $i\\geqslant8$ 和 $i+c\\geqslant10$, 其中 $i$ 为每份的内部分支数, $c$ 为闭拼块的连通分支数. 因此在这些运动下, 连通的闭拼块至少有九个内部分支. radokirov 问正五边形四等分能否做到每份单连通. Cinna Davis 的动画用 13 条零宽线段连接 11 组多边形, 并展示了把这一闭集收缩到一点的过程. 允许另加线段会改变问题. 仅凭这段动画, 还不能判定只用有内点的闭多边形的有限并能否做到单连通.",
       "related_cells": [
         [
           3,
@@ -249,6 +249,16 @@
           "label_en": "Lean · Pentagon symmetries",
           "label_zh": "Lean · 五边形的对称变换",
           "url": "https://github.com/latticedefect/unified-field-lean/blob/0fed5b70771a783960841c8a28bdf7c33c4a0ad2/Vendor/Whole/Dec29/PentagonFour/Obstruction.lean#L375-L388"
+        },
+        {
+          "label_zh": "radokirov 的问题",
+          "label_en": "Question by radokirov",
+          "url": "https://x.com/radokirov/status/2138026726706102578"
+        },
+        {
+          "label_zh": "Cinna Davis 的收缩动画",
+          "label_en": "Contraction animation by Cinna Davis",
+          "url": "https://x.com/1337isnot1337/status/2138395666435190946"
         }
       ]
     },
@@ -700,6 +710,94 @@
           "label_en": "Peter Mueller · Hexagon",
           "label_zh": "Peter Mueller · 正六边形构造",
           "url": "https://mathoverflow.net/a/407647"
+        }
+      ]
+    },
+    {
+      "id": "op-pentagon-pivot",
+      "title_zh": "正五边形四等分的旋转中心",
+      "title_en": "Rotation centers for a pentagon in four parts",
+      "statement_zh": "正五边形的顶点为五次单位根. 令 $z=\\mathrm{e}^{2\\pi\\mathrm{i}/5}$, $S(x)=\\overline{x}$, $R_d(x)=dz+z^2(x-dz)$. 对哪些 $d>0$, 存在有限个闭多边形的并 $T$, 使得 $T,R_dT,ST,SR_dT$ 恰好覆盖正五边形且内部两两不交？",
+      "statement_en": "For a pentagon with the fifth roots of unity as vertices, write $z=\\mathrm{e}^{2\\pi\\mathrm{i}/5}$, $S(x)=\\overline{x}$ and $R_d(x)=dz+z^2(x-dz)$. For which $d>0$ is there a finite union $T$ of closed polygons such that $T,R_dT,ST,SR_dT$ cover the pentagon exactly with pairwise disjoint interiors?",
+      "known_zh": "sadharabbit-beep 在 OpenAI Codex 协助下给出了三组已核对的外移实例. 令 $\\varphi=(1+\\sqrt{5})/2$. 作者的分类稿主张, 在上述固定摆放方式下, OpenAI Codex 与 Cinna Davis 的必要条件 $d<(3-\\sqrt{5})/4$ 和 $(\\varphi-1)/(4d)\\in\\mathbb Z[\\varphi]$ 也充分. 用 Tutte 定理修补匹配和用有限个多边形实现这一步仍待独立复核. 另见 Libra 对奇数边形的研究.",
+      "known_en": "With assistance from OpenAI Codex, sadharabbit-beep gave three verified outward pivots. For $\\varphi=(1+\\sqrt{5})/2$, the draft proposes that the necessary conditions of OpenAI Codex and Cinna Davis, $d<(3-\\sqrt{5})/4$ and $(\\varphi-1)/(4d)\\in\\mathbb Z[\\varphi]$, suffice for these fixed placements. The repair using Tutte’s theorem and the realization by finitely many polygons await independent review. See also Libra’s work on odd polygons.",
+      "related_cells": [
+        [
+          5,
+          4
+        ]
+      ],
+      "sources": [
+        {
+          "label_zh": "旋转中心分类稿",
+          "label_en": "Classification draft",
+          "url": "https://github.com/sadharabbit-beep/polygon-dissection-notes/blob/340842706bece88a9a11cf295d2634496182cf8e/classification/Pentagon-classification.md"
+        },
+        {
+          "label_zh": "三个外移构造",
+          "label_en": "Three outward pivots",
+          "url": "https://github.com/sadharabbit-beep/polygon-dissection-notes/blob/340842706bece88a9a11cf295d2634496182cf8e/examples/README.md"
+        },
+        {
+          "label_zh": "作者投稿 #7",
+          "label_en": "Submission #7",
+          "url": "https://github.com/dtq1997/polygon-dissection/issues/7"
+        },
+        {
+          "label_zh": "OpenAI Codex 与 Cinna Davis 的必要条件",
+          "label_en": "Necessary conditions by OpenAI Codex and Cinna Davis",
+          "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/07c81cb6766727b7646cdd8455f4b54f67afec15/Centers.md"
+        },
+        {
+          "label_zh": "Libra 的奇数边形参数谱",
+          "label_en": "Libra on odd polygons",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/decidability/%E5%A5%87%E6%95%B0%E8%BE%B9%E5%BD%A2%E5%9B%9B%E7%AD%89%E5%88%86%E7%9A%84%E5%8F%82%E6%95%B0%E8%B0%B1.md"
+        },
+        {
+          "label_zh": "奇数边形四等分",
+          "label_en": "OddFour",
+          "url": "https://github.com/dtq1997/polygon-dissection/tree/0202e54d3210b34e987e9f8f54eed7ef2aed4c33/OddFour"
+        }
+      ]
+    },
+    {
+      "id": "op-local-exchanges",
+      "title_zh": "固定摆放方式下的局部交换",
+      "title_en": "Local exchanges with fixed placements",
+      "statement_zh": "固定把原型送到各份的保距变换. 给定两种分割, 能否用有限次局部交换把一种变为另一种, 使每一步仍恰好覆盖母图且各份内部两两不交？",
+      "statement_en": "Fix the isometries that place the copies of a prototype. When can one dissection be transformed into another by finitely many local exchanges, with every step still covering the polygon exactly and keeping the interiors disjoint?",
+      "known_zh": "受 kermanx 的观察启发, Analysis 在研究笔记中用同调研究局部交换. 忽略越界和重叠限制后能完成的交换, 在什么条件下也能逐步实现为合法分割？笔记第 7 章讨论了正十边形十等分的特定摆放方式, 第 5 章提出了正十二边形 16 等分的相关问题.",
+      "known_en": "Inspired by kermanx’s observations, Analysis studies local exchanges using homology. When can exchanges that ignore overlaps and the outer boundary be realized through valid dissections? Chapter 7 treats specific placements for a decagon in ten parts. Chapter 5 poses a related problem for a dodecagon in sixteen parts.",
+      "related_cells": [
+        [
+          12,
+          16
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "sources": [
+        {
+          "label_zh": "Analysis 研究笔记",
+          "label_en": "Analysis’s notes",
+          "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.pdf"
+        },
+        {
+          "label_zh": "Analysis 画廊",
+          "label_en": "Analysis gallery",
+          "url": "https://analysis196884.github.io/polygon-dissections-and-beyond/"
+        },
+        {
+          "label_zh": "超理第 24 楼",
+          "label_en": "Chaoli, post 24",
+          "url": "https://chaoli.club/index.php/12478/p2"
+        },
+        {
+          "label_zh": "项目与致谢",
+          "label_en": "Project and credits",
+          "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond"
         }
       ]
     }
