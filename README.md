@@ -38,6 +38,31 @@ This repository also provides explicit constructions for:
 2. [Dividing a regular dodecagon into nine congruent parts](dodecagon/README.md).
 3. [Dividing a regular octagon into six congruent parts](octagon/README.md).
 
+<details>
+<summary>View the four-part dissections of the regular pentagon, heptagon and nonagon</summary>
+
+Each color forms one of four congruent parts. The arrows show reflections and rotations.
+
+<p>
+  <a href="pentagon.en.svg"><img src="pentagon.en.svg" width="720" alt="A regular pentagon surrounded by its four disconnected parts. Each row shows mirror images. The vertical arrows show clockwise and counterclockwise turns of 4π/5."></a>
+  <br>
+  <strong>Pentagon</strong> · 4π/5 rotation · <a href="pentagon.webp">Animation</a>
+</p>
+
+<p>
+  <a href="heptagon/heptagon.en.svg"><img src="heptagon/heptagon.en.svg" width="720" alt="A regular heptagon surrounded by its four disconnected parts. Each row shows mirror images. The vertical arrows show clockwise and counterclockwise turns of 6π/7."></a>
+  <br>
+  <strong>Heptagon</strong> · 6π/7 rotation
+</p>
+
+<p>
+  <a href="nonagon/nonagon.en.svg"><img src="nonagon/nonagon.en.svg" width="720" alt="A regular nonagon surrounded by its four disconnected parts. Each row shows mirror images. The vertical arrows show clockwise and counterclockwise turns of 8π/9."></a>
+  <br>
+  <strong>Nonagon</strong> · 8π/9 rotation
+</p>
+
+</details>
+
 ## Conjecture
 
 For $k \geqslant 5$, a regular $n$-gon can be dissected into $k$ congruent parts if and only if $\gcd(n,k!) > 1$.

@@ -38,6 +38,31 @@
 2. [正十二边形的九等分](dodecagon/README.zh-CN.md).
 3. [正八边形的六等分](octagon/README.zh-CN.md).
 
+<details>
+<summary>查看正五边形, 正七边形和正九边形的四等分图</summary>
+
+同色的小块合为一份, 四份彼此全等. 箭头表示反射或旋转.
+
+<p>
+  <a href="pentagon.zh-CN.svg"><img src="pentagon.zh-CN.svg" width="720" alt="正五边形的四份分列在图的四角. 每排左右对称, 左侧和右侧的箭头分别表示顺时针和逆时针旋转 4π/5."></a>
+  <br>
+  <strong>正五边形</strong> · 旋转 4π/5 · <a href="pentagon.webp">动画</a>
+</p>
+
+<p>
+  <a href="heptagon/heptagon.zh-CN.svg"><img src="heptagon/heptagon.zh-CN.svg" width="720" alt="正七边形的四份分列在图的四角. 每排左右对称, 左侧和右侧的箭头分别表示顺时针和逆时针旋转 6π/7."></a>
+  <br>
+  <strong>正七边形</strong> · 旋转 6π/7
+</p>
+
+<p>
+  <a href="nonagon/nonagon.zh-CN.svg"><img src="nonagon/nonagon.zh-CN.svg" width="720" alt="正九边形的四份分列在图的四角. 每排左右对称, 左侧和右侧的箭头分别表示顺时针和逆时针旋转 8π/9."></a>
+  <br>
+  <strong>正九边形</strong> · 旋转 8π/9
+</p>
+
+</details>
+
 ## 猜想
 
 对 $k \geqslant 5$, 正 $n$ 边形能被 $k$ 等分当且仅当 $\gcd(n,k!) > 1$.
