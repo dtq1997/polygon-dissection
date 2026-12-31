@@ -32,6 +32,27 @@ for (const [, mark, row, col] of chart.matchAll(/<use xlink:href="#case-([^"]+)"
 assert.equal(seen.size, 900, 'Missing chart cells');
 console.log('PASS: 840 mathematical cells and 60 conventions.', counts);
 
+// A restriction on convex or grid-aligned parts does not rule out arbitrary
+// parts. The large-square-multiple result supplies no threshold for the table.
+for (const [n, k, ids] of [
+  [3, 5, ['convex']], [3, 7, ['convex', 'grid']], [3, 10, ['convex']],
+  [3, 11, ['convex', 'grid']], [3, 14, ['convex', 'grid']], [3, 15, []],
+  [3, 21, ['grid']], [3, 22, ['convex']], [3, 28, []], [3, 42, ['grid']],
+  [4, 7, ['rectangle']], [4, 10, []], [5, 7, []],
+]) {
+  const { info } = engine.classifyCell(n, k);
+  const restricted = info.impossibility.filter(r => r.id.startsWith('imp-n230-'));
+  assert(restricted.every(r => r.scope === 'restricted'), [n, k]);
+  assert.deepEqual(restricted.map(r => r.id).sort(), ids.map(id => 'imp-n230-' + id), [n, k]);
+  assert(!info.existence.some(r => r.id === 'ex-n230-triangle-squares'), [n, k]);
+}
+for (const rec of engine.tableAnnotations.lv0_table_records) {
+  for (const [n, k] of rec.pairs) {
+    assert(engine.classifyCell(n, k).info.lv0Notes.includes(rec), rec.id);
+    assert.equal(engine.classifyCell(n, k, {verifiedOnly: true}).info.lv0Notes.length, 0, rec.id);
+  }
+}
+
 // Expanding the matrix must add the draft to every applicable cell without
 // replacing existing attributions or changing the verified-only view.
 const draft = 'ex-uniform-gcd';

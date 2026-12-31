@@ -158,6 +158,11 @@
         "label_en": "Chaoli Thread #12478",
         "label_zh": "超理论坛 #12478",
         "url": "https://chaoli.club/index.php/12478"
+      },
+      {
+        "label_zh": "yuhan2680 · 中英文动画试作",
+        "label_en": "yuhan2680 · Bilingual animation test",
+        "url": "https://github.com/yuhan2680/PentagonFourEqualParts/tree/dd9deb00530980c3e12c8e2d19072cd6b4a0ce64"
       }
     ],
     "license_note_en": "Apache-2.0 (open repository).",

@@ -806,6 +806,12 @@ function renderUnifiedRow(r) {
     </tr>`;
 }
 
+function scrollToRecord(target) {
+  target.scrollIntoView({ behavior: "instant", block: "center" });
+  const gap = target.getBoundingClientRect().top - document.getElementById("topbar").offsetHeight;
+  if (gap < 8) window.scrollBy({ top: gap - 8, behavior: "instant" });
+}
+
 function renderOverview(root, opts = {}) {
   let heroGroup = "highlights";
   let heroIdx = 0;
@@ -1215,10 +1221,12 @@ function renderOverview(root, opts = {}) {
     requestAnimationFrame(() => {
       const id = new URLSearchParams(location.hash.split("?")[1]).get("id");
       const item = allOpenProblems.some(p => p.id === id) && document.getElementById(id);
-      if (item) item.querySelector("details").open = true;
-      (item || document.getElementById("open-problems-section"))?.scrollIntoView({
-        behavior: "auto", block: item ? "center" : "start"
-      });
+      if (item) {
+        item.querySelector("details").open = true;
+        scrollToRecord(item);
+      } else {
+        document.getElementById("open-problems-section")?.scrollIntoView({ behavior: "auto", block: "start" });
+      }
     });
   }
 }
@@ -3292,8 +3300,8 @@ function renderOpenProblemsView(root) {
    ========================================================================== */
 
 function hasMatrixResults({ id }) {
-  const { constructions, families, existence, impossibility } = state.engine;
-  return [constructions, families, existence, impossibility].some(records =>
+  const { constructions, families, existence, impossibility, tableAnnotations } = state.engine;
+  return [constructions, families, existence, impossibility, tableAnnotations.lv0_table_records].some(records =>
     records.some(record => record.contributors?.includes(id)));
 }
 
@@ -3415,13 +3423,9 @@ function renderCurrentView() {
       if (section) {
         const target = document.getElementById(section);
         if (target && root.contains(target)) {
-          const block = target.matches("article") ? "center" : "start";
           requestAnimationFrame(() => {
-            target.scrollIntoView({ behavior: "instant", block });
-            if (block === "center") {
-              const gap = target.getBoundingClientRect().top - document.getElementById("topbar").offsetHeight;
-              if (gap < 8) window.scrollBy({ top: gap - 8, behavior: "instant" });
-            }
+            if (target.matches("article")) scrollToRecord(target);
+            else target.scrollIntoView({ behavior: "instant", block: "start" });
           });
         }
       }

@@ -165,8 +165,8 @@
       "title_zh": "连通与单连通分割",
       "statement_en": "For which $(n, k)$ does a non-elementary dissection exist in which every part is path-connected, interior-connected, or simply connected? In particular, Patrakeev's 2017 question remains open: can an equilateral triangle be dissected into $5$ congruent connected open sets (up to their boundaries)?",
       "statement_zh": "对哪些 $(n, k)$ 存在每份道路连通, 内部连通或单连通的非平凡分割? 特别地, Patrakeev 在 2017 年提出的问题仍未解决: 正三角形能否划分为 5 个全等的连通开集 (不计边界)?",
-      "known_en": "Path-connected constructions exist for $(5,4)$, $(10,8)$ and $(12,16)$. In particular, $(5,4)$ and $(10,8)$ attain the minimum of one connected component per closed part. Simply connected non-elementary tilings exist for $(6,ts^2)$ and Kuyanov's odd-glide families. The five-part connected-open-set question for the equilateral triangle remains open. For $(5,4)$, an unreviewed public draft by OpenAI Codex and Cinna Davis, with no Lean proof, argues that each tile has disconnected interior regardless of the motions. This does not obstruct path connectivity of the closed tiles, since regions can meet at a point. Earlier arguments by cat-state for mirror-paired placements and for convex tiles await review. Starting from kermanx's path-connected construction, znhj reduced the interior component count per part from $91$ to $77$. For any two points in one closed part, znhj's exact Python calculation gives paths of at most $27$ segments in kermanx's construction and $28$ in znhj's, allowing passage through shared vertices. We reproduced both bounds. Neither is claimed to be minimal. Only kermanx's earlier bound of $44$ has a Lean proof. For Antigravity's construction, prompted and guided by cat-state, a public Lean theorem establishes path connectivity with $151$ interior components per part. Lattice Defect and Claude Opus 5.6 give another path-connected example with $171$ interior components per part. The atlas checked the exact coordinates of both examples but has not independently rebuilt either Lean proof. OpenAI Codex and Cinna Davis give path-connected constructions with $327$ and $363$ internal segments and respectively $70$ and $69$ interior components per part. They also give a family with a fixed mirror. Rotate one part by $72^\\circ$ about an off-center point, then reflect the pair. The argument that the dissection varies continuously with the rotation center awaits independent review. For the original four motions only, their drafts give $i\\geqslant8$ and $i+c\\geqslant10$, where $i$ and $c$ count components of the interior and of the closed part. A connected closed part therefore needs at least nine interior components under those motions. In response to radokirov’s question about simply connected parts for $(5,4)$, Cinna Davis posted an animation joining 11 groups of polygons by 13 zero-width segments and contracting the resulting closed set to a point. Eliott Cassidy’s project published an exact reconstruction credited to Lagrange. We checked the 294 convex polygons and 13 segments per part. The polygons form 11 hole-free components. Adding the segments makes the part contractible. The earlier 182-cut layout has three holes per part, which added segments cannot erase. Simple connectivity using only closed polygons with nonempty interiors remains open.",
-      "known_zh": "已知 $(5,4), (10,8), (12,16)$ 有道路连通构造. 其中 $(5,4)$ 与 $(10,8)$ 均已达到每个闭拼块只有一个连通分支的最小值. $(6,ts^2)$ 与 Kuyanov 的奇数滑移反射族有单连通的非平凡铺砌. 正三角形能否分为五个全等连通开集仍未解决. 对 $(5,4)$, OpenAI Codex 与 Cinna Davis 在公开证明稿中主张, 无论采用哪些运动, 每份的内部都不连通. 该稿待独立审阅, 尚无 Lean 证明. 这不妨碍闭拼块道路连通, 因为不同区域可在一点相接. cat-state 关于镜像配对和凸拼块的早期论证仍待审阅. znhj 从 kermanx 的道路连通构造出发, 将每份的内部分支数从 $91$ 减至 $77$. 按 znhj 的方法用 Python 精确复算, 在同一闭拼块内任取两点, kermanx 的方案至多用 $27$ 条线段即可连通, znhj 的方案至多用 $28$ 条, 均允许经过共用顶点. 这两个上界不表示最少段数. 只有 kermanx 原有的 $44$ 段上界有 Lean 证明. Antigravity 在 cat-state 的提示和指导下给出了每份有 $151$ 个内部分支的构造, 已公开的 Lean 定理证明每份道路连通. Lattice Defect 与 Claude Opus 5.6 另给出每份有 $171$ 个内部分支的道路连通构造. 本站已复核两幅图的精确坐标, 尚未独立重编这两份 Lean 证明. OpenAI Codex 与 Cinna Davis 的两种构造中每份均道路连通, 用 $327$ 条和 $363$ 条内部线段时每份分别有 $70$ 个和 $69$ 个内部分支. 他们还给出一个固定镜轴的构造族, 取一份及其绕偏心点旋转 $72^\\circ$ 的像, 再将两份整体反射. 分割随旋转中心连续变化的论证仍待独立审阅. 仅对原图的四个运动, 他们的证明稿给出 $i\\geqslant8$ 和 $i+c\\geqslant10$, 其中 $i$ 为每份的内部分支数, $c$ 为闭拼块的连通分支数. 因此在这些运动下, 连通的闭拼块至少有九个内部分支. radokirov 问正五边形四等分能否做到每份单连通. Cinna Davis 的动画用 13 条零宽线段连接 11 组多边形, 并展示了把这一闭集收缩到一点的过程. Eliott Cassidy 的项目公布了一组署名 Lagrange 的精确重建坐标. 本站复算了每份的 294 个凸多边形和 13 条线段. 去掉线段有 11 个无洞分支, 加上线段后可缩. 这组多边形与 182 条切割线段的旧图不同. 旧图每份有 3 个洞, 单加线段无法消除. 只用有内点的闭多边形能否实现单连通仍未解决.",
+      "known_en": "Path-connected constructions exist for $(5,4)$, $(10,8)$ and $(12,16)$. In particular, $(5,4)$ and $(10,8)$ attain the minimum of one connected component per closed part. Simply connected non-elementary tilings exist for $(6,ts^2)$ and Kuyanov's odd-glide families. The five-part connected-open-set question for the equilateral triangle remains open. For $(5,4)$, an unreviewed public draft by OpenAI Codex and Cinna Davis, with no Lean proof, argues that each tile has disconnected interior regardless of the motions. This does not obstruct path connectivity of the closed tiles, since regions can meet at a point. Earlier arguments by cat-state for mirror-paired placements and for convex tiles await review. Starting from kermanx's path-connected construction, znhj reduced the interior component count per part from $91$ to $77$. For any two points in one closed part, znhj's exact Python calculation gives paths of at most $27$ segments in kermanx's construction and $28$ in znhj's, allowing passage through shared vertices. We reproduced both bounds. Neither is claimed to be minimal. Only kermanx's earlier bound of $44$ has a Lean proof. For Antigravity's construction, prompted and guided by cat-state, a public Lean theorem establishes path connectivity with $151$ interior components per part. Lattice Defect and Claude Opus 5.6 give another path-connected example with $171$ interior components per part. The atlas checked the exact coordinates of both examples but has not independently rebuilt either Lean proof. OpenAI Codex and Cinna Davis give path-connected constructions with $327$ and $363$ internal segments and respectively $70$ and $69$ interior components per part. They also give a family with a fixed mirror. Rotate one part by $72^\\circ$ about an off-center point, then reflect the pair. The argument that the dissection varies continuously with the rotation center awaits independent review. For the original four motions only, their drafts give $i\\geqslant8$ and $i+c\\geqslant10$, where $i$ and $c$ count components of the interior and of the closed part. A connected closed part therefore needs at least nine interior components under those motions. In response to radokirov’s question about simply connected parts for $(5,4)$, Cinna Davis posted an animation joining 11 groups of polygons by 13 zero-width segments and contracting the resulting closed set to a point. Eliott Cassidy’s project published an exact reconstruction credited to Lagrange. We checked the 294 convex polygons and 13 segments per part. The polygons form 11 hole-free components. Adding the segments makes the part contractible. The earlier 182-cut layout has three holes per part, which added segments cannot erase. A separate diagram by jiuliuzi018 starts with 18 components, removes points and segments to open four holes and joins the pieces with zero-width segments. The resulting parts are not closed. Simple connectivity using only closed polygons with nonempty interiors remains open.",
+      "known_zh": "已知 $(5,4), (10,8), (12,16)$ 有道路连通构造. 其中 $(5,4)$ 与 $(10,8)$ 均已达到每个闭拼块只有一个连通分支的最小值. $(6,ts^2)$ 与 Kuyanov 的奇数滑移反射族有单连通的非平凡铺砌. 正三角形能否分为五个全等连通开集仍未解决. 对 $(5,4)$, OpenAI Codex 与 Cinna Davis 在公开证明稿中主张, 无论采用哪些运动, 每份的内部都不连通. 该稿待独立审阅, 尚无 Lean 证明. 这不妨碍闭拼块道路连通, 因为不同区域可在一点相接. cat-state 关于镜像配对和凸拼块的早期论证仍待审阅. znhj 从 kermanx 的道路连通构造出发, 将每份的内部分支数从 $91$ 减至 $77$. 按 znhj 的方法用 Python 精确复算, 在同一闭拼块内任取两点, kermanx 的方案至多用 $27$ 条线段即可连通, znhj 的方案至多用 $28$ 条, 均允许经过共用顶点. 这两个上界不表示最少段数. 只有 kermanx 原有的 $44$ 段上界有 Lean 证明. Antigravity 在 cat-state 的提示和指导下给出了每份有 $151$ 个内部分支的构造, 已公开的 Lean 定理证明每份道路连通. Lattice Defect 与 Claude Opus 5.6 另给出每份有 $171$ 个内部分支的道路连通构造. 本站已复核两幅图的精确坐标, 尚未独立重编这两份 Lean 证明. OpenAI Codex 与 Cinna Davis 的两种构造中每份均道路连通, 用 $327$ 条和 $363$ 条内部线段时每份分别有 $70$ 个和 $69$ 个内部分支. 他们还给出一个固定镜轴的构造族, 取一份及其绕偏心点旋转 $72^\\circ$ 的像, 再将两份整体反射. 分割随旋转中心连续变化的论证仍待独立审阅. 仅对原图的四个运动, 他们的证明稿给出 $i\\geqslant8$ 和 $i+c\\geqslant10$, 其中 $i$ 为每份的内部分支数, $c$ 为闭拼块的连通分支数. 因此在这些运动下, 连通的闭拼块至少有九个内部分支. radokirov 问正五边形四等分能否做到每份单连通. Cinna Davis 的动画用 13 条零宽线段连接 11 组多边形, 并展示了把这一闭集收缩到一点的过程. Eliott Cassidy 的项目公布了一组署名 Lagrange 的精确重建坐标. 本站复算了每份的 294 个凸多边形和 13 条线段. 去掉线段有 11 个无洞分支, 加上线段后可缩. 这组多边形与 182 条切割线段的旧图不同. 旧图每份有 3 个洞, 单加线段无法消除. 久留紫另发图示, 从 18 个分支出发, 删去部分点和线段以打开四个洞, 再用零宽线段连接. 图中每份都不闭, 与上述闭集构造的边界约定不同. 只用有内点的闭多边形能否实现单连通仍未解决.",
       "related_cells": [
         [
           3,
@@ -299,6 +299,16 @@
           "label_zh": "Shannon · 面积为零的改动",
           "label_en": "Shannon · Changes on sets of area zero",
           "url": "https://github.com/eliottcassidy2000/each-problem/blob/1dfe4335395f93c030c6445e66c2b4e220066801/polygon-dissection/shannon-null-set-regularization-obstruction-20261231.md"
+        },
+        {
+          "label_zh": "久留紫 · 单连通点集",
+          "label_en": "jiuliuzi018 · Simply connected point sets",
+          "url": "https://x.com/jiuliuzi018/status/2137752457669460224"
+        },
+        {
+          "label_zh": "久留紫 · 原图与边界约定",
+          "label_en": "jiuliuzi018 · Diagram and boundary conventions",
+          "url": "https://pbs.twimg.com/media/HarSNU8bkAATlMd.jpg?name=orig"
         }
       ]
     },
@@ -517,8 +527,8 @@
       "title_zh": "每份最少有多少个边界拐角?",
       "statement_en": "Remove seams within each part and count corners along the outer boundary and the boundaries of holes, skipping straight continuations. Where several regions meet only at a point, count each occupied sector whose angle differs from $180^\\circ$ once. For each feasible $(n,k)$, what is the minimum count?",
       "statement_zh": "去掉同一份内的拼接线, 沿外边界和孔边界计拐角, 直线延续不计. 若几个区域只在一点相接, 每个角度不等于 $180^\\circ$ 的占据扇区各算一次. 对每个可分的 $(n,k)$, 这个数的最小值是多少?",
-      "known_en": "Using the counting rule proposed by Tadej Petrič in GitHub issue #5, the smallest count among the $(5,4)$ layouts checked here is 133 corners at 114 distinct locations per part in the 182-cut layout by OpenAI Codex and Cinna Davis. The original layout has 151 corners at 135 locations per part. The 168-cut layout has 152 at 117. The 182-cut layout has 132 directed boundary runs because collinear continuations within one interior component can form one run. Two occupied sectors turn at one contact point, accounting for the extra corner. The global minimum remains unknown.",
-      "known_zh": "按 Tadej Petrič 在 GitHub 议题 #5 中提出的规则, 在本站已核算拐角数的正五边形四等分构造中, 每份拐角最少的是 OpenAI Codex 与 Cinna Davis 的 182 条内部线段方案, 共 133 个拐角, 分布在 114 个位置. 原图每份有 151 个拐角, 分布在 135 个位置. 168 条内部线段方案则有 152 个拐角, 分布在 117 个位置. 在 182 条内部线段的方案中, 作者把同一内部分支中共线延续的边合为一段, 得到每份 132 段有向边界. 在其中一个接触点, 两个扇区都发生转折, 所以拐角数多一. 全局最小值仍未知.",
+      "known_en": "Using the counting rule proposed by Tadej Petrič in GitHub issue #5, the smallest count among the $(5,4)$ layouts checked here is 133 corners at 114 distinct locations per part in the 182-cut layout by OpenAI Codex and Cinna Davis. The original layout has 151 corners at 135 locations per part. The 168-cut layout has 152 at 117. The 182-cut layout has 132 directed boundary runs because collinear continuations within one interior component can form one run. Two occupied sectors turn at one contact point, accounting for the extra corner. The global minimum remains unknown. Michael Levenkov’s diagram lists 187 corners per part. It is unclear whether the same counting convention was used.",
+      "known_zh": "按 Tadej Petrič 在 GitHub 议题 #5 中提出的规则, 在本站已核算拐角数的正五边形四等分构造中, 每份拐角最少的是 OpenAI Codex 与 Cinna Davis 的 182 条内部线段方案, 共 133 个拐角, 分布在 114 个位置. 原图每份有 151 个拐角, 分布在 135 个位置. 168 条内部线段方案则有 152 个拐角, 分布在 117 个位置. 在 182 条内部线段的方案中, 作者把同一内部分支中共线延续的边合为一段, 得到每份 132 段有向边界. 在其中一个接触点, 两个扇区都发生转折, 所以拐角数多一. 全局最小值仍未知. Michael Levenkov 的图中标出每份 187 个拐角, 尚未核实是否采用相同计数方法.",
       "related_cells": [
         [
           5,
@@ -560,6 +570,11 @@
           "label_en": "Exact corner count",
           "label_zh": "精确拐角计数程序",
           "url": "https://github.com/dtq1997/polygon-dissection/blob/main/site/scripts/verify_pentagon.py"
+        },
+        {
+          "label_zh": "Michael Levenkov · 原图",
+          "label_en": "Michael Levenkov · Original image",
+          "url": "https://pbs.twimg.com/media/HaxUcS1aYAAemq5.jpg?name=orig"
         }
       ]
     },
@@ -569,8 +584,8 @@
       "title_zh": "正五边形四等分能否少于每份 26 个内部分支?",
       "statement_en": "Allowing arbitrary whole-part motions and no prescribed windows, can each part have at most 25 interior components?",
       "statement_zh": "不指定局部改动范围, 允许任意整体运动时, 每份的内部分支数能否不超过 25?",
-      "known_en": "OpenAI Codex and Cinna Davis give a verified example with 26 and 255 internal segments. Their draft fixes the four motions and the exterior of 14 windows. Within these windows it claims at least 26 regions and at least eight smaller than $1/400$ of the pentagon per part. At 26 regions it claims at least 255 segments. With exactly eight small regions too, it gives unattained total seam length infima of about 29.6658 side lengths for a budget of 255 segments and 29.5309 without a finite budget. These are draft bounds for that family only.",
-      "known_zh": "OpenAI Codex 与 Cinna Davis 的 26 个内部分支, 255 条内部线段的实例已核验. 其证明稿固定四个运动及 14 个窗口外的原型, 主张在这些限制下每份至少有 26 个内部分支, 至少 8 个面积小于母图的 $1/400$. 恰有 26 个分支时至少要 255 条线段. 若还有恰好 8 个小分支, 以母图边长为单位, 总分割线长在至多 255 条线段时和不设条数上限时的下确界分别约为 29.6658 和 29.5309, 均不取到. 这些界只见于该族的证明稿.",
+      "known_en": "On December 30 Michael Levenkov posted a diagram reporting 21 regions per part and 288 cuts overall. Exact coordinates and counting conventions remain unchecked. Among the examples verified here, the smallest count is 26 interior components per part. OpenAI Codex and Cinna Davis give such an example with 255 internal segments. Their draft fixes the four motions and the exterior of 14 windows. Within these windows it claims at least 26 regions and at least eight smaller than $1/400$ of the pentagon per part. At 26 regions it claims at least 255 segments. With exactly eight small regions too, it gives unattained total seam length infima of about 29.6658 side lengths for a budget of 255 segments and 29.5309 without a finite budget. These are draft bounds for that family only.",
+      "known_zh": "Michael Levenkov 于 12 月 30 日贴图报告每份 21 个区域, 全图 288 刀. 目前只有图示, 尚未核对精确坐标和计数方法. 本站核过的实例中每份最少有 26 个内部分支. OpenAI Codex 与 Cinna Davis 给出的这一例共有 255 条内部线段. 其证明稿固定四个运动及 14 个窗口外的原型, 主张在这些限制下每份至少有 26 个内部分支, 至少 8 个面积小于母图的 $1/400$. 恰有 26 个分支时至少要 255 条线段. 若还有恰好 8 个小分支, 以母图边长为单位, 总分割线长在至多 255 条线段时和不设条数上限时的下确界分别约为 29.6658 和 29.5309, 均不取到. 这些界只见于该族的证明稿.",
       "related_cells": [
         [
           5,
@@ -578,6 +593,16 @@
         ]
       ],
       "sources": [
+        {
+          "label_zh": "Michael Levenkov · 21 个区域的报告",
+          "label_en": "Michael Levenkov · Report of 21 regions",
+          "url": "https://x.com/MichaelLevenkov/status/2138177006689030639"
+        },
+        {
+          "label_zh": "Michael Levenkov · 原图",
+          "label_en": "Michael Levenkov · Original image",
+          "url": "https://pbs.twimg.com/media/HaxUcS1aYAAemq5.jpg?name=orig"
+        },
         {
           "label_en": "OpenAI Codex and Cinna Davis · Kite.md",
           "label_zh": "OpenAI Codex and Cinna Davis · Kite.md",
@@ -611,8 +636,8 @@
       "title_zh": "三角格上边长为素数的情形",
       "statement_en": "Alper Ferudun asks whether an equilateral triangle of prime side $p>3$ can ever be tiled by $p$ congruent edge-connected polyiamonds of $p$ unit cells each. The conjectured answer is no.",
       "statement_zh": "Alper Ferudun 猜想, 对素数 $p>3$, 边长为 $p$ 的正三角形不能铺成 $p$ 个全等的共边连通拼块, 每块含 $p$ 个单位正三角形.",
-      "known_en": "Ferudun reports no examples through $p=31$. This does not settle $(3,7)$ on other meshes or with arbitrary parts. For side 27, wanghuan-520 reports reproducing 2,822,502 fixed-board tilings, or 476,239 up to board symmetries. The linked Lean results for sides $t^2$ and $3t^2$ concern existence on the grid, not the full enumeration.",
-      "known_zh": "Ferudun 报告搜索到 $p=31$ 未见反例. 这不解决其他网格或任意拼块的 $(3,7)$. 边长 27 时, wanghuan-520 报告复算得到固定母图上 2822502 种, 按母图对称性合并后 476239 种. 所引边长 $t^2$ 和 $3t^2$ 的 Lean 结果是格子模型的存在性, 不是完整枚举.",
+      "known_en": "Ferudun reports no examples through $p=31$. This does not settle $(3,7)$ on other meshes or with arbitrary parts. For side 27, wanghuan-520 reports reproducing 2,822,502 fixed-board tilings, or 476,239 up to board symmetries. The linked Lean results for sides $t^2$ and $3t^2$ concern existence on the grid, not the full enumeration. The N230 computation in Theorem A allows disconnected pieces for sides 7 and 11, keeping the grid symmetry condition. Theorem B considers the 24 edge-connected shapes made of seven unit triangles. The draft excludes all 24 for sides up to 42 and 22 of them for every side. The remaining shapes are the straight and zigzag heptiamonds.",
+      "known_zh": "Ferudun 报告搜索到 $p=31$ 未见反例. 这不解决其他网格或任意拼块的 $(3,7)$. 边长 27 时, wanghuan-520 报告复算得到固定母图上 2822502 种, 按母图对称性合并后 476239 种. 所引边长 $t^2$ 和 $3t^2$ 的 Lean 结果是格子模型的存在性, 不是完整枚举. N230 定理 A 的计算报告在边长 7 和 11 时允许每份不连通, 仍要求运动保持网格. 定理 B 还讨论了由七个单位正三角形共边连成的 24 种拼块. 稿中排除用其中任一种铺满边长不超过 42 的正三角形, 并对其中 22 种排除了所有边长. 余下的是直条形和锯齿形.",
       "related_cells": [
         [
           3,
@@ -685,6 +710,16 @@
           "label_en": "Lean · $3t^2$ · Solution",
           "label_zh": "Lean · $3t^2$ · Solution",
           "url": "https://github.com/lean4human/L4H-20261227-044557-0CE6-FerudunTripleSquareSideTiling/blob/d2e8391c229fc7cf568a0a621cb30ad24975a278/lean/proofs/proposition/Solution.lean"
+        },
+        {
+          "label_zh": "N230 · 三角格定理 A 和 B",
+          "label_en": "N230 · Triangular grid, Theorems A and B",
+          "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/paper/triangle-dissection/main.tex#L85-L104"
+        },
+        {
+          "label_zh": "N230 · 自动复核说明",
+          "label_en": "N230 · Automated reviews",
+          "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L354-L362"
         }
       ]
     },
@@ -694,8 +729,8 @@
       "title_zh": "正方形七等分或九等分中的非矩形拼块",
       "statement_en": "Can a square be tiled with seven or nine congruent nonrectangular simple polygons if convexity is dropped?",
       "statement_zh": "去掉凸性要求, 正方形能否分为七个或九个全等的非矩形简单多边形?",
-      "known_en": "The published convex result does not address this. Wuyouqwq treats seven orthogonal polygonal discs and gives necessary conditions otherwise. Separately, fransys-code reports no nonrectangular solution with 5, 7 or 9 copies of an edge-connected polyomino of at most 24 cells. Claude assisted with the code. The search has not been independently rerun here and says nothing beyond its bounds.",
-      "known_zh": "已发表的凸拼块结论不回答此题. Wuyouqwq 的手稿讨论七个正交简单多边形, 并给出非正交时的必要条件. 另据 fransys-code 的计算报告, 至多 24 格的共边连通非矩形多连方拼块没有 5, 7 或 9 份铺满矩形的解. Claude 协助编写代码. 本站未独立复算, 不外推到搜索范围以外.",
+      "known_en": "The published convex result does not address this. Wuyouqwq treats seven orthogonal polygonal discs and gives necessary conditions otherwise. Separately, fransys-code reports no nonrectangular solution with 5, 7 or 9 copies of an edge-connected polyomino of at most 24 cells. Claude assisted with the code. The search has not been independently rerun here and says nothing beyond its bounds. Both the N230 and Wuyouqwq manuscripts on odd dissections of rectangles assume convex pieces.",
+      "known_zh": "已发表的凸拼块结论不回答此题. Wuyouqwq 的手稿讨论七个正交简单多边形, 并给出非正交时的必要条件. 另据 fransys-code 的计算报告, 至多 24 格的共边连通非矩形多连方拼块没有 5, 7 或 9 份铺满矩形的解. Claude 协助编写代码. 本站未独立复算, 不外推到搜索范围以外. Nazarov 问题库 N230 和 Wuyouqwq 的两份矩形奇数等分稿均要求拼块为凸集.",
       "related_cells": [
         [
           4,
@@ -735,6 +770,16 @@
           "label_en": "Maldonado & Roldán-Pensado · Theorem 2",
           "label_zh": "Maldonado & Roldán-Pensado · Theorem 2",
           "url": "https://arxiv.org/abs/2104.04940v4"
+        },
+        {
+          "label_zh": "N230 · 矩形证明稿",
+          "label_en": "N230 · Proof for rectangles",
+          "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/targets/odd-congruent-rectangle/constructor_A.md"
+        },
+        {
+          "label_en": "Wuyouqwq · odd-rigidity",
+          "label_zh": "Wuyouqwq · odd-rigidity",
+          "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Paper/Odd-Congruent-Tilings/odd-rigidity.md"
         }
       ]
     },
@@ -873,8 +918,8 @@
       "k": 7,
       "status_en": "Flagship open problem since Patrakeev (2016) & Kvantik (2020)",
       "status_zh": "正三角形最小未决份数",
-      "progress_en": "Beeson (2018) and Laczkovich (2020) rule out 7 congruent triangles. Unreviewed proof drafts (yingqi-z20) rule out orientation-preserving placements (any real angle) and side-direction-preserving relative motions, and show any prototype must have trivial self-isometry group. The triangle can be divided into 21 parts. Direct analysis rules out grouping triples in two particular 21-part constructions. Ferudun’s prime conjecture is restricted to a side-7 grid with edge-connected pieces in this case.",
-      "progress_zh": "Beeson 与 Laczkovich 排除了 7 个全等三角形的剖分. yingqi-z20 的公开证明稿在保向任意实角及保持三边无向方向集合两类限制下给出排除论证, 并指出原型必无非平凡自等距. 正三角形可以分成 21 份. 已有分析排除了把两种特定的 21 等分直接三三合并成七份. Ferudun 的素数猜想在此例中只涉及边长为 7 的格子模型, 要求每份共边连通.",
+      "progress_en": "Beeson (2018) and Laczkovich (2020) rule out 7 congruent triangles. Unreviewed proof drafts (yingqi-z20) rule out orientation-preserving placements (any real angle) and side-direction-preserving relative motions, and show any prototype must have trivial self-isometry group. The triangle can be divided into 21 parts. Direct analysis rules out grouping triples in two particular 21-part constructions. Ferudun’s prime conjecture is restricted to a side-7 grid with edge-connected pieces in this case. An N230 draft in the Nazarov collection excludes convex pieces. Another excludes seven parts on the side-7 unit grid and its median subdivision, even for disconnected pieces, provided the motions preserve the original grid. Both await independent review.",
+      "progress_zh": "Beeson 与 Laczkovich 排除了 7 个全等三角形的剖分. yingqi-z20 的公开证明稿在保向任意实角及保持三边无向方向集合两类限制下给出排除论证, 并指出原型必无非平凡自等距. 正三角形可以分成 21 份. 已有分析排除了把两种特定的 21 等分直接三三合并成七份. Ferudun 的素数猜想在此例中只涉及边长为 7 的格子模型, 要求每份共边连通. Nazarov 问题库 N230 的证明稿进一步排除凸拼块. 另一稿允许每份不连通, 在边长 7 的单位三角格和三条中线细分的格子上排除七份, 要求运动保持原网格. 两稿均待独审.",
       "missing_en": "Arbitrary reflections with tilted mirror axes (including 3 remaining types in order-6 groups and general orientation groups).",
       "missing_zh": "允许任意角度镜轴的反射放置尚未排除.",
       "sources": [
@@ -892,6 +937,21 @@
           "label_en": "Alper Ferudun · OEIS A397706",
           "label_zh": "Alper Ferudun · OEIS A397706",
           "url": "https://oeis.org/A397706"
+        },
+        {
+          "label_zh": "N230 · 凸拼块定理 1 和 2",
+          "label_en": "N230 · Convex pieces, Theorems 1 and 2",
+          "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/paper/congruent-convex-pieces/main.tex#L56-L77"
+        },
+        {
+          "label_zh": "N230 · 三角格定理 A 和 B",
+          "label_en": "N230 · Triangular grid, Theorems A and B",
+          "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/paper/triangle-dissection/main.tex#L85-L104"
+        },
+        {
+          "label_zh": "N230 · 自动复核说明",
+          "label_en": "N230 · Automated reviews",
+          "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L354-L362"
         }
       ]
     },
@@ -1115,14 +1175,14 @@
           "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/lean/PrimeSigned.lean#L61-L87"
         },
         {
-          "label_zh": "nwsteg · 素数幂周期与定向",
-          "label_en": "nwsteg · Prime-power periods and orientations",
-          "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/balance.md"
+          "label_zh": "nwsteg · 定向数目的同余式",
+          "label_en": "nwsteg · Orientation counts modulo a prime",
+          "url": "https://github.com/nwsteg/ngon-dissections/blob/9f1e3ed59f633875d8aa29024f94ac1dac70bae0/six/balance.md#L13-L51"
         },
         {
-          "label_zh": "普通分割的定向限制 · Lean 源码",
-          "label_en": "Orientations in ordinary dissections · Lean source",
-          "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/Balance.lean#L92-L110"
+          "label_zh": "普通分割 · Lean 陈述和证明",
+          "label_en": "Ordinary dissections · Lean statement and proof",
+          "url": "https://github.com/nwsteg/ngon-dissections/blob/9f1e3ed59f633875d8aa29024f94ac1dac70bae0/six/lean/Balance.lean#L124-L176"
         }
       ]
     },

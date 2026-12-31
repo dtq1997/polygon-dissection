@@ -213,6 +213,8 @@ export const I18N = {
         formalization: "Formalization",
         redraw: "Redraw",
         restricted_theory: "Restricted theory",
+        illustrated_report: "Illustrated report",
+        animation: "Animation",
       },
     },
     footer: {
@@ -428,6 +430,8 @@ export const I18N = {
         formalization: "形式化",
         redraw: "重绘",
         restricted_theory: "受限理论",
+        illustrated_report: "图示报告",
+        animation: "动画",
       },
     },
     footer: {

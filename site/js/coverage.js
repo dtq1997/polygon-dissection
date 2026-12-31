@@ -273,6 +273,9 @@ export function evalPredicate(pred, n, k) {
       return n >= 5 && n !== 6;
     case "tri_prime_gt3":
       return n === 3 && k > 3 && isPrime(k);
+    case "triangle_convex_prime":
+      return n === 3 && ((k >= 5 && isPrime(k)) ||
+        (k >= 10 && k % 2 === 0 && isPrime(k / 2)));
     case "tri_p_mod24_7": {
       if (n !== 3) return false;
       const sf = squareFreePart(k);

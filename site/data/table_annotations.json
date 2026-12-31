@@ -1,5 +1,15 @@
 {
   "description_en": "Announcements without a dedicated result entry.",
   "description_zh": "尚无单独结果条目的公告.",
-  "lv0_table_records": []
+  "lv0_table_records": [
+    {
+      "id": "report-pentagon-21-levenkov",
+      "date": "2026-12-30",
+      "contributors": ["michael-levenkov"],
+      "pairs": [[5, 4]],
+      "note_zh": "Michael Levenkov 的图示报告每份 21 个区域, 全图 288 刀. 尚待精确坐标和计数核验, 未计入已核验图样.",
+      "note_en": "Michael Levenkov’s diagram reports 21 regions per part and 288 cuts overall. The coordinates and counts remain unchecked. This example is excluded from the verified gallery.",
+      "url": "https://x.com/MichaelLevenkov/status/2138177006689030639"
+    }
+  ]
 }

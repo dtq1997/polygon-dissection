@@ -735,6 +735,11 @@
         "label_zh": "带权覆盖的周期判据 · Lean 源码",
         "label_en": "Period criterion for signed covers · Lean source",
         "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/lean/PrimeSigned.lean#L89-L101"
+      },
+      {
+        "label_zh": "nwsteg · 结果与方法出处",
+        "label_en": "nwsteg · Results and credits",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/d8d957a38a7c79d7fe90276c619f8292b2d82518/contribution/README.md"
       }
     ],
     "title_zh": "相对转角的共同周期与份数下界",
@@ -767,24 +772,29 @@
     },
     "sources": [
       {
-        "label_zh": "nwsteg · 素数幂周期与定向",
-        "label_en": "nwsteg · Prime-power periods and orientations",
-        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/balance.md"
+        "label_zh": "nwsteg · 定向数目的同余式",
+        "label_en": "nwsteg · Orientation counts modulo a prime",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/9f1e3ed59f633875d8aa29024f94ac1dac70bae0/six/balance.md#L13-L51"
       },
       {
-        "label_zh": "普通分割的定向限制 · Lean 源码",
-        "label_en": "Orientations in ordinary dissections · Lean source",
-        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/Balance.lean#L92-L110"
+        "label_zh": "普通分割 · Lean 陈述和证明",
+        "label_en": "Ordinary dissections · Lean statement and proof",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/9f1e3ed59f633875d8aa29024f94ac1dac70bae0/six/lean/Balance.lean#L124-L176"
       },
       {
         "label_zh": "同向份数的定义",
-        "label_en": "Definition of the orientation count",
-        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/Balance.lean#L41-L46"
+        "label_en": "Orientation count",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/9f1e3ed59f633875d8aa29024f94ac1dac70bae0/six/lean/Balance.lean#L42-L52"
       },
       {
-        "label_zh": "正七边形的例子与公理查询",
-        "label_en": "Heptagon example and axiom queries",
-        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/CheckPeriods.lean"
+        "label_zh": "例子与公理查询",
+        "label_en": "Examples and axiom queries",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/9f1e3ed59f633875d8aa29024f94ac1dac70bae0/six/lean/CheckPeriods.lean#L22-L40"
+      },
+      {
+        "label_zh": "带权覆盖的同余式 · Lean 源码",
+        "label_en": "Signed covers · Congruence in Lean",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/9f1e3ed59f633875d8aa29024f94ac1dac70bae0/six/lean/SignedBalance.lean#L17-L33"
       },
       {
         "label_zh": "带权覆盖的奇偶判据 · Lean 源码",
@@ -805,20 +815,25 @@
         "label_zh": "dtq1997/polygon-dissection · 几何定义和端点论证",
         "label_en": "dtq1997/polygon-dissection · Geometry and endpoint arguments",
         "url": "https://github.com/dtq1997/polygon-dissection/tree/7f0f42cca576c917f46c061e6981f21f323a70de/RegThree"
+      },
+      {
+        "label_zh": "nwsteg · 结果与方法出处",
+        "label_en": "nwsteg · Results and credits",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/d8d957a38a7c79d7fe90276c619f8292b2d82518/contribution/README.md"
       }
     ],
-    "title_zh": "素数幂周期下的两种定向各占一半",
-    "title_en": "Equal orientation counts for a prime-power period",
-    "scope_zh": "$n\\geqslant5$, $3\\leqslant k < p$, 共同周期为素数幂 $p^e$",
-    "scope_en": "$n\\geqslant5$, $3\\leqslant k < p$, common period a prime power $p^e$",
-    "brief_zh": "若同向放置间的转角都是 $2\\pi/p^e$ 的整数倍, 且素数 $p$ 大于份数, 则同向和反向的份数相等.",
-    "brief_en": "If direct relative angles are multiples of $2\\pi/p^e$ for a prime $p$ larger than the number of parts, the two orientations occur equally often.",
-    "statement_zh": "设正 $n$ 边形分成 $k$ 个全等部分, $n\\geqslant5$. 取素数 $p$ 和正整数 $e$, 满足 $3\\leqslant k < p$. 若同向放置之间的相对转角都是 $2\\pi/p^e$ 的整数倍, 则任取一份作参照, 恰有一半与它同向, 包括它自身. 另一半与它反向. 因此 $k$ 必为偶数.",
-    "statement_en": "Suppose a regular $n$-gon with $n\\geqslant5$ is dissected into $k$ congruent parts. Take a prime $p$ and a positive integer $e$ with $3\\leqslant k < p$. Suppose all direct relative angles are multiples of $2\\pi/p^e$. Relative to any one part, exactly half the placements preserve orientation, including that part itself. The other half reverse orientation. In particular, $k$ is even.",
-    "restriction_zh": "素数 $p$ 来自转角条件, 不要求等于边数. 例如正七边形六份若有共同周期 $49$, 则两种定向各三份. Libra 的六等分研究稿已得到各三份, 并在其假设下推出关于同一条对称轴的镜像配对. nwsteg 关于一般边数和份数的结论只比较两种定向的数目.",
-    "restriction_en": "The prime $p$ comes from the angles and need not equal the number of sides. For six parts of a regular heptagon with common period $49$, the split must be three and three. Libra had already obtained this split and, under the hypotheses of the six-part result, pairing by one reflection. The general theorem of nwsteg concerns the counts alone.",
-    "method_zh": "作者比较各方向的端点方程, 在模 $p$ 下利用旋转算子减去恒等算子后的幂零性. 若改为允许负整数权的覆盖, 要求非零权点的每个像都在母图内, 则在上述周期和份数条件下, 正 $p$ 边形与正 $2p$ 边形各自存在这种覆盖的充要条件都是 $k$ 为偶数.",
-    "method_en": "The argument compares endpoint equations and uses nilpotence of the rotation operator minus the identity modulo $p$. In the signed variant every image of a point with nonzero integer weight must stay inside the target. Under the stated period and count assumptions, a signed cover of either the regular $p$-gon or the regular $2p$-gon exists exactly when $k$ is even.",
+    "title_zh": "素数幂周期下两种定向的份数模 $p$ 同余",
+    "title_en": "Orientation counts modulo $p$ for prime-power periods",
+    "scope_zh": "$n\\geqslant5$, $k\\geqslant3$, 共同周期 $p^e$, $p\\nmid k$",
+    "scope_en": "$n\\geqslant5$, $k\\geqslant3$, common period $p^e$, $p\\nmid k$",
+    "brief_zh": "若同向放置间的转角都是 $2\\pi/p^e$ 的整数倍, 且素数 $p$ 不整除份数, 则两种定向的份数之差被 $p$ 整除.",
+    "brief_en": "If direct relative angles are multiples of $2\\pi/p^e$ and the prime $p$ does not divide the number of parts, the two orientation counts differ by a multiple of $p$.",
+    "statement_zh": "设正 $n$ 边形分成 $k$ 个全等部分, $n\\geqslant5$, $k\\geqslant3$. 设 $p$ 是素数, $e$ 是正整数, 且 $p\\nmid k$. 若每两份同向放置之间的相对转角都是 $2\\pi/p^e$ 的整数倍, 则任取一份为参照, 与它同向的份数 (含它自身) 和与它反向的份数模 $p$ 同余. 若 $k < p$, 或 $k$ 为偶数且 $k < 2p$, 两者相等.",
+    "statement_en": "Suppose a regular $n$-gon is divided into $k$ congruent parts, with $n\\geqslant5$ and $k\\geqslant3$. Let $p$ be a prime with $p\\nmid k$ and let $e$ be a positive integer. Assume all direct relative angles are multiples of $2\\pi/p^e$. Fix any placement. The number of placements of the same orientation, including itself, is congruent modulo $p$ to the number of the opposite orientation. The counts are equal if $k < p$ or if $k$ is even and $k < 2p$.",
+    "restriction_zh": "素数 $p$ 来自转角条件, 不要求等于边数. 例如共同周期为 $49$ 时, 六份只能分成三份和三份, 九份只能分成八份和一份, 十二份只能分成六份和六份. 这些是必要条件. 对正七边形六等分, Libra 更早得到了各三份的结论, 并在其假设下推出关于同一条对称轴的镜像配对. nwsteg 的一般结论只比较数目.",
+    "restriction_en": "The prime $p$ comes from the period and need not equal the number of sides. At period $49$, six parts require a split of three and three, nine require eight and one, and twelve require six and six. These are necessary conditions. For a regular heptagon in six parts, Libra obtained the three-three split earlier and derived pairing by a single reflection under the hypotheses of that result. The general theorem of nwsteg concerns counts alone.",
+    "method_zh": "作者比较各方向的端点方程, 在模 $p$ 下利用旋转算子减去恒等算子后的幂零性. 同余式也适用于允许负整数权且非零权点的每个像都在母图内的覆盖. 在较小范围 $3\\leqslant k < p$ 内, 对每个 $e\\geqslant1$, 正 $p$ 边形和正 $2p$ 边形各自存在共同周期为 $p^e$ 的这种覆盖的充要条件都是 $k$ 为偶数.",
+    "method_en": "The proof compares endpoint equations and uses nilpotence of the rotation operator minus the identity modulo $p$. The congruence extends to signed covers where all images of every point of nonzero integer weight stay inside the target. In the smaller range $3\\leqslant k < p$, for each $e\\geqslant1$, each of the regular $p$-gon and the regular $2p$-gon admits such a cover of common period $p^e$ exactly when $k$ is even.",
     "formalization_note_zh": "公开稿附 Lean 源码. 本站核对了分割和带权覆盖的定理陈述, 尚未独立重编和核查公理.",
     "formalization_note_en": "The manuscript includes Lean sources. We checked the statements for both dissections and signed covers. Independent compilation and axiom checks are pending."
   },
@@ -944,6 +959,11 @@
         "label_en": "arXiv:2001.03289v3 · Thm. 1.1–1.2",
         "label_zh": "arXiv:2001.03289v3 · Thm. 1.1–1.2",
         "url": "https://arxiv.org/abs/2001.03289v3"
+      },
+      {
+        "label_zh": "Zixuan He · 正方形中的斜边配对",
+        "label_en": "Zixuan He · Pairing sloping sides in a square",
+        "url": "https://worldresearchstate.com/research/papers/WRS-P006484/v/1/"
       }
     ]
   },
@@ -1371,5 +1391,192 @@
     ],
     "brief_en": "The draft rules out connected interiors for arbitrary placements. Closed tiles may still be path-connected through point contacts.",
     "brief_zh": "证明稿主张任意摆法下每份内部都不连通. 计入边界后仍可经接触点连通."
+  },
+  {
+    "id": "imp-n230-convex",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "nazarov-n230"
+    ],
+    "date": "2026-12-22",
+    "predicate": {
+      "type": "triangle_convex_prime"
+    },
+    "sources": [
+      {
+        "label_zh": "N230 · 凸拼块定理 1 和 2",
+        "label_en": "N230 · Convex pieces, Theorems 1 and 2",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/paper/congruent-convex-pieces/main.tex#L56-L77"
+      },
+      {
+        "label_zh": "三角形拼块及五份情形的前人结果",
+        "label_en": "Earlier results on triangles and the five-part case",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/paper/congruent-convex-pieces/main.tex#L86-L95"
+      },
+      {
+        "label_zh": "Zixuan He · 五个凸拼块",
+        "label_en": "Zixuan He · Five convex pieces",
+        "url": "https://worldresearchstate.com/research/papers/WRS-P006018/v/1/"
+      },
+      {
+        "label_zh": "凸拼块 · 全文",
+        "label_en": "Convex pieces · Full manuscript",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/paper/congruent-convex-pieces/main.tex"
+      },
+      {
+        "label_zh": "N230 · 自动复核说明",
+        "label_en": "N230 · Automated reviews",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L354-L362"
+      }
+    ],
+    "scope": "restricted",
+    "formalization_note_zh": "Paata Ivanisvili 整理的 N230 证明稿. 项目报告的复核由 Grok Bot 自动完成. 本站核对了原文陈述, 证明待独立审查.",
+    "formalization_note_en": "N230 manuscript curated by Paata Ivanisvili. The project reports automated reviews by Grok Bot. We checked the statement against the source. Independent review of the proof is pending.",
+    "title_zh": "正三角形不能分成 $p$ 或 $2p$ 个全等凸拼块 (素数 $p\\geqslant5$)",
+    "title_en": "No $p$ or $2p$ congruent convex pieces in an equilateral triangle for primes $p\\geqslant5$",
+    "scope_zh": "$n=3$, $k=p$ 或 $2p$, 素数 $p\\geqslant5$, 每份凸",
+    "scope_en": "$n=3$, $k=p$ or $2p$, prime $p\\geqslant5$, convex pieces",
+    "brief_zh": "证明稿在凸性假设下排除五份, 七份, 十份, 十一份, 十四份等情形.",
+    "brief_en": "The manuscript excludes 5, 7, 10, 11, 14 and other counts for convex pieces.",
+    "statement_zh": "设 $p\\geqslant5$ 为素数. 定理 2 主张正三角形不能分成 $p$ 个或 $2p$ 个全等的闭凸集, 其中每份有内点, 各份内部两两不交. 允许反射, 相邻两份也可以只共用一段边.",
+    "statement_en": "For a prime $p\\geqslant5$, Theorem 2 rules out dividing an equilateral triangle into $p$ or $2p$ congruent closed convex sets with nonempty, pairwise disjoint interiors. Reflections and partial side contacts are allowed.",
+    "restriction_zh": "去掉凸性限制后, 五份和十份已有构造. 七份仍未解决. Zixuan He 在 12 月 10 日的预印本中已单独处理了五个凸拼块的情形.",
+    "restriction_en": "Without convexity, constructions exist for 5 and 10 parts. The case of 7 remains open. Zixuan He treated the five-piece convex case separately in a December 10 preprint.",
+    "method_zh": "定理 1 先限制拼块的形状. 正三角形分成任意 $k\\geqslant2$ 个全等凸拼块时, 每块只能是三角形或四边形. 稿中列出了四边形的候选角度, 再用 Laczkovich 的可加函数比较各方向的边长. 三角形拼块的早期结果见 Beeson 等人的工作.",
+    "method_en": "Theorem 1 restricts the shape for every $k\\geqslant2$ to a triangle or quadrilateral. The authors list candidate angles for quadrilaterals and use an additive function of Laczkovich to compare side lengths by direction. Earlier work of Beeson and others treats triangular pieces."
+  },
+  {
+    "id": "imp-n230-grid",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "nazarov-n230"
+    ],
+    "date": "2026-12-10",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          3,
+          42
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label_zh": "N230 · 三角格定理 A 和 B",
+        "label_en": "N230 · Triangular grid, Theorems A and B",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/paper/triangle-dissection/main.tex#L85-L104"
+      },
+      {
+        "label_zh": "三角格 · 计算与证书",
+        "label_en": "Grid computations and certificates",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/paper/triangle-dissection/main.tex"
+      },
+      {
+        "label_zh": "三角格 · 自动复核记录",
+        "label_en": "Grid audit record",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/targets/triangle-dissection/AUDIT.md"
+      },
+      {
+        "label_en": "Alper Ferudun · OEIS A397706",
+        "label_zh": "Alper Ferudun · OEIS A397706",
+        "url": "https://oeis.org/A397706"
+      },
+      {
+        "label_zh": "N230 · 自动复核说明",
+        "label_en": "N230 · Automated reviews",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L354-L362"
+      }
+    ],
+    "scope": "restricted",
+    "formalization_note_zh": "Paata Ivanisvili 整理的 N230 证明稿. 项目报告的复核由 Grok Bot 自动完成. 本站核对了原文陈述, 证明待独立审查.",
+    "formalization_note_en": "N230 manuscript curated by Paata Ivanisvili. The project reports automated reviews by Grok Bot. We checked the statement against the source. Independent review of the proof is pending.",
+    "title_zh": "边长 7 和 11 的正三角形在指定三角格上的限制",
+    "title_en": "Grid restrictions for equilateral triangles of sides 7 and 11",
+    "scope_zh": "$n=3$, 边长 7 或 11, 拼块沿指定网格运动",
+    "scope_en": "$n=3$, side 7 or 11, motions preserving the grid",
+    "brief_zh": "允许一份不连通. 限定网格后, 稿中排除边长 7 的七等分和边长 11 的十一等分, 另有细分网格的结果.",
+    "brief_en": "The draft excludes seven parts at side 7 and eleven at side 11 on the unit grid, even for disconnected pieces. It also treats a finer grid.",
+    "statement_zh": "以单位正三角形为格子. 定理 A 排除将边长 7 的正三角形分成七份, 或将边长 11 的正三角形分成十一份, 每份由整格组成. 若用三条中线把每格分成六个小三角形, 允许以这些小三角形为单位, 稿中对边长 7 排除 7, 14, 21 和 42 份.",
+    "statement_en": "Use a grid of unit equilateral triangles. Theorem A excludes 7 parts at side 7 and 11 parts at side 11 when each part consists of whole cells. Subdividing each cell into six triangles by its medians, the draft excludes 7, 14, 21 and 42 parts built from those smaller triangles at side 7.",
+    "restriction_zh": "每份可以不连通, 但整份只能按原三角格的对称变换移动. 更换边长或允许任意拼块时结论不直接适用. 例如正三角形已有一般的 21 等分.",
+    "restriction_en": "A part may be disconnected, but it must move as a whole by a symmetry of the original grid. The exclusions do not extend automatically to other sizes or arbitrary pieces. For example, unrestricted dissections into 21 parts exist.",
+    "method_zh": "稿中把分割问题写成布尔可满足性问题, 用程序检查无解证书. 细分网格的 21 份只用了一种编码, 其余各例各有两种编码. 原网格上共边连通的两例也包含在 Ferudun 的计算中. 本站未重跑证书.",
+    "method_en": "The draft reports checked unsatisfiability certificates for Boolean formulas encoding the dissections. The 21-part case uses one encoding and the other cases use two each. Ferudun’s computations already cover the edge-connected cases on the original unit grid. We have not replayed these certificates."
+  },
+  {
+    "id": "imp-n230-rectangle",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "nazarov-n230"
+    ],
+    "date": "2026-12-22",
+    "predicate": {
+      "type": "square_odd"
+    },
+    "sources": [
+      {
+        "label_zh": "N230 · 矩形证明稿",
+        "label_en": "N230 · Proof for rectangles",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/targets/odd-congruent-rectangle/constructor_A.md"
+      },
+      {
+        "label_zh": "N230 · 矩形结论与证明思路",
+        "label_en": "N230 · Rectangle theorem and proof outline",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L329-L347"
+      },
+      {
+        "label_zh": "矩形 · 自动复核记录",
+        "label_en": "Rectangle audit record",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/targets/odd-congruent-rectangle/AUDIT.md"
+      },
+      {
+        "label_en": "Wuyouqwq · odd-rigidity",
+        "label_zh": "Wuyouqwq · odd-rigidity",
+        "url": "https://github.com/Wuyouqwq/convex-tilings/blob/267453327431551f08a60876ef9ef881ca228075/Paper/Odd-Congruent-Tilings/odd-rigidity.md"
+      },
+      {
+        "label_zh": "N230 · 自动复核说明",
+        "label_en": "N230 · Automated reviews",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L354-L362"
+      }
+    ],
+    "scope": "restricted",
+    "formalization_note_zh": "Paata Ivanisvili 整理的 N230 证明稿. 项目报告的复核由 Grok Bot 自动完成. 本站核对了原文陈述, 证明待独立审查.",
+    "formalization_note_en": "N230 manuscript curated by Paata Ivanisvili. The project reports automated reviews by Grok Bot. We checked the statement against the source. Independent review of the proof is pending.",
+    "title_zh": "矩形奇数等分的凸拼块限制 (N230 证明稿)",
+    "title_en": "Convex tiles in odd dissections of rectangles (N230 manuscript)",
+    "scope_zh": "$n=4$, 奇数 $k$, 每份凸. 原稿也适用于任意矩形.",
+    "scope_en": "$n=4$, odd $k$, convex pieces. The manuscript treats arbitrary rectangles.",
+    "brief_zh": "N230 的一份证明稿主张, 矩形分成奇数个全等凸多边形时, 每份也是矩形.",
+    "brief_en": "The N230 manuscript asserts that an odd number of congruent convex tiles in a rectangle forces each tile to be a rectangle.",
+    "statement_zh": "将一个矩形分成奇数个全等凸多边形, 允许反射和局部共边, 则每个多边形都是矩形. 若母图是正方形且份数为奇素数, 则只能分成等宽的平行条带.",
+    "statement_en": "If a rectangle is divided into an odd number of congruent convex polygons, each polygon is a rectangle. Reflections and partial side contacts are allowed. In a square with an odd prime number of parts, the only option is parallel strips of equal width.",
+    "restriction_zh": "本条限定凸性. Wuyouqwq 另有关于同一问题的手稿. 两份稿件分别列出, 正方形七等分去掉凸性后的问题仍待解决.",
+    "restriction_en": "This requires convexity. A separate manuscript by Wuyouqwq treats the same question. The seven-part question for a square without convexity is still open.",
+    "method_zh": "稿中对边长按方向加权求和, 用矩形对边相消和份数为奇数推出各类方向的有向边长和为零, 再按边数讨论.",
+    "method_en": "The proof weights lengths by direction. Cancellation on opposite sides and the odd number of pieces force signed lengths to balance in each direction class. The argument then splits by the number of sides."
   }
 ]

@@ -387,8 +387,8 @@
     "level": "Lv.1",
     "constructivity": "algorithmic_unrendered",
     "covers_full_statement": false,
-    "formalization_note_en": "Constructive algorithm with compressed coordinate certificates verified in Python for all odd multiples $k \\in \\{9, 15, 21, \\dots, 63\\}$ and even multiples via a verified 48-order macro-puzzle ($6, 18, 30, 42, \\dots, 126$). General algebraic row-rewriting proof is an unreviewed AI-assisted manuscript (not Lean-formalized). A separate Lean 4 proof in Positive.lean covers existence for this range. It does not certify this particular construction.",
-    "formalization_note_zh": "具备显式算法, 已在 Python 中对 9 至 63 的全部奇数倍及 6 至 126 的多个偶数倍通过压缩坐标核验, 但展开后的三角形数量极大 (如 9 等分达 857,304 室) 未逐一绘制全图. 一般行改写群证明为未经评审的 AI 辅助稿, 该稿所用方法尚未形式化. Positive.lean 另有覆盖此范围的存在性证明. 这份形式化只说明存在性.",
+    "formalization_note_en": "Constructive algorithm with compressed coordinate certificates verified in Python for all odd multiples $k \\in \\{9, 15, 21, \\dots, 63\\}$ and even multiples via a verified 48-order macro-puzzle ($6, 18, 30, 42, \\dots, 126$). General algebraic row-rewriting proof is an unreviewed AI-assisted manuscript (not Lean-formalized). A separate Lean 4 proof in Positive.lean covers existence for this range. It does not certify this particular construction. The N230 record reports that Grok Bot read both manuscripts by Libra line by line and checked the finite certificate for even $m$ with a separate program. That project did not rerun the separate Lean proof.",
+    "formalization_note_zh": "具备显式算法, 已在 Python 中对 9 至 63 的全部奇数倍及 6 至 126 的多个偶数倍通过压缩坐标核验, 但展开后的三角形数量极大 (如 9 等分达 857,304 室) 未逐一绘制全图. 一般行改写群证明为未经评审的 AI 辅助稿, 该稿所用方法尚未形式化. Positive.lean 另有覆盖此范围的存在性证明. 这份形式化只说明存在性. Nazarov 问题库 N230 记载, Grok Bot 逐行检查了 Libra 的两份稿件, 并用另一程序复核了偶数 $m$ 的有限证书. 该项目没有重跑另一路 Lean 证明.",
     "scope_en": "$n = 3,\\; 3 \\mid k$",
     "scope_zh": "$n = 3,\\; 3 \\mid k$",
     "predicate": {
@@ -415,6 +415,16 @@
         "label_en": "Lean 4 · Positive.lean",
         "label_zh": "Lean 4 · Positive.lean",
         "url": "https://github.com/dtq1997/polygon-dissection/blob/main/RegularPolygon/Positive.lean"
+      },
+      {
+        "label_zh": "N230 · Libra 构造与另一份 Lean 证明",
+        "label_en": "N230 · Libra’s construction and a separate Lean proof",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L90-L95"
+      },
+      {
+        "label_zh": "N230 · 自动复核说明",
+        "label_en": "N230 · Automated reviews",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L354-L362"
       }
     ]
   },
@@ -1261,5 +1271,73 @@
     "formalization_note_en": "Only local Lean checks have been completed, without a full-problem formalization or a specified rotation order and prototile vertices. This informal material is solely for error-checking by other AI systems, must not be used as an academic source or cited as a proved result, should not be circulated broadly, and claims no priority.",
     "credit_zh": "本站 AI 整理的候选稿, 沿用本站四等分思路与公因数稿, 并借鉴 Libra (yingqi-z20) 的方法.",
     "credit_en": "Candidate draft compiled by this site's AI, building on the site's four-part dissection idea and common-divisor draft and drawing on methods from Libra (yingqi-z20)."
+  },
+  {
+    "id": "ex-n230-triangle-squares",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "nazarov-n230"
+    ],
+    "date": "2026-12-22",
+    "predicate": {
+      "type": "asymptotic_only"
+    },
+    "sources": [
+      {
+        "label_zh": "N230 · Reid 猜想及推论",
+        "label_en": "N230 · Reid’s conjecture and corollary",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L198-L217"
+      },
+      {
+        "label_zh": "Reid 猜想的证明",
+        "label_en": "Proof of Reid’s conjecture",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L226-L278"
+      },
+      {
+        "label_zh": "早期结果与出处",
+        "label_en": "Earlier results and attribution",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L80-L89"
+      },
+      {
+        "label_zh": "Sicherman · Chow 的结果和 Cain 的构造",
+        "label_en": "Sicherman · Chow’s result and Cain’s construction",
+        "url": "https://sicherman.net/mtriangle/index.html"
+      },
+      {
+        "label_zh": "Zixuan He · 三角格上的梯形铺砌计数",
+        "label_en": "Zixuan He · Counting trapezoid tilings on the triangular grid",
+        "url": "https://worldresearchstate.com/research/papers/WRS-P007621/v/1/"
+      },
+      {
+        "label_zh": "完整构造及勘误",
+        "label_en": "Construction and errata",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/targets/tiling-square-classes/constructor_A.md"
+      },
+      {
+        "label_zh": "构造的自动复核",
+        "label_en": "Automated review of the construction",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/targets/tiling-square-classes/AUDIT.md"
+      },
+      {
+        "label_zh": "N230 · 自动复核说明",
+        "label_en": "N230 · Automated reviews",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L354-L362"
+      }
+    ],
+    "constructivity": "existence",
+    "formalization_note_zh": "Paata Ivanisvili 整理的 N230 证明稿. 项目报告的复核由 Grok Bot 自动完成. 本站核对了原文陈述, 证明待独立审查.",
+    "formalization_note_en": "N230 manuscript curated by Paata Ivanisvili. The project reports automated reviews by Grok Bot. We checked the statement against the source. Independent review of the proof is pending.",
+    "title_zh": "正三角形的 $mj^2$ 等分与 Reid 的梯形铺砌猜想",
+    "title_en": "Dividing an equilateral triangle into $mj^2$ parts and Reid’s trapezoid conjecture",
+    "scope_zh": "$n=3$, 固定正整数 $m$, $k=mj^2$, $j$ 充分大",
+    "scope_en": "$n=3$, fixed positive integer $m$, $k=mj^2$ for sufficiently large $j$",
+    "brief_zh": "固定 $m$ 后, 对所有充分大的整数 $j$, 证明稿给出 $mj^2$ 个全等的凸拼块, 每块至多四条边.",
+    "brief_en": "For each fixed $m$, the draft gives $mj^2$ congruent convex pieces with at most four sides for every sufficiently large integer $j$.",
+    "statement_zh": "对每个正整数 $m$, 存在正整数 $j_0(m)$, 使得当整数 $j\\geqslant j_0(m)$ 时, 正三角形可以分成 $mj^2$ 个全等的三角形或凸四边形. 例如取 $m=7$ 时, 这一结论不能判定七等分或二十八等分是否可行.",
+    "statement_en": "For every positive integer $m$ there exists a positive integer $j_0(m)$ such that for every integer $j\\geqslant j_0(m)$ the equilateral triangle admits a dissection into $mj^2$ congruent triangles or congruent convex quadrilaterals. Taking $m=7$ does not decide whether 7 or 28 parts are possible.",
+    "method_zh": "把 $m$ 的奇数部分记作 $u$. 若 $u\\geqslant3$, 将 $u$ 个单位正三角形排成一行得到等腰梯形. 稿中对 Reid 猜想的证明给出, 正三角形的整数边长 $N$ 足够大时, 能用这种梯形铺满的充要条件是 $u\\mid N^2$. 按 $m$ 中因子 $2$ 的个数选择边长, 必要时沿对称轴平分每个梯形. 若 $u=1$, 直接用正三角形或其一半. 据 George Sicherman 的记录, Timothy Chow 借助 AI 得到过每个奇数 $u$ 至少能铺成某个正三角形的结论. N230 讨论所有充分大的允许边长. 对 $u=7$, Chris Cain 已给出从边长 $252$ 开始的构造, 边长须为 7 的倍数.",
+    "method_en": "Let $u$ be the odd part of $m$. For $u\\geqslant3$, a row of $u$ unit triangles forms an isosceles trapezoid. The proposed proof of Reid’s conjecture gives a tiling of an equilateral triangle of sufficiently large integral side $N$ by this trapezoid exactly when $u\\mid N^2$. The power of two in $m$ determines the scaling and whether each trapezoid is bisected along its axis. For $u=1$, use equilateral triangles or their halves. George Sicherman reports an AI-assisted result of Timothy Chow giving at least one triangle for each odd $u$. N230 treats every sufficiently large admissible side. For $u=7$, Chris Cain already gave a construction for multiples of 7 from side $252$ onward."
   }
 ]

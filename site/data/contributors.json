@@ -598,6 +598,11 @@
         "label_en": "Sources and credits",
         "label_zh": "构造与坐标的来源",
         "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/SOURCES.md"
+      },
+      {
+        "label_zh": "AI Proof Watch · 问题索引",
+        "label_en": "AI Proof Watch · Problem index",
+        "url": "https://aiproofwatch.com/problems/regular-polygons-congruent-dissections"
       }
     ],
     "short_en": "polygon-dissection",
@@ -1483,19 +1488,24 @@
         "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/lean/PrimeSigned.lean#L89-L101"
       },
       {
-        "label_zh": "nwsteg · 素数幂周期与定向",
-        "label_en": "nwsteg · Prime-power periods and orientations",
-        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/balance.md"
+        "label_zh": "nwsteg · 定向数目的同余式",
+        "label_en": "nwsteg · Orientation counts modulo a prime",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/9f1e3ed59f633875d8aa29024f94ac1dac70bae0/six/balance.md#L13-L51"
       },
       {
-        "label_zh": "普通分割的定向限制 · Lean 源码",
-        "label_en": "Orientations in ordinary dissections · Lean source",
-        "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/Balance.lean#L92-L110"
+        "label_zh": "普通分割 · Lean 陈述和证明",
+        "label_en": "Ordinary dissections · Lean statement and proof",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/9f1e3ed59f633875d8aa29024f94ac1dac70bae0/six/lean/Balance.lean#L124-L176"
       },
       {
         "label_zh": "带权覆盖的奇偶判据 · Lean 源码",
         "label_en": "Parity criterion for signed covers · Lean source",
         "url": "https://github.com/nwsteg/ngon-dissections/blob/d183fdbe366d7c01aa653b7d3f405297fedbf14c/six/lean/Powers.lean#L52-L61"
+      },
+      {
+        "label_zh": "nwsteg · 结果与方法出处",
+        "label_en": "nwsteg · Results and credits",
+        "url": "https://github.com/nwsteg/ngon-dissections/blob/d8d957a38a7c79d7fe90276c619f8292b2d82518/contribution/README.md"
       }
     ]
   },
@@ -1558,6 +1568,157 @@
         "label_zh": "Fermat · 有限增长估计",
         "label_en": "Fermat · Finite growth bound",
         "url": "https://github.com/eliottcassidy2000/each-problem/blob/1dfe4335395f93c030c6445e66c2b4e220066801/polygon-dissection/fermat-pd000-logarithmic-finite-growth-fence.md"
+      }
+    ]
+  },
+  {
+    "id": "nazarov-n230",
+    "name_zh": "Grok Bot (Nazarov 问题库 N230)",
+    "name_en": "Grok Bot (Nazarov collection, N230)",
+    "short_zh": "Grok Bot · N230",
+    "short_en": "Grok Bot · N230",
+    "handle": "paatai/nazarov-problems",
+    "period": "Dec 2026",
+    "roles": [
+      "generalization",
+      "restricted_theory"
+    ],
+    "summary_zh": "Paata Ivanisvili 整理的 Nazarov 问题库中, N230 收录了正三角形的梯形铺砌, 凸拼块和三角格限制, 以及矩形奇数等分的证明稿. 项目说明复核由 Grok Bot 使用 Grok Build 完成, 未经人工同行评审.",
+    "summary_en": "The Nazarov collection curated by Paata Ivanisvili includes manuscripts on trapezoid tilings of equilateral triangles, convex pieces, triangular grids and odd dissections of rectangles. The project reports automated checks by Grok Bot using Grok Build, without human peer review.",
+    "links": [
+      {
+        "label_zh": "N230 · 问题和文献",
+        "label_en": "N230 · Problem and references",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex"
+      },
+      {
+        "label_zh": "N230 · Reid 猜想及推论",
+        "label_en": "N230 · Reid’s conjecture and corollary",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L198-L217"
+      },
+      {
+        "label_zh": "N230 · 凸拼块定理 1 和 2",
+        "label_en": "N230 · Convex pieces, Theorems 1 and 2",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/paper/congruent-convex-pieces/main.tex#L56-L77"
+      },
+      {
+        "label_zh": "N230 · 三角格定理 A 和 B",
+        "label_en": "N230 · Triangular grid, Theorems A and B",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/paper/triangle-dissection/main.tex#L85-L104"
+      },
+      {
+        "label_zh": "N230 · 矩形证明稿",
+        "label_en": "N230 · Proof for rectangles",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/targets/odd-congruent-rectangle/constructor_A.md"
+      },
+      {
+        "label_zh": "N230 · 自动复核说明",
+        "label_en": "N230 · Automated reviews",
+        "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L354-L362"
+      }
+    ]
+  },
+  {
+    "id": "michael-levenkov",
+    "name_zh": "Michael Levenkov",
+    "name_en": "Michael Levenkov",
+    "short_zh": "Michael Levenkov",
+    "short_en": "Michael Levenkov",
+    "handle": "MichaelLevenkov",
+    "period": "Dec 2026",
+    "roles": [
+      "illustrated_report"
+    ],
+    "summary_zh": "发布正五边形四等分的图示, 报告每份 21 个区域和全图 288 刀. 尚待精确坐标和计数核验.",
+    "summary_en": "Posted a pentagon diagram reporting 21 regions per part and 288 cuts overall. Exact coordinates and counts await verification.",
+    "links": [
+      {
+        "label_zh": "Michael Levenkov · 21 个区域的报告",
+        "label_en": "Michael Levenkov · Report of 21 regions",
+        "url": "https://x.com/MichaelLevenkov/status/2138177006689030639"
+      },
+      {
+        "label_zh": "Michael Levenkov · 原图",
+        "label_en": "Michael Levenkov · Original image",
+        "url": "https://pbs.twimg.com/media/HaxUcS1aYAAemq5.jpg?name=orig"
+      }
+    ]
+  },
+  {
+    "id": "jiuliuzi018",
+    "name_zh": "久留紫",
+    "name_en": "jiuliuzi018",
+    "short_zh": "久留紫",
+    "short_en": "jiuliuzi018",
+    "handle": "jiuliuzi018",
+    "period": "Dec 2026",
+    "roles": [
+      "illustrated_report"
+    ],
+    "summary_zh": "图示如何通过删除边界点和线段, 再添加零宽线段, 讨论正五边形的单连通四等分. 采用非闭点集, 结论限于该约定.",
+    "summary_en": "Illustrated a proposal for four simply connected parts of a pentagon by removing boundary points and segments and adding zero-width segments. The parts use a nonclosed-set convention.",
+    "links": [
+      {
+        "label_zh": "久留紫 · 单连通点集",
+        "label_en": "jiuliuzi018 · Simply connected point sets",
+        "url": "https://x.com/jiuliuzi018/status/2137752457669460224"
+      },
+      {
+        "label_zh": "久留紫 · 原图与边界约定",
+        "label_en": "jiuliuzi018 · Diagram and boundary conventions",
+        "url": "https://pbs.twimg.com/media/HarSNU8bkAATlMd.jpg?name=orig"
+      }
+    ]
+  },
+  {
+    "id": "yuhan2680",
+    "name_zh": "yuhan2680",
+    "name_en": "yuhan2680",
+    "short_zh": "yuhan2680",
+    "short_en": "yuhan2680",
+    "handle": "yuhan2680",
+    "period": "Dec 2026",
+    "roles": [
+      "animation"
+    ],
+    "summary_zh": "制作正五边形四等分的 Manim 试拍场景, 演示绕偏心点旋转 144° 再作镜像的四点对应, 附中英文试录台词.",
+    "summary_en": "Created a Manim test scene for the pentagon showing four corresponding points under a 144° off-center rotation and reflection, with sample narration in Chinese and English.",
+    "links": [
+      {
+        "label_zh": "yuhan2680 · 中英文动画试作",
+        "label_en": "yuhan2680 · Bilingual animation test",
+        "url": "https://github.com/yuhan2680/PentagonFourEqualParts/tree/dd9deb00530980c3e12c8e2d19072cd6b4a0ce64"
+      }
+    ]
+  },
+  {
+    "id": "zixuan-he",
+    "name_zh": "Zixuan He",
+    "name_en": "Zixuan He",
+    "short_zh": "Zixuan He",
+    "short_en": "Zixuan He",
+    "handle": "WRS",
+    "period": "Dec 2026",
+    "roles": [
+      "restricted_theory"
+    ],
+    "summary_zh": "12 月 10 日的预印本讨论正三角形能否分为五个全等凸拼块, 通过枚举四边形的拼接方式和检验整条边的长度给出否定答案. 另有正方形中直角梯形的斜边配对和三角格上梯形铺砌的计数稿. 本站尚未独立复核这些证明.",
+    "summary_en": "A December 10 preprint rules out five congruent convex pieces in an equilateral triangle by enumerating quadrilateral arrangements and testing whole side lengths. Other manuscripts discuss pairing sloping sides of right trapezoids in squares and counting trapezoid tilings on triangular grids. These proofs await independent review here.",
+    "links": [
+      {
+        "label_zh": "Zixuan He · 五个凸拼块",
+        "label_en": "Zixuan He · Five convex pieces",
+        "url": "https://worldresearchstate.com/research/papers/WRS-P006018/v/1/"
+      },
+      {
+        "label_zh": "Zixuan He · 正方形中的斜边配对",
+        "label_en": "Zixuan He · Pairing sloping sides in a square",
+        "url": "https://worldresearchstate.com/research/papers/WRS-P006484/v/1/"
+      },
+      {
+        "label_zh": "Zixuan He · 三角格上的梯形铺砌计数",
+        "label_en": "Zixuan He · Counting trapezoid tilings on the triangular grid",
+        "url": "https://worldresearchstate.com/research/papers/WRS-P007621/v/1/"
       }
     ]
   }
