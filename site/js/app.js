@@ -390,6 +390,10 @@ function contributorSearchText(record) {
 
 function renderMiniSources(record, n, k) {
   const links = record.sources.filter(({pair}) => !pair || (pair[0] === n && pair[1] === k));
+  return sourceList(links);
+}
+
+function sourceList(links) {
   if (!links.length) return "";
   const items = links.map(s =>
     `<a class="quiet-link" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(pick(s, "label", state.lang))} ↗</a>`
@@ -468,6 +472,7 @@ function statusLabel(status) {
 
 function renderSourceLinks(sources) {
   if (!sources || !sources.length) return "";
+  if (sources.length > 3) return sourceList(sources);
   return sources
     .map(
       (s) =>

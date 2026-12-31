@@ -32,6 +32,14 @@ for (const [, mark, row, col] of chart.matchAll(/<use xlink:href="#case-([^"]+)"
 assert.equal(seen.size, 900, 'Missing chart cells');
 console.log('PASS: 840 mathematical cells and 60 conventions.', counts);
 
+// The proposed obstruction to connected interiors cannot displace Patrakeev's example.
+const triangleFive = engine.classifyCell(3, 5);
+const interiors = triangleFive.info.impossibility.find(r => r.id === 'imp-pullagurla-triangle-interior');
+assert.equal(interiors?.scope, 'restricted');
+assert.equal(interiors.covers_full_statement, false);
+assert.equal(triangleFive.status, 'explicit');
+assert.equal(engine.classifyCell(3, 5, { verifiedOnly: true }).status, 'explicit');
+
 // A restriction on convex or grid-aligned parts does not rule out arbitrary
 // parts. The large-square-multiple result supplies no threshold for the table.
 for (const [n, k, ids] of [

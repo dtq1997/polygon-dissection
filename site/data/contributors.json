@@ -1624,8 +1624,8 @@
       "generalization",
       "restricted_theory"
     ],
-    "summary_zh": "Paata Ivanisvili 整理的 Nazarov 问题库中, N230 收录了正三角形的梯形铺砌, 凸拼块和三角格限制, 以及矩形奇数等分的证明稿. 项目说明复核由 Grok Bot 使用 Grok Build 完成, 未经人工同行评审.",
-    "summary_en": "The Nazarov collection curated by Paata Ivanisvili includes manuscripts on trapezoid tilings of equilateral triangles, convex pieces, triangular grids and odd dissections of rectangles. The project reports automated checks by Grok Bot using Grok Build, without human peer review.",
+    "summary_zh": "Paata Ivanisvili 整理的 N230 收录了正三角形和矩形的分割研究. 修订稿引用dtq1997 的阶乘猜想, 也列出 Pullagurla 的五份反证稿, 注明只核对了陈述. 项目标明 Grok Bot 用 Grok Build 审查, 未经人工同行评审.",
+    "summary_en": "N230, curated by Paata Ivanisvili, covers triangle and rectangle dissections. The revision cites dtq1997’s factorial conjecture and notes that only the statement of Pullagurla’s five-part result was read. The project reports automated checks by Grok Bot using Grok Build, without human peer review.",
     "links": [
       {
         "label_zh": "N230 · 问题和文献",
@@ -1656,6 +1656,16 @@
         "label_zh": "N230 · 自动复核说明",
         "label_en": "N230 · Automated reviews",
         "url": "https://github.com/paatai/nazarov-problems/blob/17c220ff840850c7949b5fc9bca8d2bfe952c42d/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L354-L362"
+      },
+      {
+        "label_zh": "N230 修订稿 · 阶乘猜想与正三角形",
+        "label_en": "N230 revision · Factorial conjecture for the triangle",
+        "url": "https://github.com/paatai/nazarov-problems/blob/fd705bf38861437dc0b849cfe047639faf92f490/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L350-L356"
+      },
+      {
+        "label_zh": "N230 修订稿 · 仅核对陈述",
+        "label_en": "N230 revision · Statement only",
+        "url": "https://github.com/paatai/nazarov-problems/blob/fd705bf38861437dc0b849cfe047639faf92f490/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L111-L112"
       }
     ]
   },
@@ -1775,14 +1785,24 @@
         "label_zh": "Aditya Reddy Pullagurla · 连通开集五等分预印本",
         "label_en": "Aditya Reddy Pullagurla · Preprint on five connected open sets",
         "url": "https://doi.org/10.5281/zenodo.25775710"
+      },
+      {
+        "label_zh": "原文 · 定理 1 与推论 2",
+        "label_en": "Paper · Theorem 1 and Corollary 2",
+        "url": "https://zenodo.org/records/25775710/files/equilateral-triangle-five-congruent-connected.pdf?download=1"
+      },
+      {
+        "label_zh": "第 16 页 · Patrakeev 构造的对照检验",
+        "label_en": "Page 16 · Control using Patrakeev’s construction",
+        "url": "https://zenodo.org/records/25775710/files/equilateral-triangle-five-congruent-connected.pdf?download=1#page=16"
       }
     ],
     "name_zh": "Aditya Reddy Pullagurla",
     "name_en": "Aditya Reddy Pullagurla",
     "short_zh": "Aditya Reddy Pullagurla",
     "short_en": "Aditya Reddy Pullagurla",
-    "summary_zh": "12 月 30 日的预印本讨论正三角形五等分, 要求每份为连通开集的闭包. 作者报告了 AI 辅助的计算机反证. 本站尚未独立复核, 普通五等分构造不受影响.",
-    "summary_en": "A December 30 preprint studies five congruent connected open sets whose closures cover an equilateral triangle exactly. The author reports an AI-assisted computer argument, pending independent review here. The unrestricted five-part construction is unaffected."
+    "summary_zh": "研究 Patrakeev 的连通开集五等分问题. 预印本给出计算机辅助反证, 用本站复原的 Patrakeev 构造作对照. 证明与计算待独立复核.",
+    "summary_en": "Pullagurla proposes a computer-assisted negative answer to Patrakeev’s question on five connected open sets. The paper tests the atlas reconstruction of Patrakeev’s example as a control. Independent verification is pending."
   },
   {
     "id": "maximusmaximus",

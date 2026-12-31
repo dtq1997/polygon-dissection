@@ -1480,6 +1480,72 @@
     ]
   },
   {
+    "id": "imp-pullagurla-triangle-interior",
+    "scope": "restricted",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "aditya-pullagurla"
+    ],
+    "date": "2026-12-30",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    "title_zh": "正三角形五等分的内部连通性",
+    "title_en": "Connected interiors in a five-part dissection of an equilateral triangle",
+    "scope_zh": "$(3,5)$, 内部连通",
+    "scope_en": "$(3,5)$, connected interiors",
+    "brief_zh": "预印本主张, 若五个全等闭拼块恰好覆盖正三角形且内部两两不交, 则每份的内部都不连通.",
+    "brief_en": "The preprint claims that if five congruent closed parts with disjoint interiors tile an equilateral triangle, each interior is disconnected.",
+    "statement_zh": "Pullagurla 的定理 1 主张, 不存在五个两两不交的全等连通开集, 使其闭包的并恰为闭正三角形. 允许反射, 不限制边界形状. 推论 2 据此排除了每份内部连通的闭拼块, 特别是由简单多边形围成的区域.",
+    "statement_en": "Pullagurla’s Theorem 1 asserts that five pairwise disjoint congruent connected open sets cannot have closures whose union is a closed equilateral triangle. Reflections are allowed and boundaries are unrestricted. Corollary 2 excludes closed pieces with connected, pairwise disjoint interiors, including regions bounded by simple polygons.",
+    "restriction_zh": "Patrakeev 的五等分允许每份不连通. 这篇稿子也没有排除只靠点接触连通而内部不连通的情形.",
+    "restriction_en": "Patrakeev’s five-part construction allows disconnected parts. A closed part joined at points may be connected while its interior is disconnected. This case is outside the claim.",
+    "method_zh": "作者把三个顶角所在拼块的摆放归为四类, 再用位移界和有限细分逐类排除. 顶角论证把 Libra 的射线标记推广到开集. 原文也追溯到 dtq1997 对顶角处拼块的分析. 第 16 页用本站复原的 Patrakeev 坐标核对覆盖, 并指出哪一步需要连通性.",
+    "method_en": "The paper reduces the placements at the three corners to four families, then uses displacement bounds and finite subdivisions. The corner argument extends Libra’s ray marking to open sets and traces the idea to dtq1997’s work on the pieces at the corners. On page 16, the author uses the atlas coordinates of Patrakeev’s example to check coverage and isolate the role of connectedness.",
+    "formalization_note_zh": "作者披露 AI 辅助写作, 编程和审查. 本站核对了定理和推论的陈述, 以及引用的坐标版本. 证明和计算证书待独立复核. 本文未附完整形式化证明.",
+    "formalization_note_en": "The author reports AI assistance with writing, programming and review. We checked the statements and the cited coordinate version. We have not independently verified the full proof or replayed the certificates. The preprint supplies no full formalization.",
+    "sources": [
+      {
+        "label_zh": "Aditya Reddy Pullagurla · 连通开集五等分预印本",
+        "label_en": "Aditya Reddy Pullagurla · Preprint on five connected open sets",
+        "url": "https://doi.org/10.5281/zenodo.25775710"
+      },
+      {
+        "label_zh": "原文 · 定理 1 与推论 2",
+        "label_en": "Paper · Theorem 1 and Corollary 2",
+        "url": "https://zenodo.org/records/25775710/files/equilateral-triangle-five-congruent-connected.pdf?download=1"
+      },
+      {
+        "label_zh": "第 16 页 · Patrakeev 构造的对照检验",
+        "label_en": "Page 16 · Control using Patrakeev’s construction",
+        "url": "https://zenodo.org/records/25775710/files/equilateral-triangle-five-congruent-connected.pdf?download=1#page=16"
+      },
+      {
+        "label_zh": "Patrakeev 构造 · 论文所用的复原坐标",
+        "label_en": "Patrakeev’s construction · Reconstructed coordinates used in the paper",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/8e810ecad860ca72449ed6d233bb2cb40adda761/site/data/geometry/triangle-5-patrakeev.json"
+      },
+      {
+        "label_zh": "Libra · 顶角处的射线标记",
+        "label_en": "Libra · Ray marking at corners",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/20c253e6f6d43e15033f322436378116d00da147/triangle_more/result/partners.md"
+      },
+      {
+        "label_zh": "N230 修订稿 · 仅核对陈述",
+        "label_en": "N230 revision · Statement only",
+        "url": "https://github.com/paatai/nazarov-problems/blob/fd705bf38861437dc0b849cfe047639faf92f490/problems/N230-dividing-an-equilateral-triangle-into-n-congruen/problem.tex#L111-L112"
+      }
+    ]
+  },
+  {
     "id": "imp-davis-pentagon-interior",
     "scope": "restricted",
     "track": "ai_ladder",

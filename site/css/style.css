@@ -612,7 +612,7 @@ details[open] > summary { margin-bottom: 10px; }
   padding-left: 12px;
   border-left: 1px solid var(--border-strong);
 }
-.mini-links .quiet-link { overflow-wrap: anywhere; }
+.mini-links .quiet-link, .mini-sources .quiet-link { overflow-wrap: anywhere; }
 .contributor-card { scroll-margin-top: 88px; }
 .contributor-card:focus {
   outline: 2px solid var(--elem-ink);
@@ -2755,6 +2755,7 @@ details[open] > summary { margin-bottom: 10px; }
   font-size: 0.84rem;
 }
 
+.frontier-progress > .frontier-stmt { white-space: pre-line; }
 .frontier-progress {
   margin-top: 5px;
   overflow-wrap: anywhere;
