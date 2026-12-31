@@ -115,3 +115,49 @@ for (let n = 3; n <= 30; n++) for (let k = 1; k <= 30; k++) {
   if (direct) assert(engine.classifyCell(n, k, { topology: 'orientation_preserving', verifiedOnly: true }).matchesFilter);
 }
 console.log('PASS: interval endpoints, formalized placements and draft exclusions.');
+
+// The homepage uses the unfiltered table. Proof drafts do not belong
+// in the group without a general argument, and a verified result supersedes an old open note.
+const frontier = engine.frontierGroups();
+const listed = Object.values(frontier).flat().map(({ n, k }) => n + ',' + k);
+assert.equal(listed.length, new Set(listed).size, 'Duplicate frontier pair');
+for (const [status, pairs] of Object.entries(frontier)) {
+  for (const { n, k } of pairs) {
+    assert.equal(engine.classifyCell(n, k).status, status);
+    assert.equal(checked(n, k).status, 'unknown', 'Settled pair in the open list');
+  }
+}
+for (const oc of engine.openProblems.landmark_open_cases) {
+  const id = oc.n + ',' + oc.k;
+  assert(listed.includes(id), 'Retire or revise stale open note: ' + id);
+  assert.equal(engine.inspectCell(oc.n, oc.k).openCase, oc);
+  for (const lang of ['en','zh']) {
+    for (const field of ['status','progress','missing']) assert(oc[field+'_'+lang]?.trim(), id);
+    assert(oc.sources.some(s => s.url && s['label_'+lang]), 'Missing source: ' + id);
+  }
+}
+
+// Simulate retained notes for a solved, a draft and an undecided pair.
+// This also checks that the inspector cannot resurrect a retired note.
+const examples = [[5,4], [7,5], [5,6], [11,5], [3,7]];
+const fixtureRecord = (id, pair, level) => ({
+  id, level, scope: 'unconditional', contributors: [],
+  predicate: { type: 'explicit_pairs', pairs: [pair] },
+});
+const sample = new AtlasEngine({
+  meta: engine.meta, contributors: [], constructions: [], families: [],
+  existence: [fixtureRecord('proved', [5,4], 'Lv.2'), fixtureRecord('positive', [5,6], 'Lv.1')],
+  impossibility: [fixtureRecord('excluded', [7,5], 'Lv.2'), fixtureRecord('negative', [11,5], 'Lv.1')],
+  tableAnnotations: {lv0_table_records: []}, openProblems: {
+    general_problems: [{related_cells: examples}],
+    landmark_open_cases: examples.map(([n,k]) => ({n,k})),
+  },
+});
+assert.deepEqual(sample.frontierGroups(), {
+  unknown: [{n:3,k:7}], lv1: [{n:5,k:6}], impossible_provisional: [{n:11,k:5}], lv0: [],
+});
+for (const [n,k] of [[5,4], [7,5]]) {
+  assert.equal(sample.inspectCell(n,k).openCase, null);
+  assert.equal(sample.classifyCell(n,k,{topology:'open_noted'}).matchesFilter, false);
+}
+console.log('PASS: open cases, pending drafts, bilingual sources and retired notes.');

@@ -4,17 +4,17 @@
       "id": "op-characterization",
       "title_en": "Characterization and the factorial conjecture",
       "title_zh": "完整刻画与阶乘条件猜想",
-      "statement_en": "For $k\\geqslant5$, is dissection possible exactly when $\\gcd(n,k!)>1$, i.e. when $n$ has a prime divisor at most $k$? The weaker sufficiency question asks whether $\\gcd(n,k)>1$ always suffices.",
-      "statement_zh": "当 $k\\geqslant5$ 时, 可分是否等价于 $\\gcd(n,k!)>1$, 即 $n$ 有不超过 $k$ 的素因数? 较弱的充分性问题是 $\\gcd(n,k)>1$ 是否总能保证可分.",
-      "known_en": "The repository conjecture predicts yes for $(5,6)$ and no for $(7,6)$. The regular pentagon case $(5,6)$ has a public AI candidate proof awaiting verification in the model allowing disconnected pieces and whole-piece reflections, while the regular heptagon case $(7,6)$ remains open. Its negative direction for prime $n=p>k>4$ is Libra's prime-sided conjecture. Every pair $(n, k)$ with $k \\mid 4n$ or $n \\mid 2k$ is attainable, and asymptotic density-one results cover fixed ratio intervals $c \\leqslant k/n \\leqslant C$ on a set of rows $n$ of natural density $1$. Exceptional rows still contain open pairs. Libra has published an orientation-preserving existence argument for $(10,16)$. The argument awaits review. A public AI candidate proof (Lv.1) claims that $\\gcd(n,k)\\geqslant 2$ suffices in a model allowing disconnected polygonal unions and whole-piece reflections, and awaits verification.",
-      "known_zh": "本仓库猜想预测 $(5,6)$ 可分而 $(7,6)$ 不可分. 正五边形 $(5,6)$ 在允许不连通与整份反射的模型下已有公开 AI 候选证明稿待核, 正七边形 $(7,6)$ 仍未解决. 素数边 $n=p>k>4$ 时的不可分方向正是 Libra 的素数边猜想. 满足 $k \\mid 4n$ 或 $n \\mid 2k$ 的配对均已解决, 渐近结果在自然密度为 $1$ 的边数集合上覆盖任意固定比值区间 $c \\leqslant k/n \\leqslant C$, 但例外行中仍有未决配对. Libra 已公开 $(10,16)$ 的保向可分性证明稿, 论证仍待审阅. 另有公开 AI 候选证明 (Lv.1) 在允许不连通多边形并与整份反射的模型下主张 $\\gcd(n,k)\\geqslant 2$ 充分, 仍待核验.",
+      "statement_en": "For $k\\geqslant5$, is dissection possible exactly when $n$ has a prime divisor at most $k$, i.e. $\\gcd(n,k!)>1$? A draft proposes the sufficient condition $\\gcd(n,k)>1$. Even if confirmed, it would leave the coprime cases to be decided.",
+      "statement_zh": "当 $k\\geqslant5$ 时, 可分是否等价于 $n$ 有不超过 $k$ 的素因数, 即 $\\gcd(n,k!)>1$? 已有候选证明主张 $\\gcd(n,k)>1$ 就足以保证可分, 仍待复核. 即使它成立, 仍须处理 $n,k$ 互素的情形.",
+      "known_en": "For example, $(9,5)$ and $(7,6)$ are both coprime. Since $3\\mid9$ and $7>6$, the conjecture predicts yes for the former and no for the latter. Both remain open. The regular pentagon case $(5,6)$ has a public AI candidate proof awaiting verification in the model allowing disconnected pieces and whole-piece reflections. It is not covered by the noncoprime condition. Its negative direction for prime $n=p>k>4$ is Libra's prime-sided conjecture. Every pair $(n, k)$ with $k \\mid 4n$ or $n \\mid 2k$ is attainable, and Libra’s asymptotic draft covers fixed ratio intervals $c \\leqslant k/n \\leqslant C$ on a set of rows $n$ of natural density $1$. Exceptional rows still contain open pairs. Libra has published an orientation-preserving existence argument for $(10,16)$. The argument awaits review. A public AI candidate proof (Lv.1) claims that $\\gcd(n,k)\\geqslant 2$ suffices in a model allowing disconnected polygonal unions and whole-piece reflections, and awaits verification.",
+      "known_zh": "例如 $(9,5)$ 与 $(7,6)$ 都互素. 因为 $3\\mid9$ 而 $7>6$, 猜想预测前者可分, 后者不可分. 两题都缺一般解答. 正五边形 $(5,6)$ 在允许不连通与整份反射的模型下已有公开 AI 候选证明稿待核, 它不由不互素条件推出. 素数边 $n=p>k>4$ 时的不可分方向正是 Libra 的素数边猜想. 满足 $k \\mid 4n$ 或 $n \\mid 2k$ 的配对均已解决, Libra 的渐近证明稿在自然密度为 $1$ 的边数集合上覆盖任意固定比值区间 $c \\leqslant k/n \\leqslant C$, 但例外行中仍有未决配对. Libra 已公开 $(10,16)$ 的保向可分性证明稿, 论证仍待审阅. 另有公开 AI 候选证明 (Lv.1) 在允许不连通多边形并与整份反射的模型下主张 $\\gcd(n,k)\\geqslant 2$ 充分, 仍待核验.",
       "related_cells": [
         [
-          3,
-          7
+          5,
+          6
         ],
         [
-          5,
+          7,
           6
         ],
         [
@@ -22,12 +22,12 @@
           11
         ],
         [
-          7,
-          6
+          8,
+          5
         ],
         [
           9,
-          6
+          5
         ],
         [
           10,
@@ -77,6 +77,16 @@
           "label_en": "AI reference",
           "label_zh": "AI 参考说明",
           "url": "https://github.com/dtq1997/polygon-dissection/blob/7415f99f85f68fb9a48e7b130dd7cbd6db3653e1/proofs/pentagon-six-AI.md"
+        },
+        {
+          "label_zh": "Libra · 正九边形五等分",
+          "label_en": "Libra · Five parts of a nonagon",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/five/nine/README.md"
+        },
+        {
+          "label_zh": "Libra · 正七边形六等分",
+          "label_en": "Libra · Six parts of a heptagon",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/heptagon6/README.md"
         }
       ]
     },
@@ -84,21 +94,21 @@
       "id": "op-scale",
       "title_en": "Uniform Scaling Thresholds",
       "title_zh": "同时缩放的统一门槛",
-      "statement_en": "Denote by $A(k)$ the least positive integer such that $(nt, kt)$ is attainable for all integers $n \\geqslant 1$ and $t \\geqslant A(k)$ with $nt \\geqslant 3$. Does $A(3) = 2$ hold? The noncoprime conjecture is equivalent to $A(k) \\leqslant 2$ for every $k$.",
-      "statement_zh": "记 $A(k)$ 为最小正整数, 使得对任意满足 $t \\geqslant A(k)$ 与 $nt \\geqslant 3$ 的正整数 $n, t$, 正 $nt$ 边形均可 $kt$ 等分. 是否 $A(3) = 2$? 不互素猜想等价于对一切 $k$ 有 $A(k) \\leqslant 2$.",
-      "known_en": "$A(1)=A(2)=A(4)=1$. Libra's draft gives $2\\leqslant A(3)\\leqslant 3800$. Whether $A(3)=2$ remains open. Since $t\\geqslant 2$ implies $\\gcd(nt,kt)\\geqslant 2$, the public AI candidate proof (Lv.1, awaiting verification), if confirmed, would give $A(k)\\leqslant 2$ for every $k$ in the model allowing disconnected polygonal unions and whole-piece reflections. Combined with the existing lower bound $A(3)\\geqslant 2$, this would yield $A(3)=2$ in that model.",
-      "known_zh": "$A(1)=A(2)=A(4)=1$. Libra 的证明稿给出 $2\\leqslant A(3)\\leqslant 3800$. 是否 $A(3)=2$ 仍未解决. 因 $t\\geqslant 2$ 蕴含 $\\gcd(nt,kt)\\geqslant 2$, 公开 AI 候选证明 (Lv.1, 待核) 若获确认, 将在允许不连通多边形并与整份反射的模型下对一切 $k$ 给出 $A(k)\\leqslant 2$. 结合已有下界 $A(3)\\geqslant 2$, 可在该模型下推出 $A(3)=2$.",
+      "statement_en": "Let $A(k)$ be the least positive integer such that $(nt,kt)$ is attainable for all positive integers $n,t$ with $nt\\geqslant3$ and $t\\geqslant A(k)$. Is $A(3)=2$? The proposed noncoprime proof would imply this.",
+      "statement_zh": "令 $A(k)$ 为最小正整数, 使正 $nt$ 边形对一切满足 $nt\\geqslant3$, $t\\geqslant A(k)$ 的正整数 $n,t$ 都能分成 $kt$ 份. 是否 $A(3)=2$? 若不互素候选证明成立, 答案为是.",
+      "known_en": "$A(1)=A(2)=A(4)=1$. The regular pentagon cannot be trisected, so $A(3)\\geqslant2$. Libra gives $A(3)\\leqslant3800$ in a draft. To reach $2$, one must also cover every admissible side count for $2\\leqslant t<3800$. For instance, $t=2$ asks for six parts of every regular polygon with an even number of sides. The noncoprime conjecture is equivalent to $A(k)\\leqslant2$ for all positive integers $k$. Its proposed proof awaits review.",
+      "known_zh": "$A(1)=A(2)=A(4)=1$. 正五边形不能三等分, 故 $A(3)\\geqslant2$. Libra 的证明稿给出 $A(3)\\leqslant3800$. 要把上界降到 $2$, 还须覆盖 $2\\leqslant t<3800$ 的全部边数. 例如 $t=2$ 就要求每个偶数边正多边形都能六等分. 不互素猜想等价于对每个正整数 $k$ 都有 $A(k)\\leqslant2$. 其候选证明尚待复核.",
       "related_cells": [
         [
-          6,
-          9
-        ],
-        [
-          9,
+          14,
           6
         ],
         [
           10,
+          6
+        ],
+        [
+          9,
           6
         ],
         [
@@ -126,6 +136,16 @@
           "label_en": "Sources for the noncoprime draft",
           "label_zh": "不互素候选稿的方法出处",
           "url": "https://github.com/dtq1997/polygon-dissection/blob/b8f7449dd6b33c7a9961dd8d354efa050526df7a/proofs/uniform-gcd/README.md#相近结果与方法背景"
+        },
+        {
+          "label_zh": "Libra · 放大门槛",
+          "label_en": "Libra · Scaling bounds",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/families/%E6%89%A9%E5%B1%95/README.md"
+        },
+        {
+          "label_en": "RegularPolygon/Three.lean",
+          "label_zh": "Lean 源码 (Three.lean)",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/main/RegularPolygon/Three.lean"
         }
       ]
     },
@@ -135,19 +155,19 @@
       "title_zh": "一般可判定性",
       "statement_en": "Is there an algorithm that decides, given integers $n \\geqslant 3$ and $k \\geqslant 1$, whether a regular $n$-gon can be dissected into $k$ congruent polygonal parts? Equivalently, does there exist a computable upper bound $T(n, k)$ on the minimum number of triangles per part whenever a dissection exists?",
       "statement_zh": "是否存在算法判定任意给定的整数 $n \\geqslant 3$ 与 $k \\geqslant 1$ 能否实现全等分割? 这等价于问, 每当分割存在时, 每份所需最少三角形数是否存在可计算上界 $T(n, k)$?",
-      "known_en": "General decidability remains open. Libra gives a deterministic polynomial time algorithm permitted to answer undecided, leaving at most $O(N / \\log N)$ inputs uncertified as partitionable along each line $n + k = N$, including all genuinely impossible inputs.",
-      "known_zh": "一般可判定性未解. Libra 给出允许回答未判定的确定性多项式时间算法, 对每条 $n + k = N$, 含真无解在内未被判为可分的输入至多 $O(N / \\log N)$ 个.",
+      "known_en": "With a bound on the number of triangles per part, quantifier elimination over the reals decides feasibility. Increasing the bound eventually finds every yes instance. The difficulty is to guarantee termination on no instances as well. A separate algorithm in Libra’s draft always halts but may return “undecided”. On each line $n+k=N$, at most $O(N/\\log N)$ inputs are not certified as feasible, including all genuine no instances.",
+      "known_zh": "若限定每份至多用多少个三角形, 可以用实闭域的量词消去判定. 依次增大上限, 有解时总能停机. 无解时如何保证停机仍未知. Libra 的另一算法总会停机, 但允许回答未判定. 在每条 $n+k=N$ 上, 包括真正无解的输入在内, 未被判为可分的至多有 $O(N/\\log N)$ 个.",
       "related_cells": [
         [
           3,
           7
         ],
         [
-          5,
+          7,
           6
         ],
         [
-          7,
+          9,
           5
         ]
       ],
@@ -156,6 +176,11 @@
           "label_en": "Libra · algorithm and proof draft",
           "label_zh": "Libra · 算法与证明稿",
           "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/decidability/%E6%AF%8F%E6%9D%A1%E5%AF%B9%E8%A7%92%E7%BA%BF%E7%9A%84%E4%BE%8B%E5%A4%96%E4%B8%8A%E7%95%8C.md"
+        },
+        {
+          "label_zh": "Libra · 可判定性与算法的适用范围",
+          "label_en": "Libra · Scope of the decision procedures",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/decidability/README.md"
         }
       ]
     },
@@ -163,10 +188,10 @@
       "id": "op-connectivity",
       "title_en": "Connected and Simply Connected Dissections",
       "title_zh": "连通与单连通分割",
-      "statement_en": "For which $(n, k)$ does a non-elementary dissection exist in which every part is path-connected, interior-connected, or simply connected? Patrakeev asked in 2017 whether the closed equilateral triangle is the union of the closures of five pairwise disjoint congruent connected open sets.",
-      "statement_zh": "对哪些 $(n, k)$ 存在每份道路连通, 内部连通或单连通的非平凡分割? Patrakeev 在 2017 年问, 正三角形能否恰好由五个两两不交的全等连通开集的闭包覆盖?",
-      "known_en": "Path-connected constructions exist for $(5,4)$, $(10,8)$ and $(12,16)$. In particular, $(5,4)$ and $(10,8)$ attain the minimum of one connected component per closed part. Simply connected non-elementary tilings exist for $(6,ts^2)$ and Kuyanov's odd-glide families. A December 30 computer-assisted preprint by Aditya Reddy Pullagurla claims to exclude the five connected open sets even with reflections. It leaves out closed pieces connected only along their boundaries with disconnected interiors. This atlas checked the public abstract and scope only. The proof and computation await independent review. For $(5,4)$, an unreviewed public draft by OpenAI Codex and Cinna Davis, with no Lean proof, argues that each tile has disconnected interior regardless of the motions. This does not obstruct path connectivity of the closed tiles, since regions can meet at a point. Earlier arguments by cat-state for mirror-paired placements and for convex tiles await review. Starting from kermanx's path-connected construction, znhj reduced the interior component count per part from $91$ to $77$. For any two points in one closed part, znhj's exact Python calculation gives paths of at most $27$ segments in kermanx's construction and $28$ in znhj's, allowing passage through shared vertices. We reproduced both bounds. Neither is claimed to be minimal. Only kermanx's earlier bound of $44$ has a Lean proof. Prompted and guided by cat-state, Antigravity reduced the number of interior components of a path-connected part from $151$ to $84$ and then to $77$. The latter two closed parts have $19$ and $17$ holes, respectively. The latest version includes a Lean proof of path connectivity. Lattice Defect and Claude Opus 5.6 give another path-connected example with $171$ interior components per part. The atlas checked the exact coordinates of both examples but has not independently rebuilt either Lean proof. OpenAI Codex and Cinna Davis give path-connected constructions with $327$ and $363$ internal segments and respectively $70$ and $69$ interior components per part. They also give a family with a fixed mirror. Rotate one part by $72^\\circ$ about an off-center point, then reflect the pair. The argument that the dissection varies continuously with the rotation center awaits independent review. For the original four motions only, their drafts give $i\\geqslant8$ and $i+c\\geqslant10$, where $i$ and $c$ count components of the interior and of the closed part. A connected closed part therefore needs at least nine interior components under those motions. In response to radokirov’s question about simply connected parts for $(5,4)$, Cinna Davis posted an animation joining 11 groups of polygons by 13 zero-width segments and contracting the resulting closed set to a point. Eliott Cassidy’s project published an exact reconstruction credited to Lagrange. We checked the 294 convex polygons and 13 segments per part. The polygons form 11 hole-free components. Adding the segments makes the part contractible. The earlier 182-cut layout has three holes per part, which added segments cannot erase. A separate diagram by jiuliuzi018 starts with 18 components, removes points and segments to open four holes and joins the pieces with zero-width segments. The resulting parts are not closed. Simple connectivity using only closed polygons with nonempty interiors remains open.",
-      "known_zh": "已知 $(5,4), (10,8), (12,16)$ 有道路连通构造. 其中 $(5,4)$ 与 $(10,8)$ 均已达到每个闭拼块只有一个连通分支的最小值. $(6,ts^2)$ 与 Kuyanov 的奇数滑移反射族有单连通的非平凡铺砌. Aditya Reddy Pullagurla 于 12 月 30 日公开计算机辅助证明稿, 主张上述五个连通开集不存在. 这里允许反射. 若闭拼块只在边界相连而内部不连通, 该结论不适用. 本站仅核对了作者公开的摘要与适用范围, 未独立复核证明和计算. 对 $(5,4)$, OpenAI Codex 与 Cinna Davis 在公开证明稿中主张, 无论采用哪些运动, 每份的内部都不连通. 该稿待独立审阅, 尚无 Lean 证明. 这不妨碍闭拼块道路连通, 因为不同区域可在一点相接. cat-state 关于镜像配对和凸拼块的早期论证仍待审阅. znhj 从 kermanx 的道路连通构造出发, 将每份的内部分支数从 $91$ 减至 $77$. 按 znhj 的方法用 Python 精确复算, 在同一闭拼块内任取两点, kermanx 的方案至多用 $27$ 条线段即可连通, znhj 的方案至多用 $28$ 条, 均允许经过共用顶点. 这两个上界不表示最少段数. 只有 kermanx 原有的 $44$ 段上界有 Lean 证明. Antigravity 在 cat-state 的提示和指导下, 将每份有 $151$ 个内部分支的道路连通构造改进到 $84$ 个, 再到 $77$ 个. 后两版的闭拼块分别有 $19$ 和 $17$ 个洞. 新版另附道路连通性的 Lean 证明. Lattice Defect 与 Claude Opus 5.6 另给出每份有 $171$ 个内部分支的道路连通构造. 本站已复核两幅图的精确坐标, 尚未独立重编这两份 Lean 证明. OpenAI Codex 与 Cinna Davis 的两种构造中每份均道路连通, 用 $327$ 条和 $363$ 条内部线段时每份分别有 $70$ 个和 $69$ 个内部分支. 他们还给出一个固定镜轴的构造族, 取一份及其绕偏心点旋转 $72^\\circ$ 的像, 再将两份整体反射. 分割随旋转中心连续变化的论证仍待独立审阅. 仅对原图的四个运动, 他们的证明稿给出 $i\\geqslant8$ 和 $i+c\\geqslant10$, 其中 $i$ 为每份的内部分支数, $c$ 为闭拼块的连通分支数. 因此在这些运动下, 连通的闭拼块至少有九个内部分支. radokirov 问正五边形四等分能否做到每份单连通. Cinna Davis 的动画用 13 条零宽线段连接 11 组多边形, 并展示了把这一闭集收缩到一点的过程. Eliott Cassidy 的项目公布了一组署名 Lagrange 的精确重建坐标. 本站复算了每份的 294 个凸多边形和 13 条线段. 去掉线段有 11 个无洞分支, 加上线段后可缩. 这组多边形与 182 条切割线段的旧图不同. 旧图每份有 3 个洞, 单加线段无法消除. 久留紫另发图示, 从 18 个分支出发, 删去部分点和线段以打开四个洞, 再用零宽线段连接. 图中每份都不闭, 与上述闭集构造的边界约定不同. 只用有内点的闭多边形能否实现单连通仍未解决.",
+      "statement_en": "The regular pentagon admits four path-connected parts. Can they be simply connected using only closed polygons with nonempty interior? A draft claims to rule out connected interiors, a different requirement. A preprint also proposes a negative answer to Patrakeev’s question on five congruent connected open sets in a triangle.",
+      "statement_zh": "正五边形已有道路连通四等分. 若每份只由有内点的闭多边形组成, 能否做到单连通? 每份内部连通是另一个问题, 已有反证稿待核. Patrakeev 关于正三角形五个全等连通开集的问题也已有反证预印本.",
+      "known_en": "The general problem is to classify $(n,k)$ separately for path-connected parts, connected interiors and simply connected parts. Patrakeev asked in 2017 whether a closed equilateral triangle can be covered exactly by the closures of five pairwise disjoint congruent connected open sets. Path-connected constructions exist for $(5,4)$, $(10,8)$ and $(12,16)$. For integers $s\\geqslant2$ and $t\\geqslant1$, a regular hexagon can be tiled by $ts^2$ congruent simply connected concave hexagons. Kuyanov’s glide-reflection family also gives simply connected examples. A December 30 computer-assisted preprint by Aditya Reddy Pullagurla claims to exclude the five connected open sets even with reflections. It leaves out closed pieces connected only along their boundaries with disconnected interiors. This atlas checked the public abstract and scope only. The proof and computation await independent review. For $(5,4)$, an unreviewed public draft by OpenAI Codex and Cinna Davis, with no Lean proof, argues that each tile has disconnected interior regardless of the motions. This does not obstruct path connectivity of the closed tiles, since regions can meet at a point. Earlier arguments by cat-state for mirror-paired placements and for convex tiles await review. Starting from kermanx's path-connected construction, znhj reduced the interior component count per part from $91$ to $77$. For any two points in one closed part, znhj's exact Python calculation gives paths of at most $27$ segments in kermanx's construction and $28$ in znhj's, allowing passage through shared vertices. We reproduced both bounds. Neither is claimed to be minimal. Only kermanx's earlier bound of $44$ has a Lean proof. Prompted and guided by cat-state, Antigravity reduced the number of interior components of a path-connected part from $151$ to $84$ and then to $77$. The latter two closed parts have $19$ and $17$ holes, respectively. The latest version includes a Lean proof of path connectivity. Lattice Defect and Claude Opus 5.6 give another path-connected example with $171$ interior components per part. The atlas checked the exact coordinates of these constructions but did not independently rebuild the accompanying Lean proofs. OpenAI Codex and Cinna Davis give path-connected constructions with $327$ and $363$ internal segments and respectively $70$ and $69$ interior components per part. They also give a family with a fixed mirror. Rotate one part by $72^\\circ$ about an off-center point, then reflect the pair. The argument that the dissection varies continuously with the rotation center awaits independent review. For the original four motions only, their drafts give $i\\geqslant8$ and $i+c\\geqslant10$, where $i$ and $c$ count components of the interior and of the closed part. A connected closed part therefore needs at least nine interior components under those motions. In response to radokirov’s question about simply connected parts for $(5,4)$, Cinna Davis posted an animation joining 11 groups of polygons by 13 zero-width segments and contracting the resulting closed set to a point. Eliott Cassidy’s project published an exact reconstruction credited to Lagrange. We checked the 294 convex polygons and 13 segments per part. The polygons form 11 hole-free components. Adding the segments makes the part contractible. The earlier 182-cut layout has three holes per part, which added segments cannot erase. A separate diagram by jiuliuzi018 starts with 18 components, removes points and segments to open four holes and joins the pieces with zero-width segments. The resulting parts are not closed. Simple connectivity using only closed polygons with nonempty interiors remains open.",
+      "known_zh": "一般问题是分别刻画允许每份道路连通、内部连通或单连通的 $(n,k)$. Patrakeev 在 2017 年问, 正三角形能否由五个两两不交的全等连通开集的闭包恰好覆盖? 已知 $(5,4), (10,8), (12,16)$ 有道路连通构造. 对正整数 $s\\geqslant2$, $t\\geqslant1$, 正六边形可分成 $ts^2$ 个全等的单连通凹六边形. Kuyanov 的滑移反射构造也给出一族单连通实例. Aditya Reddy Pullagurla 于 12 月 30 日公开计算机辅助证明稿, 主张上述五个连通开集不存在. 这里允许反射. 若闭拼块只在边界相连而内部不连通, 该结论不适用. 本站仅核对了作者公开的摘要与适用范围, 未独立复核证明和计算. 对 $(5,4)$, OpenAI Codex 与 Cinna Davis 在公开证明稿中主张, 无论采用哪些运动, 每份的内部都不连通. 该稿待独立审阅, 尚无 Lean 证明. 这不妨碍闭拼块道路连通, 因为不同区域可在一点相接. cat-state 关于镜像配对和凸拼块的早期论证仍待审阅. znhj 从 kermanx 的道路连通构造出发, 将每份的内部分支数从 $91$ 减至 $77$. 按 znhj 的方法用 Python 精确复算, 在同一闭拼块内任取两点, kermanx 的方案至多用 $27$ 条线段即可连通, znhj 的方案至多用 $28$ 条, 均允许经过共用顶点. 这两个上界不表示最少段数. 只有 kermanx 原有的 $44$ 段上界有 Lean 证明. Antigravity 在 cat-state 的提示和指导下, 将每份有 $151$ 个内部分支的道路连通构造改进到 $84$ 个, 再到 $77$ 个. 后两版的闭拼块分别有 $19$ 和 $17$ 个洞. 新版另附道路连通性的 Lean 证明. Lattice Defect 与 Claude Opus 5.6 另给出每份有 $171$ 个内部分支的道路连通构造. 本站复核了这些构造的精确坐标, 未独立重编所附 Lean 证明. OpenAI Codex 与 Cinna Davis 的两种构造中每份均道路连通, 用 $327$ 条和 $363$ 条内部线段时每份分别有 $70$ 个和 $69$ 个内部分支. 他们还给出一个固定镜轴的构造族, 取一份及其绕偏心点旋转 $72^\\circ$ 的像, 再将两份整体反射. 分割随旋转中心连续变化的论证仍待独立审阅. 仅对原图的四个运动, 他们的证明稿给出 $i\\geqslant8$ 和 $i+c\\geqslant10$, 其中 $i$ 为每份的内部分支数, $c$ 为闭拼块的连通分支数. 因此在这些运动下, 连通的闭拼块至少有九个内部分支. radokirov 问正五边形四等分能否做到每份单连通. Cinna Davis 的动画用 13 条零宽线段连接 11 组多边形, 并展示了把这一闭集收缩到一点的过程. Eliott Cassidy 的项目公布了一组署名 Lagrange 的精确重建坐标. 本站复算了每份的 294 个凸多边形和 13 条线段. 去掉线段有 11 个无洞分支, 加上线段后可缩. 这组多边形与 182 条切割线段的旧图不同. 旧图每份有 3 个洞, 单加线段无法消除. 久留紫另发图示, 从 18 个分支出发, 删去部分点和线段以打开四个洞, 再用零宽线段连接. 图中每份都不闭, 与上述闭集构造的边界约定不同. 只用有内点的闭多边形能否实现单连通仍未解决.",
       "related_cells": [
         [
           3,
@@ -324,6 +349,26 @@
           "label_zh": "cat-state · 77 个内部分支的道路连通构造",
           "label_en": "cat-state · Path-connected construction with 77 interior components",
           "url": "https://github.com/cat-state/pent/blob/4b161bf9c27cc2eb7b48aa1e599103eabbb6e5906f4543d763161e6ed67d9c0e/lean/Pentagon.lean#L447-L467"
+        },
+        {
+          "label_en": "Weber, Prop. 2.2.10 & Ex. 2.2.2 (Oct 2025)",
+          "label_zh": "Weber 讲义命题 2.2.10 与例 2.2.2 (2025)",
+          "url": "https://scholarworks.iu.edu/iuswrrest/api/core/bitstreams/90973f1a-e66f-4a94-9b1a-02bf140c13fc/content#page=65"
+        },
+        {
+          "label_en": "yingqi-z20 (hexagon/squares.zh.md)",
+          "label_zh": "yingqi-z20 (hexagon/squares.zh.md)",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/hexagon/squares.zh.md"
+        },
+        {
+          "label_en": "Lean 4 · HexSquareFactor.lean",
+          "label_zh": "Lean 4 · HexSquareFactor.lean",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/main/RegularDissection/HexSquareFactor.lean"
+        },
+        {
+          "label_en": "Kuyanov’s pentagon",
+          "label_zh": "Kuyanov 的正五边形原图",
+          "url": "https://www.facebook.com/photo/?fbid=122205450044597369&set=pcb.122205450134597369"
         }
       ]
     },
@@ -331,11 +376,23 @@
       "id": "op-small-k",
       "title_en": "Small Values of $k$",
       "title_zh": "小份数的分类",
-      "statement_en": "Which regular $n$-gons admit dissections into $k = 5$, $6$, or $7$ congruent parts? Beyond $n = 3$, can any odd $n$ not divisible by $5$ be dissected into $5$ parts? Can a regular pentagon be divided into $6$ parts, or an equilateral triangle into $7$?",
-      "statement_zh": "哪些正 $n$ 边形能作 5 等分, 6 等分或 7 等分? 除 $n = 3$ 外, 是否存在不被 5 整除的奇数边正多边形能五等分? 正五边形能否六等分, 正三角形能否七等分?",
-      "known_en": "Trisection ($k = 3$) is completely classified, and $k = 4$ is possible for all $n \\geqslant 3$. For $k = 5$, $(3, 5)$ and $(6, 5)$ are known. Libra published a Lean 4 proof excluding $(7,5)$ and computer-assisted proof drafts excluding $(11,5)$ and $(13,5)$. Libra now lists $(17,5)$ among the draft impossibility proofs. Preliminary arguments for $(19,5)$, $(23,5)$ and $(29,5)$ await independent checks of the shared reductions and calculations. Libra still lists all three as open. For two specified placements of five congruent parts in a regular nonagon, the coverage fraction can approach 1 arbitrarily closely. Whether an exact dissection exists remains open. For prime $p$ and even $4\\leqslant k < p$, nwsteg gives two results. For each target fraction below one, a single list of $k$ motions works for the regular $p$-gon and $2p$-gon. With separate prototypes, both packings have disjoint interiors and beat the target. The same motions also admit different patterns with signed integer weights. Every point of nonzero weight must land in the target under every motion. Off finitely many lines the total weight equals the target indicator. For the regular $p$-gon and a positive integer $q$, such a signed cover with all direct relative rotation angles multiples of $2\\pi/q$ exists exactly when $p$ divides $q$. The packings may leave gaps and the signed covers allow cancellation. Exact ordinary dissections remain a separate question.",
-      "known_zh": "三等分已完全分类, 四等分对一切 $n \\geqslant 3$ 均成立. 五等分已知 $(3, 5)$ 与 $(6, 5)$. Libra 公开了 $(7,5)$ 不可分的 Lean 4 证明及 $(11,5)$ 和 $(13,5)$ 不可分的计算机辅助证明稿. 作者现将 $(17,5)$ 列入不可分性证明稿. $(19,5)$, $(23,5)$ 和 $(29,5)$ 各有反证初稿. 共同归约与计算仍待独立复核, Libra 把三题都列为未解. 正九边形五等分有两种指定摆法可以使覆盖率任意接近 1. 尚不知是否存在精确分割. 对素数 $p$ 和偶数 $4\\leqslant k < p$, nwsteg 的公开稿给出两项结果. 给定任意小于 1 的覆盖率目标, 正 $p$ 边形和正 $2p$ 边形可共用一组 $k$ 个运动, 各选一个拼块, 使内部两两不交且覆盖率均超过目标. 同一组运动也可用于整数权覆盖. 这时可另选图样, 允许负权, 每个非零权点在每次运动后都须落在母图内. 除有限条直线外, 各份权重之和等于母图的示性函数. 对正 $p$ 边形, 存在这种带权覆盖且同向放置间的相对转角均为 $2\\pi/q$ 的整数倍, 当且仅当正整数 $q$ 被 $p$ 整除. 普通摆放仍允许空隙, 带权覆盖又允许相消, 因而都没有给出一般的精确等分.",
+      "statement_en": "Which regular polygons admit $5$, $6$ or $7$ parts? Lean rules out five parts of a heptagon. Six parts remain open, as do five parts of a nonagon and seven parts of a triangle. A draft for six parts of a pentagon allows disconnected pieces and awaits review.",
+      "statement_zh": "哪些正多边形可分成 $5$, $6$ 或 $7$ 份? 正七边形五等分已由 Lean 排除, 六等分仍未决. 正九边形五等分和正三角形七等分也缺一般解答. 正五边形六等分已有允许不连通的候选证明, 尚待复核.",
+      "known_en": "Beyond $n=3$, can any regular polygon with an odd number of sides not divisible by $5$ be divided into five congruent parts? Trisection ($k = 3$) is completely classified, and $k = 4$ is possible for all $n \\geqslant 3$. For $k = 5$, $(3, 5)$ and $(6, 5)$ are known. Libra published a Lean 4 proof excluding $(7,5)$ and computer-assisted proof drafts excluding $(11,5)$ and $(13,5)$. Libra now lists $(17,5)$ among the draft impossibility proofs. Preliminary arguments for $(19,5)$, $(23,5)$ and $(29,5)$ await independent checks of the shared reductions and calculations. Libra still lists all three as open. For two specified placements of five congruent parts in a regular nonagon, the coverage fraction can approach 1 arbitrarily closely. Whether an exact dissection exists remains open. For prime $p$ and even $4\\leqslant k < p$, nwsteg gives two results. For each target fraction below one, a single list of $k$ motions works for the regular $p$-gon and $2p$-gon. With separate prototypes, both packings have disjoint interiors and beat the target. The same motions also admit different patterns with signed integer weights. Every point of nonzero weight must land in the target under every motion. Off finitely many lines the total weight equals the target indicator. For the regular $p$-gon and a positive integer $q$, such a signed cover with all direct relative rotation angles multiples of $2\\pi/q$ exists exactly when $p$ divides $q$. The packings may leave gaps and the signed covers allow cancellation. Exact ordinary dissections remain a separate question.",
+      "known_zh": "除 $n=3$ 外, 是否存在不被 $5$ 整除的奇数边正多边形能五等分? 三等分已完全分类, 四等分对一切 $n \\geqslant 3$ 均成立. 五等分已知 $(3, 5)$ 与 $(6, 5)$. Libra 公开了 $(7,5)$ 不可分的 Lean 4 证明及 $(11,5)$ 和 $(13,5)$ 不可分的计算机辅助证明稿. 作者现将 $(17,5)$ 列入不可分性证明稿. $(19,5)$, $(23,5)$ 和 $(29,5)$ 各有反证初稿. 共同归约与计算仍待独立复核, Libra 把三题都列为未解. 正九边形五等分有两种指定摆法可以使覆盖率任意接近 1. 尚不知是否存在精确分割. 对素数 $p$ 和偶数 $4\\leqslant k < p$, nwsteg 的公开稿给出两项结果. 给定任意小于 1 的覆盖率目标, 正 $p$ 边形和正 $2p$ 边形可共用一组 $k$ 个运动, 各选一个拼块, 使内部两两不交且覆盖率均超过目标. 同一组运动也可用于整数权覆盖. 这时可另选图样, 允许负权, 每个非零权点在每次运动后都须落在母图内. 除有限条直线外, 各份权重之和等于母图的示性函数. 对正 $p$ 边形, 存在这种带权覆盖且同向放置间的相对转角均为 $2\\pi/q$ 的整数倍, 当且仅当正整数 $q$ 被 $p$ 整除. 普通摆放仍允许空隙, 带权覆盖又允许相消, 因而都没有给出一般的精确等分.",
       "related_cells": [
+        [
+          8,
+          5
+        ],
+        [
+          9,
+          5
+        ],
+        [
+          7,
+          6
+        ],
         [
           3,
           7
@@ -346,14 +403,6 @@
         ],
         [
           7,
-          5
-        ],
-        [
-          7,
-          6
-        ],
-        [
-          9,
           5
         ],
         [
@@ -456,6 +505,31 @@
           "label_zh": "Libra · 12 月 31 日复核范围",
           "label_en": "Libra · Scope of the December 31 checks",
           "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
+        },
+        {
+          "label_en": "Lean 4 · Hepta.not_five",
+          "label_zh": "Lean 4 · Hepta.not_five",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/fd1469c2ff08a2f87818a9af66350a460bdbe92e/heptagon5/formal/Hepta/DualAll.lean#L60-L61"
+        },
+        {
+          "label_en": "AI reference",
+          "label_zh": "AI 参考说明",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/7415f99f85f68fb9a48e7b130dd7cbd6db3653e1/proofs/pentagon-six-AI.md"
+        },
+        {
+          "label_zh": "Libra · 五等分的复核范围",
+          "label_en": "Libra · Review status for five parts",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/five/README.md"
+        },
+        {
+          "label_zh": "Libra · 正九边形五等分",
+          "label_en": "Libra · Five parts of a nonagon",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/five/nine/README.md"
+        },
+        {
+          "label_zh": "Libra · 正七边形六等分",
+          "label_en": "Libra · Six parts of a heptagon",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/heptagon6/README.md"
         }
       ]
     },
@@ -463,10 +537,10 @@
       "id": "op-complexity-explicit",
       "title_en": "Minimal Complexity and Explicit Constructions",
       "title_zh": "最小复杂度与显式构造",
-      "statement_en": "For $(5,4)$ and $(10,8)$, one connected component per closed part is already attained. What is the minimum number of closed components per part for other feasible pairs such as $(7,4)$, $(8,6)$ and $(12,9)$? For all these pairs, how few simple polygons suffice per part? How few internal segments suffice for $(5,4)$? Can the non-constructive four-part proof for odd $n\\geqslant11$ be made explicit with low complexity?",
-      "statement_zh": "$(5,4)$ 与 $(10,8)$ 已达到每个闭拼块只有一个连通分支的最小值. 对 $(7,4), (8,6), (12,9)$ 等其他可分情形, 每个闭拼块最少有几个连通分支? 对上述各组参数, 每份最少需要几个简单多边形? $(5,4)$ 最少需要多少条内部线段? 奇数 $n\\geqslant11$ 的非构造性四等分证明能否给出复杂度低的显式构造?",
-      "known_en": "For $(5,4)$, OpenAI Codex and Cinna Davis give a 168-cut construction. Their computer-assisted draft gives a lower bound of 19, allowing reflections and disconnected parts. A straight cut continues through junctions but stops at gaps. Outer sides do not count. The draft lower bound rises to 66 cuts for the original four motions and to 67 if, in addition, every seam is parallel to a pentagon axis or side. With at most 167 cuts, suppose one reflection exchanges both pairs and a rotation takes a part to one in the other pair. The authors list 14,021 candidate centers in their normalization for a 144° turn. For a 72° turn they bound the number of possible distances from the center to the mirror by 25,077. These are necessary conditions only. With fifth roots of unity as vertices and one reference part, the drafts bound the order of the group generated by the tenth roots and the coefficients $u$ of the four linear parts $z\\mapsto uz$ or $z\\mapsto u\\bar z$ by $10\\lfloor(M+5)/5\\rfloor$ for $M$ cuts, at most $340$ if $M<168$. These bounds lack independent verification. The $(10,8)$ constructions trade off piece count against connectivity through vertices. For $(9,27)$, seven vertices are necessary and sufficient for simple equilateral tiles. If each part consists of $t$ nondegenerate closed triangles with disjoint interiors, Libra’s Lean proof gives $kt\\geqslant n-2$. For $k\\geqslant3$ it gives $kt\\geqslant n$, and for $k\\nmid 2n$ it also gives $(k-1)t\\geqslant n-3$. When $k\\mid2n$, the minimum values of $t$ for $k=1$, $k=2$ and $k\\geqslant3$ are $n-2$, $\\lceil(n-2)/2\\rceil$ and $\\lceil n/k\\rceil$, respectively.",
-      "known_zh": "对 $(5,4)$, OpenAI Codex 与 Cinna Davis 给出的构造使用了 168 条内部线段. 他们的计算机辅助证明稿主张, 即使允许反射和不连通的拼块, 也至少需要 19 条内部线段. 直线分界经过交点不断开, 遇缺口才断开, 外边不计. 固定原图的四个运动时下界为 66 条, 再要求每条分界线均平行于五边形的某条对称轴或边时为 67 条. 若内部线段不超过 167 条, 同一反射交换两对拼块, 且旋转能把一份送到另一对中的一份, 则作者在归一化后对 144° 旋转列出 14021 个候选中心. 对 72° 旋转, 中心到镜轴的距离至多有 25077 个候选值. 这些筛选只给出必要条件. 取五次单位根为顶点, 以一份为参照. 设内部线段数为 $M$, 草稿给出十次单位根与四个运动的线性部分 $z\\mapsto uz$ 或 $z\\mapsto u\\bar z$ 的系数 $u$ 所生成群的阶数上界 $10\\lfloor(M+5)/5\\rfloor$. 若 $M<168$, 则至多为 $340$. 这些界尚未得到独立核实. $(10,8)$ 的不同构造在小块数与经顶点连通之间有所取舍. 对 $(9,27)$ 的简单等边多边形拼块, 每份至少有七个顶点, 且此界可达. 若每份恰由 $t$ 个内部两两不交的非退化闭三角形拼成, Libra 的 Lean 证明给出 $kt\\geqslant n-2$. 当 $k\\geqslant3$ 时有 $kt\\geqslant n$. 当 $k\\nmid 2n$ 时另有 $(k-1)t\\geqslant n-3$. 当 $k\\mid2n$ 时, 对 $k=1$, $k=2$, $k\\geqslant3$ 三种情形, 最小的 $t$ 依次为 $n-2$, $\\lceil(n-2)/2\\rceil$, $\\lceil n/k\\rceil$.",
+      "statement_en": "A regular pentagon can be cut into four parts with $168$ internal segments. Can one use fewer? For $(7,4),(8,6),(12,9)$, what is the minimum number of connected components per closed part? For these pairs and $(5,4),(10,8)$, how few simple polygons suffice per part? For odd $n\\geqslant11$, is there a low-complexity explicit dissection into four parts?",
+      "statement_zh": "正五边形四等分已有 $168$ 条内部线段的构造. 能否更少? 对 $(7,4),(8,6),(12,9)$, 每个闭拼块至少有几个连通分支? 对这些分割以及 $(5,4),(10,8)$, 每份最少需要几个简单多边形? 对奇数 $n\\geqslant11$, 能否给出复杂度低的显式四等分?",
+      "known_en": "Path-connected parts are possible for both $(5,4)$ and $(10,8)$. For $(5,4)$, OpenAI Codex and Cinna Davis give a 168-cut construction. Their computer-assisted draft gives a lower bound of 19, allowing reflections and disconnected parts. A straight cut continues through junctions but stops at gaps. Outer sides do not count. The draft lower bound rises to 66 cuts for the original four motions and to 67 if, in addition, every seam is parallel to a pentagon axis or side. With at most 167 cuts, suppose one reflection exchanges both pairs and a rotation takes a part to one in the other pair. The authors list 14,021 candidate centers in their normalization for a 144° turn. For a 72° turn they bound the number of possible distances from the center to the mirror by 25,077. These are necessary conditions only. With fifth roots of unity as vertices and one reference part, the drafts bound the order of the group generated by the tenth roots and the coefficients $u$ of the four linear parts $z\\mapsto uz$ or $z\\mapsto u\\bar z$ by $10\\lfloor(M+5)/5\\rfloor$ for $M$ cuts, at most $340$ if $M<168$. These bounds lack independent verification. The $(10,8)$ constructions trade off piece count against connectivity through vertices. For $(9,27)$, seven vertices are necessary and sufficient for simple equilateral tiles. If each part consists of $t$ nondegenerate closed triangles with disjoint interiors, Libra’s Lean proof gives $kt\\geqslant n-2$. For $k\\geqslant3$ it gives $kt\\geqslant n$, and for $k\\nmid 2n$ it also gives $(k-1)t\\geqslant n-3$. When $k\\mid2n$, the minimum values of $t$ for $k=1$, $k=2$ and $k\\geqslant3$ are $n-2$, $\\lceil(n-2)/2\\rceil$ and $\\lceil n/k\\rceil$, respectively.",
+      "known_zh": "$(5,4)$ 与 $(10,8)$ 均可做到每份道路连通. 对 $(5,4)$, OpenAI Codex 与 Cinna Davis 给出的构造使用了 168 条内部线段. 他们的计算机辅助证明稿主张, 即使允许反射和不连通的拼块, 也至少需要 19 条内部线段. 直线分界经过交点不断开, 遇缺口才断开, 外边不计. 固定原图的四个运动时下界为 66 条, 再要求每条分界线均平行于五边形的某条对称轴或边时为 67 条. 若内部线段不超过 167 条, 同一反射交换两对拼块, 且旋转能把一份送到另一对中的一份, 则作者在归一化后对 144° 旋转列出 14021 个候选中心. 对 72° 旋转, 中心到镜轴的距离至多有 25077 个候选值. 这些筛选只给出必要条件. 取五次单位根为顶点, 以一份为参照. 设内部线段数为 $M$, 草稿给出十次单位根与四个运动的线性部分 $z\\mapsto uz$ 或 $z\\mapsto u\\bar z$ 的系数 $u$ 所生成群的阶数上界 $10\\lfloor(M+5)/5\\rfloor$. 若 $M<168$, 则至多为 $340$. 这些界尚未得到独立核实. $(10,8)$ 的不同构造在小块数与经顶点连通之间有所取舍. 对 $(9,27)$ 的简单等边多边形拼块, 每份至少有七个顶点, 且此界可达. 若每份恰由 $t$ 个内部两两不交的非退化闭三角形拼成, Libra 的 Lean 证明给出 $kt\\geqslant n-2$. 当 $k\\geqslant3$ 时有 $kt\\geqslant n$. 当 $k\\nmid 2n$ 时另有 $(k-1)t\\geqslant n-3$. 当 $k\\mid2n$ 时, 对 $k=1$, $k=2$, $k\\geqslant3$ 三种情形, 最小的 $t$ 依次为 $n-2$, $\\lceil(n-2)/2\\rceil$, $\\lceil n/k\\rceil$.",
       "related_cells": [
         [
           5,
@@ -573,8 +647,8 @@
       "id": "op-corner-count",
       "title_en": "How few boundary corners can each part have?",
       "title_zh": "每份最少有多少个边界拐角?",
-      "statement_en": "Remove seams within each part and count corners along the outer boundary and the boundaries of holes, skipping straight continuations. Where several regions meet only at a point, count each occupied sector whose angle differs from $180^\\circ$ once. For each feasible $(n,k)$, what is the minimum count?",
-      "statement_zh": "去掉同一份内的拼接线, 沿外边界和孔边界计拐角, 直线延续不计. 若几个区域只在一点相接, 每个角度不等于 $180^\\circ$ 的占据扇区各算一次. 对每个可分的 $(n,k)$, 这个数的最小值是多少?",
+      "statement_en": "A four-part dissection of a regular pentagon attains $133$ corners per part. The minimum is unknown. Remove seams within each part and count corners along the outer boundary and the boundaries of holes, skipping straight continuations. Where several regions meet only at a point, count each occupied sector whose angle differs from $180^\\circ$ once. For each feasible $(n,k)$, what is the minimum count?",
+      "statement_zh": "正五边形四等分已有每份 $133$ 个拐角的构造, 最小值未知. 去掉同一份内的拼接线, 沿外边界和孔边界计拐角, 直线延续不计. 若几个区域只在一点相接, 每个角度不等于 $180^\\circ$ 的占据扇区各算一次. 对每个可分的 $(n,k)$, 这个数的最小值是多少?",
       "known_en": "Using the counting rule proposed by Tadej Petrič in GitHub issue #5, the smallest count among the $(5,4)$ layouts checked here is 133 corners at 114 distinct locations per part in the 182-cut layout by OpenAI Codex and Cinna Davis. The original layout has 151 corners at 135 locations per part. The 168-cut layout has 152 at 117. The 182-cut layout has 132 directed boundary runs because collinear continuations within one interior component can form one run. Two occupied sectors turn at one contact point, accounting for the extra corner. The global minimum remains unknown. Michael Levenkov’s diagram lists 187 corners per part. It is unclear whether the same counting convention was used.",
       "known_zh": "按 Tadej Petrič 在 GitHub 议题 #5 中提出的规则, 在本站已核算拐角数的正五边形四等分构造中, 每份拐角最少的是 OpenAI Codex 与 Cinna Davis 的 182 条内部线段方案, 共 133 个拐角, 分布在 114 个位置. 原图每份有 151 个拐角, 分布在 135 个位置. 168 条内部线段方案则有 152 个拐角, 分布在 117 个位置. 在 182 条内部线段的方案中, 作者把同一内部分支中共线延续的边合为一段, 得到每份 132 段有向边界. 在其中一个接触点, 两个扇区都发生转折, 所以拐角数多一. 全局最小值仍未知. Michael Levenkov 的图中标出每份 187 个拐角, 尚未核实是否采用相同计数方法.",
       "related_cells": [
@@ -628,10 +702,10 @@
     },
     {
       "id": "op-pentagon-windows",
-      "title_en": "Can one get below 26 interior components per part?",
-      "title_zh": "正五边形四等分能否少于每份 26 个内部分支?",
-      "statement_en": "Allowing arbitrary whole-part motions and no prescribed windows, can each part have at most 25 interior components?",
-      "statement_zh": "不指定局部改动范围, 允许任意整体运动时, 每份的内部分支数能否不超过 25?",
+      "title_en": "Interior components in a four-part dissection of a regular pentagon",
+      "title_zh": "正五边形四等分的内部分支数",
+      "statement_en": "How few interior components can each part have under arbitrary whole-part motions? A verified example attains $26$. Michael Levenkov reports $21$ regions per part. Exact coordinates and a count under the same convention are still needed.",
+      "statement_zh": "允许任意整体运动时, 每份最少有几个内部分支? 已核构造达到 $26$ 个. Michael Levenkov 报告每份 $21$ 个区域, 尚缺可复核的精确坐标和同一规则下的计数.",
       "known_en": "On December 30 Michael Levenkov posted a diagram reporting 21 regions per part and 288 cuts overall. Exact coordinates and counting conventions remain unchecked. Among the examples verified here, the smallest count is 26 interior components per part. OpenAI Codex and Cinna Davis give such an example with 255 internal segments. Their draft fixes the four motions and the exterior of 14 windows. Within these windows it claims at least 26 regions and at least eight smaller than $1/400$ of the pentagon per part. At 26 regions it claims at least 255 segments. With exactly eight small regions too, it gives unattained total seam length infima of about 29.6658 side lengths for a budget of 255 segments and 29.5309 without a finite budget. These are draft bounds for that family only.",
       "known_zh": "Michael Levenkov 于 12 月 30 日贴图报告每份 21 个区域, 全图 288 刀. 目前只有图示, 尚未核对精确坐标和计数方法. 本站核过的实例中每份最少有 26 个内部分支. OpenAI Codex 与 Cinna Davis 给出的这一例共有 255 条内部线段. 其证明稿固定四个运动及 14 个窗口外的原型, 主张在这些限制下每份至少有 26 个内部分支, 至少 8 个面积小于母图的 $1/400$. 恰有 26 个分支时至少要 255 条线段. 若还有恰好 8 个小分支, 以母图边长为单位, 总分割线长在至多 255 条线段时和不设条数上限时的下确界分别约为 29.6658 和 29.5309, 均不取到. 这些界只见于该族的证明稿.",
       "related_cells": [
@@ -842,10 +916,10 @@
       "id": "op-square-seven",
       "title_en": "Nonrectangular polygonal tiles at seven or nine copies",
       "title_zh": "正方形七等分或九等分中的非矩形拼块",
-      "statement_en": "Can a square be tiled with seven or nine congruent nonrectangular simple polygons if convexity is dropped?",
-      "statement_zh": "去掉凸性要求, 正方形能否分为七个或九个全等的非矩形简单多边形?",
-      "known_en": "The published convex result does not address this. Wuyouqwq treats seven orthogonal polygonal discs and gives necessary conditions otherwise. Separately, fransys-code reports no nonrectangular solution with 5, 7 or 9 copies of an edge-connected polyomino of at most 24 cells. Claude assisted with the code. The search has not been independently rerun here and says nothing beyond its bounds. Both the N230 and Wuyouqwq manuscripts on odd dissections of rectangles assume convex pieces.",
-      "known_zh": "已发表的凸拼块结论不回答此题. Wuyouqwq 的手稿讨论七个正交简单多边形, 并给出非正交时的必要条件. 另据 fransys-code 的计算报告, 至多 24 格的共边连通非矩形多连方拼块没有 5, 7 或 9 份铺满矩形的解. Claude 协助编写代码. 本站未独立复算, 不外推到搜索范围以外. Nazarov 问题库 N230 和 Wuyouqwq 的两份矩形奇数等分稿均要求拼块为凸集.",
+      "statement_en": "Can a square be tiled by seven or nine congruent nonrectangular simple polygons? Convex tiles are ruled out. For seven copies, Wuyouqwq’s manuscript also excludes tiles whose sides run in just two perpendicular directions.",
+      "statement_zh": "正方形能否分成七个或九个全等的非矩形简单多边形? 凸拼块已被排除. 对七等分, Wuyouqwq 的手稿还排除了所有边只取两个互相垂直方向的拼块.",
+      "known_en": "For seven nonorthogonal copies Wuyouqwq gives necessary conditions, leaving some cases open. Separately, fransys-code reports no nonrectangular solution with 5, 7 or 9 copies of an edge-connected polyomino of at most 24 cells. Claude assisted with the code. The search has not been independently rerun here and says nothing beyond its bounds. Both the N230 and Wuyouqwq manuscripts on odd dissections of rectangles assume convex pieces.",
+      "known_zh": "七等分时, Wuyouqwq 还给出了非正交简单多边形的必要条件, 但未排尽所有情形. 另据 fransys-code 的计算报告, 至多 24 格的共边连通非矩形多连方拼块没有 5, 7 或 9 份铺满矩形的解. Claude 协助编写代码. 本站未独立复算, 不外推到搜索范围以外. Nazarov 问题库 N230 和 Wuyouqwq 的两份矩形奇数等分稿均要求拼块为凸集.",
       "related_cells": [
         [
           4,
@@ -902,8 +976,8 @@
       "id": "op-interior-center",
       "title_en": "Can one tile contain a neighborhood of the center?",
       "title_zh": "能否让一份包含母图中心的一个邻域?",
-      "statement_en": "Fedor Nilov asked which regular polygons admit such a dissection. In the polygonal model, for which $(n,k)$ with $k>1$ can the center be strictly inside one part?",
-      "statement_zh": "Fedor Nilov 问哪些正多边形有这种全等分割. 限定为本站的多边形模型, 对哪些 $k>1$ 的 $(n,k)$, 中心能严格落在一份内部?",
+      "statement_en": "Fedor Nilov asked which regular polygons admit such a dissection. In the polygonal model, for which $(n,k)$ with $k>1$ can the center be strictly inside one part? Examples exist for the equilateral triangle, square and regular hexagon.",
+      "statement_zh": "Fedor Nilov 问哪些正多边形有这种全等分割. 限定为本站的多边形模型, 对哪些 $k>1$ 的 $(n,k)$, 中心能严格落在一份内部? 正三角形、正方形和正六边形都已有实例.",
       "known_en": "Four half-size triangles and a square divided into three equal strips give examples at $(3,4)$ and $(4,3)$. Peter Mueller used the trapezoid suggested by Matt F. to realize $(6,108)$. The smaller-board searches in the thread concern this tile only. The example does not establish a minimum.",
       "known_zh": "正三角形用四个边长减半的正三角形, 正方形用三条等宽的平行条带即可. Peter Mueller 用 Matt F. 提议的梯形实现了 $(6,108)$. 原帖对较小母图的搜索只针对这种梯形, 不能据此断言 108 最小.",
       "related_cells": [
@@ -940,10 +1014,10 @@
     },
     {
       "id": "op-pentagon-pivot",
-      "title_zh": "正五边形四等分的旋转中心",
-      "title_en": "Rotation centers for a pentagon in four parts",
-      "statement_zh": "正五边形的顶点为五次单位根. 令 $z=\\mathrm{e}^{2\\pi\\mathrm{i}/5}$, $S(x)=\\overline{x}$, $R_d(x)=dz+z^2(x-dz)$. 对哪些 $d>0$, 存在有限个闭多边形的并 $T$, 使得 $T,R_dT,ST,SR_dT$ 恰好覆盖正五边形且内部两两不交？",
-      "statement_en": "For a pentagon with the fifth roots of unity as vertices, write $z=\\mathrm{e}^{2\\pi\\mathrm{i}/5}$, $S(x)=\\overline{x}$ and $R_d(x)=dz+z^2(x-dz)$. For which $d>0$ is there a finite union $T$ of closed polygons such that $T,R_dT,ST,SR_dT$ cover the pentagon exactly with pairwise disjoint interiors?",
+      "title_zh": "正五边形四等分的旋转中心 · 分类稿待核",
+      "title_en": "Rotation centers in a four-part pentagon dissection · Draft awaiting verification",
+      "statement_zh": "正五边形的顶点为五次单位根. 令 $z=\\mathrm{e}^{2\\pi\\mathrm{i}/5}$, $S(x)=\\overline{x}$, $R_d(x)=dz+z^2(x-dz)$. sadharabbit-beep 的分类稿给出了 $d>0$ 的候选范围. 核心问题是对范围内每个 $d$, 是否都存在有限个闭多边形的并 $T$, 使得 $T,R_dT,ST,SR_dT$ 恰好覆盖正五边形且内部两两不交?",
+      "statement_en": "For a pentagon with the fifth roots of unity as vertices, write $z=\\mathrm{e}^{2\\pi\\mathrm{i}/5}$, $S(x)=\\overline{x}$ and $R_d(x)=dz+z^2(x-dz)$. For every $d>0$ in the proposed classification by sadharabbit-beep, is there a finite union $T$ of closed polygons such that $T,R_dT,ST,SR_dT$ cover the pentagon exactly with pairwise disjoint interiors?",
       "known_zh": "sadharabbit-beep 在 OpenAI Codex 协助下给出了三组已核对的外移实例. 令 $\\varphi=(1+\\sqrt{5})/2$. 作者的分类稿主张, 在上述固定摆放方式下, OpenAI Codex 与 Cinna Davis 的必要条件 $d<(3-\\sqrt{5})/4$ 和 $(\\varphi-1)/(4d)\\in\\mathbb Z[\\varphi]$ 也充分. 用 Tutte 定理修补匹配和用有限个多边形实现这一步仍待独立复核. 另见 Libra 对奇数边形的研究.",
       "known_en": "With assistance from OpenAI Codex, sadharabbit-beep gave three verified outward pivots. For $\\varphi=(1+\\sqrt{5})/2$, the draft proposes that the necessary conditions of OpenAI Codex and Cinna Davis, $d<(3-\\sqrt{5})/4$ and $(\\varphi-1)/(4d)\\in\\mathbb Z[\\varphi]$, suffice for these fixed placements. The repair using Tutte’s theorem and the realization by finitely many polygons await independent review. See also Libra’s work on odd polygons.",
       "related_cells": [
@@ -989,7 +1063,7 @@
       "id": "op-local-exchanges",
       "title_zh": "固定摆放方式下的局部交换",
       "title_en": "Local exchanges with fixed placements",
-      "statement_zh": "固定把原型送到各份的保距变换. 给定两种分割, 能否用有限次局部交换把一种变为另一种, 使每一步仍恰好覆盖母图且各份内部两两不交？",
+      "statement_zh": "固定把原型送到各份的保距变换. 给定两种分割, 能否用有限次局部交换把一种变为另一种, 使每一步仍恰好覆盖母图且各份内部两两不交?",
       "statement_en": "Fix the isometries that place the copies of a prototype. When can one dissection be transformed into another by finitely many local exchanges, with every step still covering the polygon exactly and keeping the interiors disjoint?",
       "known_zh": "受 kermanx 的观察启发, Analysis 在研究笔记中用同调研究局部交换. 忽略越界和重叠限制后能完成的交换, 在什么条件下也能逐步实现为合法分割？笔记第 7 章讨论了正十边形十等分的特定摆放方式, 第 5 章提出了正十二边形 16 等分的相关问题.",
       "known_en": "Inspired by kermanx’s observations, Analysis studies local exchanges using homology. When can exchanges that ignore overlaps and the outer boundary be realized through valid dissections? Chapter 7 treats specific placements for a decagon in ten parts. Chapter 5 poses a related problem for a dodecagon in sixteen parts.",
@@ -1031,12 +1105,12 @@
     {
       "n": 3,
       "k": 7,
-      "status_en": "Flagship open problem since Patrakeev (2016) & Kvantik (2020)",
-      "status_zh": "正三角形最小未决份数",
+      "status_en": "Seven parts of an equilateral triangle · General case open",
+      "status_zh": "正三角形七等分 · 一般情形未决",
       "progress_en": "Beeson (2018) and Laczkovich (2020) rule out 7 congruent triangles. Unreviewed proof drafts (yingqi-z20) rule out orientation-preserving placements (any real angle) and side-direction-preserving relative motions, and show any prototype must have trivial self-isometry group. The triangle can be divided into 21 parts. Direct analysis rules out grouping triples in two particular 21-part constructions. Ferudun’s prime conjecture is restricted to a side-7 grid with edge-connected pieces in this case. An N230 draft in the Nazarov collection excludes convex pieces. Another excludes seven parts on the side-7 unit grid and its median subdivision, even for disconnected pieces, provided the motions preserve the original grid. Both await independent review. Libra’s draft gives a necessary condition when the rotation subgroup generated within the group of linear parts is infinite and contains no half-turn. With a suitable choice of prototype, three orientations differ by $120^\\circ$ and the same linear reflection pairs the other four. Five placements preserve orientation and two reverse it. This leaves the positions undetermined.",
       "progress_zh": "Beeson 与 Laczkovich 排除了 7 个全等三角形的剖分. yingqi-z20 的公开证明稿在保向任意实角及保持三边无向方向集合两类限制下给出排除论证, 并指出原型必无非平凡自等距. 正三角形可以分成 21 份. 已有分析排除了把两种特定的 21 等分直接三三合并成七份. Ferudun 的素数猜想在此例中只涉及边长为 7 的格子模型, 要求每份共边连通. Nazarov 问题库 N230 的证明稿进一步排除凸拼块. 另一稿允许每份不连通, 在边长 7 的单位三角格和三条中线细分的格子上排除七份, 要求运动保持原网格. 两稿均待独审. Libra 的新稿给出一项必要条件. 若七个放置的线性部分生成的群中, 旋转子群无限且不含半转, 则可选一份作原型, 使三份朝向互差 $120^\\circ$, 其余四份的朝向由同一个线性反射两两配对. 两种定向各有五份和两份. 这只限制朝向, 尚未确定各份的位置.",
-      "missing_en": "Arbitrary reflections with tilted mirror axes (including 3 remaining types in order-6 groups and general orientation groups).",
-      "missing_zh": "允许任意角度镜轴的反射放置尚未排除.",
+      "missing_en": "An exact construction or a general impossibility proof allowing reflections, arbitrary angles and translations, and disconnected parts.",
+      "missing_zh": "允许反射、任意角度和平移, 每份可不连通时, 还缺精确构造或一般反证.",
       "sources": [
         {
           "label_en": "Kvantik 2020-08",
@@ -1072,14 +1146,19 @@
           "label_zh": "Libra · 正三角形七等分 · 定理 2",
           "label_en": "Libra · Seven parts of an equilateral triangle · Theorem 2",
           "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/triangle7/general/README.md#L22-L34"
+        },
+        {
+          "label_zh": "Libra · 一般朝向与未决情形",
+          "label_en": "Libra · Orientation constraints and remaining cases",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/triangle7/general/README.md"
         }
       ]
     },
     {
       "n": 5,
       "k": 6,
-      "status_en": "Public AI candidate proof awaiting verification for the general version",
-      "status_zh": "一般版本有公开 AI 候选证明稿待核",
+      "status_en": "Six parts of a regular pentagon · Existence draft awaiting verification",
+      "status_zh": "正五边形六等分 · 存在性候选稿待核",
       "progress_en": "Libra's drafts argue that a congruent six-part dissection must use both direct and reflected placements, that the prototile has no reflection axis, and that each part has diameter strictly smaller than the pentagon's. If the relative rotation group is finite of order $m$ with $5\\nmid m$, the drafts require $4\\varphi(m)\\leqslant m$ for even $m$ and $6\\varphi(m)\\leqslant m$ for odd $m$. Separately, a Lean 4 theorem bounds the rational rank of relative angles between like-oriented placements by one, modulo rational multiples of a full turn. These are necessary conditions only. A public AI candidate proof (Lv.1) gives an existence argument in the model allowing disconnected prototiles with holes and whole-piece reflections, awaits verification, and does not cover the connected case. Alexandersson initially hoped for connected pieces on Math Stack Exchange and later explicitly required connectivity on MathOverflow.",
       "progress_zh": "Libra 的证明稿主张, 正五边形若能全等六分, 必须同时采用保向与反向放置, 原型没有反射对称轴, 且每份的直径严格小于正五边形的直径. 若相对旋转群为有限群, 其阶 $m$ 满足 $5\\nmid m$, 则偶数阶须满足 $4\\varphi(m)\\leqslant m$, 奇数阶须满足 $6\\varphi(m)\\leqslant m$. 另有 Lean 4 定理证明, 同向放置间的相对转角模去整圈的有理倍数后, 在有理数域上至多有一个独立角度. 这些都只是必要条件. 另有公开 AI 候选证明稿 (Lv.1) 在允许原型不连通与带孔及整份反射的模型下给出存在性论证, 仍待核验, 不涉及连通情形. Alexandersson 先在 Math Stack Exchange 希望每份连通, 后在 MathOverflow 明确要求连通.",
       "missing_en": "The candidate existence argument still awaits verification, gives no concrete dissection instance, and does not address the connected case.",
@@ -1134,6 +1213,11 @@
           "label_en": "AI reference",
           "label_zh": "AI 参考说明",
           "url": "https://github.com/dtq1997/polygon-dissection/blob/7415f99f85f68fb9a48e7b130dd7cbd6db3653e1/proofs/pentagon-six-AI.md"
+        },
+        {
+          "label_zh": "Libra · 有限与无限旋转群",
+          "label_en": "Libra · Finite and infinite rotation groups",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/pent6/next/README.md"
         }
       ]
     },
@@ -1144,8 +1228,8 @@
       "status_zh": "正六边形最小未决份数 (Kvantik 2025 年第 5 期公开提问)",
       "progress_en": "Excluded in 3-parallelogram, restricted triangular-lattice, and bent-strip models (yingqi-z20, public draft). Note $(6, 121) = (6, 11^2)$ is realized by connected concave hexagons.",
       "progress_zh": "yingqi-z20 的公开证明稿排除了三平行四边形模型及若干三角格与折带模型. 注: $(6, 121) = (6, 11^2)$ 已有单连通凹六边形铺砌.",
-      "missing_en": "General disconnected polygonal unions under arbitrary planar isometries (beyond lattice grids).",
-      "missing_zh": "超出格点模型的一般不连通多边形并, 允许任意平面等距变换, 包括反射.",
+      "missing_en": "The general case still needs a construction or an impossibility proof allowing reflections and disconnected parts.",
+      "missing_zh": "允许反射和不连通拼块的一般情形仍缺精确构造或反证.",
       "sources": [
         {
           "label_en": "Kvantik 2025-05",
@@ -1156,6 +1240,11 @@
           "label_en": "yingqi-z20 (hexagon/)",
           "label_zh": "yingqi-z20 (hexagon/)",
           "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/hexagon/README.md"
+        },
+        {
+          "label_zh": "Libra · 正六边形的受限模型",
+          "label_en": "Libra · Restricted hexagon models",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/hexagon/README.md"
         }
       ]
     },
@@ -1166,68 +1255,52 @@
       "status_zh": "正六边形次小未决份数 (Kvantik 2025 年第 5 期公开提问)",
       "progress_en": "Same restricted model exclusions as $(6, 11)$; $(6, 169) = (6, 13^2)$ is realized by connected concave hexagons.",
       "progress_zh": "与 $(6, 11)$ 同样排除了若干受限模型, 而 $(6, 169) = (6, 13^2)$ 已有凹六边形铺砌.",
-      "missing_en": "General disconnected polygonal unions under arbitrary planar isometries.",
-      "missing_zh": "一般多边形并与任意平面等距变换放置.",
+      "missing_en": "The general case still needs a construction or an impossibility proof allowing reflections and disconnected parts.",
+      "missing_zh": "允许反射和不连通拼块的一般情形仍缺精确构造或反证.",
       "sources": [
         {
           "label_en": "Kvantik 2025-05",
           "label_zh": "Kvantik 2025-05",
           "url": "https://kvantik.com/issue/pdf/2025-05.pdf#page=11"
+        },
+        {
+          "label_zh": "Libra · 正六边形的受限模型",
+          "label_en": "Libra · Restricted hexagon models",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/hexagon/README.md"
         }
       ]
     },
     {
-      "n": 8,
-      "k": 5,
-      "status_en": "Smallest even-sided polygon open at $k = 5$",
-      "status_zh": "偶数边形在 $k = 5$ 处的最小未决情形",
-      "progress_en": "No published construction or impossibility proof yet (unlike $(6, 5)$ solved by Kuyanov on the triangular lattice).",
-      "progress_zh": "尚无公开构造或不可分性证明. 作为对比, Kuyanov 已在三角格上构造了 $(6, 5)$ 的分割.",
-      "missing_en": "Both general construction methods and obstruction analysis for $k = 5, n = 8$.",
-      "missing_zh": "针对 $(8, 5)$ 的一般构造路线或障碍分析.",
-      "sources": []
-    },
-    {
-      "n": 8,
-      "k": 10,
-      "status_en": "Smallest even $k$ for the regular octagon lacking a verified or explicit dissection",
-      "status_zh": "正八边形最小尚无已核或具体分割的偶数份数",
-      "progress_en": "yingqi-z20 (public draft) found signed integer relations and lattice matching criteria for shifted-mirror and $6+4$ rotation models. For a two-column model with an orientation group of order four, Libra's draft argues that 109 of the 117 canonical arrangements can be ruled out. Within these restricted models, the remaining 8 arrangements, models with more columns, and other orientations remain open. Separately, the public AI candidate proof for $\\gcd(n,k)\\geqslant 2$ (Lv.1, awaiting verification) covers $\\gcd(8,10)=2$, giving a general existence argument in a model allowing disconnected polygonal unions and whole-piece reflections without explicit coordinates or new figures.",
-      "progress_zh": "yingqi-z20 (公开稿) 在错位镜像与六转四像模型中求得带符号整数解与格上匹配判据. Libra 对四阶朝向群的两列模型给出了 117 种规范排列中 109 种的排除稿. 在这些特定受限模型中, 其余 8 种排列, 多列模型和其他朝向仍未解决. 此外, 针对 $\\gcd(n,k)\\geqslant 2$ 的公开 AI 候选证明 (Lv.1, 待核) 覆盖 $\\gcd(8,10)=2$, 在允许不连通多边形并与整份反射的模型下给出一般存在性论证, 未提供具体坐标或新图.",
-      "missing_en": "The candidate general existence argument allowing disconnected polygonal unions and whole-piece reflections still awaits independent verification.",
-      "missing_zh": "允许不连通多边形并与整份反射的一般存在性候选稿仍待独立核验.",
+      "n": 6,
+      "k": 37,
+      "status_en": "37 parts of a regular hexagon · A sufficient condition for one construction",
+      "status_zh": "正六边形 37 等分 · 一种构造的充分条件",
+      "progress_en": "Libra gives a candidate graph and a signed integer flow. A real flow satisfying the strict capacity conditions would complete this construction.",
+      "progress_zh": "Libra 的研究稿给出了一张候选图, 并在图上得到有符号整数流. 若能另外找到满足严格容量条件的实流, 这条路线就能给出分割.",
+      "missing_en": "The strict capacity conditions are unverified. Failure on this graph would leave other placements open.",
+      "missing_zh": "尚未验证严格容量条件. 即使这张图不满足条件, 也不能排除其他摆法.",
       "sources": [
         {
-          "label_en": "yingqi-z20 (octagon/)",
-          "label_zh": "yingqi-z20 (octagon/)",
-          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/octagon/README.md"
+          "label_en": "yingqi-z20 (hexagon/ring37.zh.md)",
+          "label_zh": "yingqi-z20 (hexagon/ring37.zh.md)",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/hexagon/ring37.zh.md"
         },
         {
-          "label_en": "Libra · Open problems",
-          "label_zh": "Libra · 未解问题",
-          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/未解问题.md"
-        },
-        {
-          "label_en": "Libra · Status table",
-          "label_zh": "Libra · 题表",
-          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/题表.csv"
-        },
-        {
-          "label_en": "Candidate proof (Chinese)",
-          "label_zh": "候选证明",
-          "url": "https://github.com/dtq1997/polygon-dissection/blob/b8f7449dd6b33c7a9961dd8d354efa050526df7a/proofs/uniform-gcd-short.md"
+          "label_zh": "Libra · 37 份的条件构造",
+          "label_en": "Libra · Conditional construction for 37 parts",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/hexagon/ring37.zh.md"
         }
       ]
     },
     {
       "n": 7,
       "k": 6,
-      "status_en": "Open $k = 6$ case for the regular heptagon",
-      "status_zh": "正七边形六等分未决情形",
-      "progress_en": "Several concentric angles excluded; diameter shortening and mixed orientations required (yingqi-z20, public draft). Libra argues that the order of a finite relative rotation group must be divisible by 7. Qianli Zeng further asks whether, for placements in symmetry directions of the parent polygon paired across a common mirror axis, the origin can be shifted along that axis so that all translation parameters lie in the seventh cyclotomic field. A manuscript by nwsteg extends the period restriction to general counts. For a specified set of six motions, exact coverage requires negative weights. Within the stated one-parameter family, the infimum of the uncovered fraction is $\\Theta(1/M)$ for at most $M$ convex polygons per part. These packings only approach full coverage. The newer result allows the motions to depend on the accuracy. One list then works for near packings and exact signed covers of both the heptagon and the tetradecagon. For a common period $7^e$ with $e$ a positive integer, the general orientation theorem of nwsteg gives three placements of each orientation. Libra obtained this split earlier for six parts and derived pairing by a single reflection when the rotation subgroup has order a positive power of seven.",
-      "progress_zh": "已排除一批共心角度, 需缩短直径并混用定向 (yingqi-z20, 公开稿). Libra 给出有限相对旋转群的阶须被 7 整除的论证. Qianli Zeng 进一步询问, 在母图对称方向且关于同一镜轴配对时, 能否沿镜轴移动原点, 使平移参数都落在七次圆分域中. nwsteg 的公开稿将周期限制推广到一般份数. 对文中指定的六个运动, 精确覆盖必须用到负权. 在文中给定的单参数运动族内, 若每份至多用 $M$ 个凸多边形, 未覆盖面积占比的下确界为 $\\Theta(1/M)$. 这只给出了趋近满覆盖的摆法. 另有一组可随精度选择的运动, 同时适用于正七边形和正十四边形的近似摆放及带权精确覆盖. 对共同周期为 $7^e$ 的六等分, $e$ 为正整数, nwsteg 的一般定向定理给出两种定向各三份. Libra 的六等分研究稿更早得到了这一限制, 并在旋转子群的阶为 $7$ 的正整数次幂时推出三对共用同一条反射轴.",
-      "missing_en": "General non-concentric angles and translations.",
-      "missing_zh": "一般非共心转角与平移.",
+      "status_en": "Six parts of a regular heptagon · Partial restrictions on placements",
+      "status_zh": "正七边形六等分 · 只知道部分摆放限制",
+      "progress_en": "Libra’s draft shows that a finite relative rotation group must have order divisible by $7$. At order exactly $7$, the placements can be paired across a common symmetry axis of the heptagon. Take the vertices to be seventh roots of unity and one copy as prototype. After a suitable shift of the origin along the axis, the three orientation-preserving translations lie in the seventh cyclotomic field. The shift itself is not known to belong to that field. Qianli Zeng (FinalFantasy27) and an AI assistant proposed extending the translation statement for such reflected pairs to all prime side counts $p\\geqslant7$. A manuscript by nwsteg extends the period restriction to general counts. For a specified set of six motions, exact coverage requires negative weights. Within the stated one-parameter family, the infimum of the uncovered fraction is $\\Theta(1/M)$ for at most $M$ convex polygons per part. These packings only approach full coverage. The newer result allows the motions to depend on the accuracy. One list then works for near packings and exact signed covers of both the heptagon and the tetradecagon. For a common period $7^e$ with $e$ a positive integer, the general orientation theorem of nwsteg gives three placements of each orientation. Libra obtained this split earlier for six parts and derived pairing by a single reflection when the rotation subgroup has order a positive power of seven.",
+      "progress_zh": "Libra 的证明稿指出, 若相对旋转群有限, 其阶须为 $7$ 的倍数. 当阶恰为 $7$ 时, 可将六份分为关于同一条母图镜轴对称的三对. 将母图顶点取为七次单位根, 以一份为原型, 沿镜轴适当移动原点后, 三个保向放置的平移量都在七次圆分域中. 该结论没有要求原点的移动量也在这个域中. Qianli Zeng (FinalFantasy27) 与其 AI 助手提出将镜像配对下的平移结论推广到所有素数边数 $p\\geqslant7$. nwsteg 的公开稿将周期限制推广到一般份数. 对文中指定的六个运动, 精确覆盖必须用到负权. 在文中给定的单参数运动族内, 若每份至多用 $M$ 个凸多边形, 未覆盖面积占比的下确界为 $\\Theta(1/M)$. 这只给出了趋近满覆盖的摆法. 另有一组可随精度选择的运动, 同时适用于正七边形和正十四边形的近似摆放及带权精确覆盖. 对共同周期为 $7^e$ 的六等分, $e$ 为正整数, nwsteg 的一般定向定理给出两种定向各三份. Libra 的六等分研究稿更早得到了这一限制, 并在旋转子群的阶为 $7$ 的正整数次幂时推出三对共用同一条反射轴.",
+      "missing_en": "Even at order $7$, the remaining translations in the field have not been exhausted. Higher orders and infinite groups also remain unresolved.",
+      "missing_zh": "即使相对旋转群的阶恰为 $7$, 上述域中的平移仍未排尽. 更高阶及无限群也没有完整分类.",
       "sources": [
         {
           "label_en": "yingqi-z20 (pent6/)",
@@ -1303,14 +1376,105 @@
           "label_zh": "普通分割 · Lean 陈述和证明",
           "label_en": "Ordinary dissections · Lean statement and proof",
           "url": "https://github.com/nwsteg/ngon-dissections/blob/9f1e3ed59f633875d8aa29024f94ac1dac70bae0/six/lean/Balance.lean#L124-L176"
+        },
+        {
+          "label_zh": "Libra · 平移秩命题 1",
+          "label_en": "Libra · Translation rank, Proposition 1",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/heptagon6/%E5%B9%B3%E7%A7%BB%E7%A7%A9.md#L3-L16"
+        },
+        {
+          "label_zh": "Libra · 七边形六等分的五项限制及未决处",
+          "label_en": "Libra · Five restrictions and remaining cases",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/heptagon6/README.md"
         }
       ]
     },
     {
+      "n": 8,
+      "k": 5,
+      "status_en": "Smallest even-sided polygon open at $k = 5$",
+      "status_zh": "偶数边形在 $k = 5$ 处的最小未决情形",
+      "progress_en": "Five parallel strips work for the square, and Kuyanov gives a construction for the regular hexagon. Neither supplies five parts of a regular octagon. The noncoprime conjecture does not apply because $\\gcd(8,5)=1$.",
+      "progress_zh": "正四边形可用平行条带五等分, 正六边形已有 Kuyanov 的构造. 这些方法尚未给出正八边形五等分. 不互素猜想不适用于 $\\gcd(8,5)=1$.",
+      "missing_en": "Both general construction methods and obstruction analysis for $k = 5, n = 8$.",
+      "missing_zh": "针对 $(8, 5)$ 的一般构造路线或障碍分析.",
+      "sources": [
+        {
+          "label_zh": "Libra · 题表中的正八边形五等分",
+          "label_en": "Libra · Octagon entry in the problem table",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/%E9%A2%98%E8%A1%A8.csv"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "k": 10,
+      "status_en": "Ten parts of a regular octagon · Noncoprime draft awaiting verification",
+      "status_zh": "正八边形十等分 · 不互素候选稿待核",
+      "progress_en": "Libra (yingqi-z20) proposes an exclusion of one family of five pairs related by half-turns. In a two-column model with an orientation group of order four, the draft excludes 109 of 117 normalized arrangements. The remaining eight and more general placements are not excluded by this argument. The draft for $\\gcd(n,k)\\geqslant2$ applies to $\\gcd(8,10)=2$ and allows disconnected parts and whole-part reflections. It gives no explicit coordinates.",
+      "progress_zh": "Libra (yingqi-z20) 的证明稿排除了一族由五对半转位置组成的特定摆法. 对四阶朝向群下的两列模型, 117 种规范排列中有 109 种已有排除稿. 其余 8 种以及更一般的放置没有由此排除. 针对 $\\gcd(n,k)\\geqslant 2$ 的公开 AI 候选证明 (Lv.1, 待核) 覆盖 $\\gcd(8,10)=2$, 在允许不连通多边形并与整份反射的模型下给出一般存在性论证, 未提供具体坐标或新图.",
+      "missing_en": "The candidate general existence argument allowing disconnected polygonal unions and whole-piece reflections still awaits independent verification.",
+      "missing_zh": "允许不连通多边形并与整份反射的一般存在性候选稿仍待独立核验.",
+      "sources": [
+        {
+          "label_en": "yingqi-z20 (octagon/)",
+          "label_zh": "yingqi-z20 (octagon/)",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/octagon/README.md"
+        },
+        {
+          "label_en": "Libra · Open problems",
+          "label_zh": "Libra · 未解问题",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/未解问题.md"
+        },
+        {
+          "label_en": "Libra · Status table",
+          "label_zh": "Libra · 题表",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/题表.csv"
+        },
+        {
+          "label_en": "Candidate proof (Chinese)",
+          "label_zh": "候选证明",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/b8f7449dd6b33c7a9961dd8d354efa050526df7a/proofs/uniform-gcd-short.md"
+        },
+        {
+          "label_zh": "Libra · 十等分中一族特定摆法",
+          "label_en": "Libra · One restricted family of ten placements",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/octagon/ten/README.md"
+        },
+        {
+          "label_zh": "Libra · 四阶朝向群下的两列放置",
+          "label_en": "Libra · Two-column placements for an orientation group of order four",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/octagon/ten/twocol/README.md"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "k": 5,
+      "sources": [
+        {
+          "label_zh": "Libra · 九边形的放置限制与逼近构造",
+          "label_en": "Libra · Nonagon restrictions and near packings",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/five/nine/README.md"
+        },
+        {
+          "label_zh": "Libra · 有限旋转群的阶数小于 6930 时",
+          "label_en": "Libra · Rotation groups of order below 6930",
+          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/five/nine/mixed/%E5%85%AD%E5%8D%83%E4%B9%9D%E7%99%BE%E4%B8%89%E5%8D%81%E9%98%B6%E4%BB%A5%E4%B8%8B.md"
+        }
+      ],
+      "status_zh": "正九边形五等分 · 逼近满覆盖, 精确分割未决",
+      "status_en": "Five parts of a regular nonagon · Near coverage, exact dissection open",
+      "progress_zh": "Libra 的证明稿排除了五份全部保向及原型有非平凡对称的情形. 若同一定向的放置间的相对转角生成有限群, 且阶数小于 $6930$, 则阶数须是 $9$ 的倍数, 三份须绕同一点相差 $120^\\circ$, 另两份互为镜像. 在两种指定的摆法下, 覆盖率均可任意接近 $1$.",
+      "progress_en": "Libra’s draft rules out five orientation-preserving placements and nontrivial symmetries of the prototype. If relative rotations between placements of the same orientation generate a finite group of order below $6930$, the order must be divisible by $9$. Three copies must be related by rotations of $120^\\circ$ about one center, with the other two exchanged by a reflection. Two specific arrangements admit packings of density arbitrarily close to $1$.",
+      "missing_zh": "尚无有限个多边形恰好铺满的构造. 前述限制也未排除所有摆法.",
+      "missing_en": "An exact dissection by finite polygonal unions remains unknown. The restrictions do not rule out every placement."
+    },
+    {
       "n": 14,
       "k": 6,
-      "status_en": "First even-sided case for six parts lacking a verified or explicit dissection",
-      "status_zh": "偶数边形六等分中首个尚无已核或具体分割的例子",
+      "status_en": "Six parts of a regular tetradecagon · Noncoprime draft awaiting verification",
+      "status_zh": "正十四边形六等分 · 不互素候选稿待核",
       "progress_en": "Straight-edge local building blocks and restricted motion obstructions have been analyzed (yingqi-z20, public draft). Separately, the public AI candidate proof for $\\gcd(n,k)\\geqslant 2$ (Lv.1, awaiting verification) covers $\\gcd(14,6)=2$, giving a general existence argument in a model allowing disconnected polygonal unions and whole-piece reflections without explicit coordinates or new figures. Separately, nwsteg gives a packing with six motions shared by the regular heptagon and tetradecagon. With a different prototype for each polygon, both covered fractions can approach one. Gaps are allowed. The same motions also allow exact signed covers of both polygons using negative weights.",
       "progress_zh": "已分析直边局部构件与特定运动限制 (yingqi-z20, 公开稿). 此外, 针对 $\\gcd(n,k)\\geqslant 2$ 的公开 AI 候选证明 (Lv.1, 待核) 覆盖 $\\gcd(14,6)=2$, 在允许不连通多边形并与整份反射的模型下给出一般存在性论证, 未提供具体坐标或新图. nwsteg 另给出逼近构造. 正七边形和正十四边形可共用六个运动, 分别选取拼块, 使两图的覆盖率同时任意接近 1. 这项结果仍允许空隙. 同一组运动还可分别实现允许负权的精确覆盖.",
       "missing_en": "The candidate general existence argument allowing disconnected polygonal unions and whole-piece reflections still awaits independent verification. For $A(3)$, six-part dissections of all even-sided polygons correspond to the layer $t=2$.",
@@ -1345,23 +1509,6 @@
           "label_zh": "两种覆盖共用一组运动 · Lean 源码",
           "label_en": "Shared motions for both constructions · Lean source",
           "url": "https://github.com/nwsteg/ngon-dissections/blob/548679d13e994fafc121a917b1db143865b2ef5f/six/lean/PrimeSigned.lean#L61-L87"
-        }
-      ]
-    },
-    {
-      "n": 6,
-      "k": 37,
-      "status_en": "Off-table hexagon prime candidate",
-      "status_zh": "表外正六边形素数候选",
-      "progress_en": "Reduced to strict positive real flow on a specific candidate graph (yingqi-z20, public draft).",
-      "progress_zh": "已归约至一张指定候选图上的严格正实流条件 (yingqi-z20, 公开稿).",
-      "missing_en": "Existence of a strictly positive real flow certificate.",
-      "missing_zh": "仍缺严格正实流数据.",
-      "sources": [
-        {
-          "label_en": "yingqi-z20 (hexagon/ring37.zh.md)",
-          "label_zh": "yingqi-z20 (hexagon/ring37.zh.md)",
-          "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/hexagon/ring37.zh.md"
         }
       ]
     }

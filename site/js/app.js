@@ -824,7 +824,11 @@ function renderOverview(root, opts = {}) {
 
   const { elementary, posVerified, posDrafts, impUncond, impRestr } = buildUnifiedRows();
   const allOpenProblems = state.engine.openProblems.general_problems;
-  const openCases = state.engine.openProblems.landmark_open_cases;
+  const caseGroups = state.engine.frontierGroups();
+  const pairLink = (n, k, withStatus) => {
+    const label = escapeHtml(statusLabel(state.engine.classifyCell(n, k).status));
+    return `<a class="open-pair-chip" href="#/table?n=${n}&amp;k=${k}">$(${n},${k})$${withStatus ? " · " + label : ""}</a>`;
+  };
 
   const heroParams = {};
   for (const item of HERO_SHOWCASE) {
@@ -976,6 +980,14 @@ function renderOverview(root, opts = {}) {
         <h2 class="section-title">${escapeHtml(t("overview.frontierHeading"))}</h2>
         <a class="quiet-link" href="#/participate?lang=${state.lang}">${state.lang === "zh" ? "参与研究" : "Participate"} →</a>
       </div>
+      <div class="frontier-cases">
+        <div class="meta-line">${escapeHtml(cutoffStr)} · ${t("openProblems.selection")}</div>
+        ${Object.entries(caseGroups).filter(([, pairs]) => pairs.length).map(([status, pairs]) => `
+          <div class="open-pairs-inline" data-frontier-status="${status}">
+            <span class="frontier-cases-label">${escapeHtml(t("openProblems.groups." + status))}</span>
+            ${pairs.map(({ n, k }) => pairLink(n, k, false)).join("")}
+          </div>`).join("")}
+      </div>
       <ol class="frontier-grid-list">
         ${allOpenProblems
           .map(
@@ -983,30 +995,19 @@ function renderOverview(root, opts = {}) {
           <li id="${escapeHtml(p.id)}">
             <strong>${pick(p, "title", state.lang)}</strong>
             <div class="frontier-stmt">${pick(p, "statement", state.lang)}</div>
-            <details class="frontier-progress"${p.id === "op-scale" || p.id === "op-decidability" ? " open" : ""}>
+            <details class="frontier-progress">
               <summary>${escapeHtml(t("openProblems.knownLabel"))}</summary>
               <div class="frontier-stmt">${pick(p, "known", state.lang)}</div>
               <div class="tag-row">${renderSourceLinks(p.sources)}</div>
               <div class="open-pairs-inline">
                 ${escapeHtml(t("openProblems.relatedLabel"))}:
-                ${p.related_cells.map(([n, k]) => `<a class="open-pair-chip" href="#/table?n=${n}&amp;k=${k}">$(${n}, ${k})$</a>`).join("")}
+                ${p.related_cells.map(([n, k]) => pairLink(n, k, true)).join("")}
               </div>
             </details>
           </li>`
           )
           .join("")}
       </ol>
-      <div class="frontier-cases">
-        <div class="frontier-cases-label">${escapeHtml(t("overview.openCasesLabel"))}</div>
-        <div class="open-pairs-inline">
-          ${openCases
-            .map(
-              (oc) =>
-                `<button type="button" class="open-pair-chip" data-jump-cell="${oc.n},${oc.k}" title="${escapeHtml(pick(oc, "status", state.lang))}">$(${oc.n}, ${oc.k})$</button>`
-            )
-            .join("")}
-        </div>
-      </div>
     </section>
   `;
 
@@ -1205,17 +1206,12 @@ function renderOverview(root, opts = {}) {
     });
   });
 
-  root.querySelectorAll("[data-jump-cell]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const [jn, jk] = btn.dataset.jumpCell.split(",").map(Number);
-      matrixApi.selectCell(jn, jk);
-      scrollToMatrixSection();
-    });
-  });
-
   if (opts.scrollToMatrix) {
     requestAnimationFrame(() => {
-      matrixMount?.scrollIntoView({ behavior: "auto", block: "start" });
+      const showDetail = state.matrix.selectedCell && new URLSearchParams(location.hash.split("?")[1]).has("n")
+        && matchMedia("(max-width: 1120px)").matches;
+      const target = showDetail ? document.getElementById("mx-inspector") : matrixMount;
+      target?.scrollIntoView({ behavior: "instant", block: "start" });
     });
   } else if (opts.scrollToOpenProblems) {
     requestAnimationFrame(() => {
@@ -1225,7 +1221,7 @@ function renderOverview(root, opts = {}) {
         item.querySelector("details").open = true;
         scrollToRecord(item);
       } else {
-        document.getElementById("open-problems-section")?.scrollIntoView({ behavior: "auto", block: "start" });
+        document.getElementById("open-problems-section")?.scrollIntoView({ behavior: "instant", block: "start" });
       }
     });
   }
@@ -1809,7 +1805,7 @@ function renderMatrixSection(container) {
     }
 
     if (info.openCase) {
-      blocks.push(`
+      blocks.unshift(`
         <div class="inspector-block">
           <div class="inspector-block-title">${escapeHtml(t("matrix.secOpenCase"))}</div>
           <div class="mini-record">
@@ -2011,9 +2007,6 @@ function renderMatrixSection(container) {
       scrollEl.scrollLeft = rect.left - bounds.left - scrollEl.clientWidth / 2;
       scrollEl.scrollTop = rect.top - bounds.top - scrollEl.clientHeight / 2;
     }
-    if (location.hash.includes("n=") && matchMedia("(max-width: 1120px)").matches) {
-      requestAnimationFrame(() => container.querySelector("#mx-inspector")?.scrollIntoView({ block: "start" }));
-    }
   }
 
   return {
@@ -2022,21 +2015,6 @@ function renderMatrixSection(container) {
       mx.overlayOpen = false;
       overlayDrawer.style.display = "none";
       syncOverlayInPlace();
-    },
-    selectCell(jn, jk) {
-      mx.selectedCell = [jn, jk];
-      const needed = Math.max(jn, jk);
-      if (needed > mx.maxN || needed > mx.maxK) {
-        const size = [30, 50, 80, 100].find((x) => x >= needed) || Math.min(200, needed);
-        mx.maxN = Math.max(mx.maxN, size);
-        mx.maxK = Math.max(mx.maxK, size);
-        syncPresetSelect();
-        updateInlineStats();
-        rebuildGrid();
-      } else {
-        setSelectedCellEl(jn, jk);
-      }
-      renderInspector();
     },
   };
 }
@@ -3223,76 +3201,6 @@ function renderImpossibilityCard(imp) {
       <div class="tag-row">${renderSourceLinks(imp.sources)}</div>
     </article>
   `;
-}
-
-/* ==========================================================================
-   View 6: Open Problems & Conjectures
-   ========================================================================== */
-
-function renderOpenProblemsView(root) {
-  const op = state.engine.openProblems;
-
-  root.innerHTML = `
-    <div class="page-header compact-header">
-      <h1>${escapeHtml(t("openProblems.title"))}</h1>
-    </div>
-
-    <section style="margin-bottom:32px">
-      <h2 class="section-title">${escapeHtml(t("openProblems.generalHeading"))}</h2>
-      <div class="theorem-list">
-        ${op.general_problems
-          .map(
-            (p) => `
-          <article class="card theorem-card">
-            <h3>${p.priority}. ${pick(p, "title", state.lang)}</h3>
-            <div class="theorem-statement">${pick(p, "statement", state.lang)}</div>
-            <p class="theorem-note"><strong>${escapeHtml(t("openProblems.knownLabel"))}:</strong> ${pick(p, "known", state.lang)} ${renderSourceLinks(p.sources)}</p>
-            ${p.related_cases.length ? `
-              <div class="tag-row">
-                <span class="meta-line">${escapeHtml(t("openProblems.relatedLabel"))}:</span>
-                ${p.related_cases
-                  .map(([n, k]) => `<a class="link-pill" href="#/table?n=${n}&k=${k}">$(${n}, ${k})$</a>`)
-                  .join("")}
-              </div>` : ""}
-          </article>`
-          )
-          .join("")}
-      </div>
-    </section>
-
-    <section>
-      <h2 class="section-title">${escapeHtml(t("openProblems.casesHeading"))}</h2>
-      <div class="open-cases-table-wrap">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>${escapeHtml(t("openProblems.colPair"))}</th>
-              <th>${escapeHtml(t("openProblems.colStatus"))}</th>
-              <th>${escapeHtml(t("openProblems.colProgress"))}</th>
-              <th>${escapeHtml(t("openProblems.colMissing"))}</th>
-              <th>${escapeHtml(t("openProblems.colAction"))}</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${op.landmark_open_cases
-              .map(
-                (oc) => `
-              <tr>
-                <td style="white-space:nowrap"><strong>$(${oc.n}, ${oc.k})$</strong></td>
-                <td>${pick(oc, "status", state.lang)}</td>
-                <td>${pick(oc, "progress", state.lang)}</td>
-                <td>${pick(oc, "missing", state.lang)}<div class="tag-row" style="margin-top:6px">${renderSourceLinks(oc.sources)}</div></td>
-                <td><a class="link-pill" href="#/table?n=${oc.n}&k=${oc.k}">→</a></td>
-              </tr>`
-              )
-              .join("")}
-          </tbody>
-        </table>
-      </div>
-    </section>
-  `;
-
-  renderMath(root);
 }
 
 /* ==========================================================================

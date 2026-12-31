@@ -346,9 +346,6 @@ export class AtlasEngine {
     }
 
     this.openCaseByCell = new Map();
-    for (const oc of this.openProblems.landmark_open_cases) {
-      this.openCaseByCell.set(`${oc.n},${oc.k}`, oc);
-    }
 
     this.lv0ByCell = new Map();
     for (const rec of this.tableAnnotations.lv0_table_records) {
@@ -400,6 +397,29 @@ export class AtlasEngine {
     ];
     this.theoremMap = new Map(this.selectableTheorems.map((t) => [t.id, t]));
     this._cellCache = new Map();
+    // A verified solution retires the open note in both the list and the inspector.
+    for (const oc of this.openProblems.landmark_open_cases) {
+      if (this.classifyCell(oc.n, oc.k, { verifiedOnly: true }).status === "unknown") {
+        this.openCaseByCell.set(`${oc.n},${oc.k}`, oc);
+      }
+    }
+  }
+
+  frontierGroups() {
+    const groups = { unknown: [], lv1: [], impossible_provisional: [], lv0: [] };
+    const cases = new Map(this.openCaseByCell);
+    // Include related draft cases, even without a separate open-problem note.
+    for (const p of this.openProblems.general_problems) {
+      for (const [n, k] of p.related_cells) {
+        const key = `${n},${k}`;
+        if (!cases.has(key) && this.classifyCell(n, k).status !== "unknown") cases.set(key, { n, k });
+      }
+    }
+    for (const { n, k } of [...cases.values()].sort((a, b) => a.n - b.n || a.k - b.k)) {
+      const status = this.classifyCell(n, k).status;
+      groups[status]?.push({ n, k });
+    }
+    return groups;
   }
 
   /**
@@ -414,12 +434,11 @@ export class AtlasEngine {
       const families = this.families.filter((f) => evalPredicate(f.predicate, n, k));
       const existence = this.existence.filter((e) => evalPredicate(e.predicate, n, k));
       const impossibility = this.impossibility.filter((imp) => evalPredicate(imp.predicate, n, k));
-      const openCase = this.openCaseByCell.get(key) || null;
       const lv0Notes = this.lv0ByCell.get(key) || [];
-      cached = { n, k, constructions, families, existence, impossibility, openCase, lv0Notes };
+      cached = { n, k, constructions, families, existence, impossibility, lv0Notes };
       this._cellCache.set(key, cached);
     }
-    return { ...cached };
+    return { ...cached, openCase: this.openCaseByCell.get(key) || null };
   }
 
   /**

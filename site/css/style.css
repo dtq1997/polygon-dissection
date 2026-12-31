@@ -2764,17 +2764,23 @@ details[open] > summary { margin-bottom: 10px; }
   align-items: center;
 }
 .frontier-cases {
-  margin-top: 16px;
-  padding-top: 14px;
-  border-top: 1px solid var(--border);
+  display: grid;
+  gap: 7px;
+  margin: 6px 0 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+.frontier-cases .open-pairs-inline {
+  align-items: center;
 }
 .frontier-cases-label {
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--ink-3);
-  margin-bottom: 8px;
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin-right: 6px;
+}
+@media (max-width: 680px) {
+  .frontier-cases-label { flex-basis: 100%; }
 }
 .open-pair-chip {
   font-size: 0.8rem;
