@@ -144,6 +144,60 @@
     ]
   },
   {
+    "id": "ex-libra-9-24",
+    "track": "ai_ladder",
+    "level": "Lv.2",
+    "constructivity": "existence",
+    "covers_full_statement": true,
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          9,
+          24
+        ]
+      ]
+    },
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "label_zh": "Libra · 正九边形 24 等分 · Lean 定理",
+        "label_en": "Libra · Nonagon in 24 parts · Lean theorem",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/existence/Existence/Nine.lean#L36-L37"
+      },
+      {
+        "label_zh": "Libra · 平面几何命题",
+        "label_en": "Libra · Euclidean statement",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/existence/Audit.lean#L8-L20"
+      },
+      {
+        "label_zh": "Libra · 编译, 公理检查与逐模块重放",
+        "label_en": "Libra · Build, axiom check and module replay",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/existence/verification/linux.log"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
+      }
+    ],
+    "title_zh": "正九边形可以分成 24 个全等部分",
+    "title_en": "A regular nonagon admits 24 congruent parts",
+    "scope_zh": "$(n,k)=(9,24)$",
+    "scope_en": "$(n,k)=(9,24)$",
+    "statement_zh": "有一个由有限个闭凸多边形组成的图形, 将它整体移动 24 次, 允许翻面, 所得各份的并恰为正九边形, 且内部两两不交.",
+    "statement_en": "There is a finite union of closed convex polygons whose 24 isometric images cover exactly the regular nonagon and have pairwise disjoint interiors. Reflections are allowed.",
+    "brief_zh": "公开的 Lean 证明给出存在性, 尚无完整的顶点表.",
+    "brief_en": "The public Lean proof establishes existence. A full vertex list is unavailable.",
+    "method_zh": "将有理权重, 下降路径和配对的证书组合成平面分割.",
+    "method_en": "The proof combines certificates for rational weights, descending paths and pairings to obtain a planar dissection.",
+    "formalization_note_zh": "Libra 的 Lean 定理直接给出原题的存在性. 作者公布了 664 个模块的构建记录, 公理检查和逐模块重放日志. 是否可以完全不用反射仍未确定.",
+    "formalization_note_en": "Libra’s Lean theorem states the geometric existence result without additional hypotheses. The author published a 664-module build, axiom checks and module-by-module replay. Whether reflections can be avoided remains open."
+  },
+  {
     "id": "ex-yingqi-28-flows",
     "title_en": "28 Concrete Existence Manuscripts via Rational Flows and Window Rounding",
     "title_zh": "基于有理权重流与窗口整数化的 28 项具体存在性证明稿",
@@ -153,8 +207,8 @@
     "level": "Lv.1",
     "constructivity": "high_complexity_constructive",
     "covers_full_statement": false,
-    "formalization_note_en": "All 54 finite weight and route scripts pass in Python (5,343,603 source rows; 31,397,706 strictly fractional rational weights), but no explicit polygon coordinates are emitted for these 28 cases. The jump from fractional flows to finite-polygon 0–1 dissections relies on unformalized infinite-graph arguments (torus averaging and rounding Lemma E), which remain unreviewed.",
-    "formalization_note_zh": "全部 54 个有限权重与路径核验脚本均在 Python 中通过 (共 5,343,603 个源胞腔行, 31,397,706 个严格分数权重), 但未输出最终多边形坐标. 从分数流过渡到有限多边形零一分割依赖尚未形式化的无穷图论证 (环面平均与整数化引理 E), 整体未经独立同行评审.",
+    "formalization_note_en": "The 54 finite checks in the original draft cover 5,343,603 source cells and 31,397,706 rational weights. Rounding lemma E now has a general Lean proof. A separate Lean proof establishes geometric existence for $(9,24)$. The hypotheses and applications of the lemma still need verification for the other 27 cases.",
+    "formalization_note_zh": "原稿的 54 项有限检查涉及 5,343,603 个源胞腔和 31,397,706 个有理权重. 整数化引理 E 已有一般形式的 Lean 证明. 本组中 $(9,24)$ 另有完整的几何存在性形式化. 其余 27 题仍须逐题验证引理的假设与几何应用.",
     "scope_en": "28 explicit pairs $(n, k)$ (26 inside $30 \\times 30$, plus $(15, 40)$ and $(21, 56)$)",
     "scope_zh": "28 组具体 $(n, k)$ (30×30 表内 26 组, 表外 $(15, 40)$ 与 $(21, 56)$ 2 组)",
     "predicate": {
@@ -374,6 +428,21 @@
         "label_en": "Libra · (30, 25) proof manuscript",
         "label_zh": "Libra · (30, 25) 证明稿",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/even6/c30/proof/%E8%AF%81%E6%98%8E.md"
+      },
+      {
+        "label_zh": "Libra · 整数化引理 E 的适用条件",
+        "label_en": "Libra · Hypotheses of rounding lemma E",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/integerization/README.md"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
+      },
+      {
+        "label_zh": "Libra · 正九边形 24 等分 · Lean 定理",
+        "label_en": "Libra · Nonagon in 24 parts · Lean theorem",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/existence/Existence/Nine.lean#L36-L37"
       }
     ]
   },
@@ -975,8 +1044,8 @@
     "statement_zh": "证明稿主张, 正十边形可分成 $16, 18, 28$ 份, 正十五边形可分成 $16$ 份, 正三十边形可分成 $26$ 份. 正十边形的 $16$ 等分只用平移和旋转.",
     "method_en": "For each problem, the draft specifies the allowed rigid motions, fractional weights, and paths. A common integrality lemma converts each fractional cover into a finite polygonal dissection.",
     "method_zh": "每题给出允许的整体运动、分数权重与路径. 证明稿用共同的整数化引理将分数覆盖转成有限多边形分割.",
-    "formalization_note_en": "Libra reports that two programs checked all 7,091,731 convex chambers across the five problems. The general lemma and the geometric derivation for each problem await review. Neither a complete vertex list for the final tiles nor a complete Lean proof is available.",
-    "formalization_note_zh": "Libra 报告两套程序核对了五题共 7,091,731 个凸室. 一般引理和各题的几何推导仍待审阅, 尚无最终拼块的完整顶点表或完整 Lean 证明.",
+    "formalization_note_en": "Libra reports that two programs checked 7,091,731 convex cells across five cases. Rounding lemma E now has a general Lean proof. The inputs and geometric arguments for these five applications still await review.",
+    "formalization_note_zh": "Libra 报告两套程序核对了五题共 7,091,731 个凸室. 整数化引理 E 已有一般形式的 Lean 证明. 五题各自的输入与几何推导仍待复核.",
     "scope_en": "(10, 16), (10, 18), (10, 28), (15, 16), (30, 26)",
     "scope_zh": "(10, 16), (10, 18), (10, 28), (15, 16), (30, 26)",
     "sources": [
@@ -1034,6 +1103,16 @@
         "label_en": "Libra · 2026-12-30",
         "label_zh": "Libra · 2026-12-30",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/releases/tag/progress-2026-12-30"
+      },
+      {
+        "label_zh": "Libra · 整数化引理 E 的适用条件",
+        "label_en": "Libra · Hypotheses of rounding lemma E",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/integerization/README.md"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
       }
     ]
   },
@@ -1060,14 +1139,19 @@
     "formalization_note_zh": "这些是充分条件. 门槛以下的可分性不能由此判定. 一般论证仍待审阅.",
     "sources": [
       {
-        "label_en": "Libra · Extended families",
-        "label_zh": "Libra · 构造族扩展",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/扩展/README.md"
+        "label_zh": "Libra · 修订后的区间与构造族",
+        "label_en": "Libra · Revised intervals and families",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/families/%E6%89%A9%E5%B1%95/README.md"
       },
       {
-        "label_en": "Libra · Verification report",
-        "label_zh": "Libra · 复核报告",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/VERIFICATION.md"
+        "label_zh": "Libra · 区间下端勘误",
+        "label_en": "Libra · Correction to the lower endpoints",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/families/%E5%8B%98%E8%AF%AF.md"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
       }
     ],
     "brief_en": "Dissecting a regular $da$-gon into $3a$ or $6a$ congruent parts",
@@ -1083,25 +1167,30 @@
       "yingqi-z20",
       "polygon-dissection-repo"
     ],
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "id": "ex-libra-piecewise-interval",
     "constructivity": "existence",
     "predicate": {
       "type": "libra_piecewise_interval"
     },
-    "title_en": "A consecutive interval of part counts starting at $n+32768$",
-    "title_zh": "从 $n+32768$ 开始的连续可分区间",
-    "statement_en": "Let $n\\geqslant 32768$. The draft argues that every integer from $n+32768$ through the upper endpoint is a feasible part count. The upper endpoint is $n+\\lfloor n^2/700\\rfloor$ for $n<98304$, $2n+\\lfloor n^3/32\\rfloor$ for $98304\\leqslant n<2^{28}$, and $2n+\\lfloor n^3/3\\rfloor$ for $n\\geqslant 2^{28}$.",
-    "statement_zh": "证明稿中设 $n\\geqslant 32768$. 该稿主张, 从 $n+32768$ 到下述上端点的每个整数都可作为分割的份数. $n<98304$ 时上端为 $n+\\lfloor n^2/700\\rfloor$, $98304\\leqslant n<2^{28}$ 时为 $2n+\\lfloor n^3/32\\rfloor$, $n\\geqslant 2^{28}$ 时为 $2n+\\lfloor n^3/3\\rfloor$.",
-    "scope_en": "Let $n\\geqslant 32768$. The draft argues that every integer from $n+32768$ through the upper endpoint is a feasible part count. The upper endpoint is $n+\\lfloor n^2/700\\rfloor$ for $n<98304$, $2n+\\lfloor n^3/32\\rfloor$ for $98304\\leqslant n<2^{28}$, and $2n+\\lfloor n^3/3\\rfloor$ for $n\\geqslant 2^{28}$.",
-    "scope_zh": "证明稿中设 $n\\geqslant 32768$. 该稿主张, 从 $n+32768$ 到下述上端点的每个整数都可作为分割的份数. $n<98304$ 时上端为 $n+\\lfloor n^2/700\\rfloor$, $98304\\leqslant n<2^{28}$ 时为 $2n+\\lfloor n^3/32\\rfloor$, $n\\geqslant 2^{28}$ 时为 $2n+\\lfloor n^3/3\\rfloor$.",
+    "title_en": "Consecutive part counts · December 31 correction",
+    "title_zh": "正多边形的连续可分区间 · 12 月 31 日勘误",
+    "statement_en": "The revised draft allows every integer part count in a closed interval. Its lower endpoint is $33n$ for $32768\\leqslant n < 42500$, $n+42500$ for $42500\\leqslant n < 1360000$, and $n+32768$ for $n\\geqslant1360000$. Its upper endpoint is $n+\\lfloor n^2/700\\rfloor$ for $n < 98304$, $2n+\\lfloor n^3/32\\rfloor$ for $98304\\leqslant n < 2^{28}$, and $2n+\\lfloor n^3/3\\rfloor$ for $n\\geqslant 2^{28}$.",
+    "statement_zh": "修订稿主张, 正 $n$ 边形可按下述闭区间中的任一整数份数等分. 下端在 $32768\\leqslant n < 42500$ 时为 $33n$, 在 $42500\\leqslant n < 1360000$ 时为 $n+42500$, 在 $n\\geqslant1360000$ 时为 $n+32768$. 上端在 $n < 98304$ 时为 $n+\\lfloor n^2/700\\rfloor$, 在 $98304\\leqslant n < 2^{28}$ 时为 $2n+\\lfloor n^3/32\\rfloor$, 在 $n\\geqslant 2^{28}$ 时为 $2n+\\lfloor n^3/3\\rfloor$.",
+    "scope_en": "$n\\geqslant32768$, reflections allowed",
+    "scope_zh": "$n\\geqslant32768$, 允许反射",
     "formalization_note_en": "These conditions are sufficient. They leave dissectibility below the thresholds undecided. The general argument awaits review.",
     "formalization_note_zh": "这些是充分条件. 门槛以下的可分性不能由此判定. 一般论证仍待审阅.",
     "sources": [
       {
-        "label_en": "Libra · Extended families",
-        "label_zh": "Libra · 构造族扩展",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/扩展/README.md"
+        "label_zh": "Libra · 修订后的区间与构造族",
+        "label_en": "Libra · Revised intervals and families",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/families/%E6%89%A9%E5%B1%95/README.md"
+      },
+      {
+        "label_zh": "Libra · 区间下端勘误",
+        "label_en": "Libra · Correction to the lower endpoints",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/families/%E5%8B%98%E8%AF%AF.md"
       },
       {
         "label_en": "dtq1997 · Explicit bounds",
@@ -1109,15 +1198,15 @@
         "url": "https://github.com/dtq1997/polygon-dissection/blob/5580f2385526b3a9e7533049b0f52cfb69ac5e63/proofs/explicit.md"
       },
       {
-        "label_en": "Libra · Verification report",
-        "label_zh": "Libra · 复核报告",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/VERIFICATION.md"
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
       }
     ],
-    "brief_en": "A consecutive interval of part counts starting at $n+32768$",
-    "brief_zh": "从 $n+32768$ 开始的连续可分区间",
-    "method_en": "Libra gives a constructive argument for the low range. The upper ends of the next two ranges and the lower end for $n>2^{30}$ use the explicit bounds in dtq1997's Theorems 1 and 3. The two works share some lemmas.",
-    "method_zh": "Libra 对第一段给出构造性论证. 后两段的上端点以及 $n>2^{30}$ 时的下端点采用了 dtq1997 的定理 1 和定理 3 中的显式界. 两项工作共享部分引理.",
+    "brief_en": "The lower endpoint is $n+32768$ only for $n\\geqslant1360000$.",
+    "brief_zh": "区间下端随边数分三段, 仅当 $n\\geqslant1360000$ 时才取 $n+32768$.",
+    "method_en": "Libra corrected a multiplicity in a geometric series. The short range now requires the smaller rotation order to be at least $42500$. The long sectors still allow $32768$. The high range for $n\\geqslant98304$ and the lower endpoint for $n>2^{30}$ use Theorems 1 and 3 of dtq1997.",
+    "method_zh": "Libra 更正了几何级数中的计数, 短区间要求较小的旋转阶至少为 $42500$. 长扇区仍可用 $32768$. 当 $n\\geqslant98304$ 时的高段及 $n>2^{30}$ 时的下端沿用 dtq1997 的定理 1 和定理 3.",
     "credit_en": "Libra (yingqi-z20), using explicit bounds from dtq1997",
     "credit_zh": "Libra (yingqi-z20) 的区间论证采用 dtq1997 的显式界"
   },
@@ -1339,5 +1428,101 @@
     "statement_en": "For every positive integer $m$ there exists a positive integer $j_0(m)$ such that for every integer $j\\geqslant j_0(m)$ the equilateral triangle admits a dissection into $mj^2$ congruent triangles or congruent convex quadrilaterals. Taking $m=7$ does not decide whether 7 or 28 parts are possible.",
     "method_zh": "把 $m$ 的奇数部分记作 $u$. 若 $u\\geqslant3$, 将 $u$ 个单位正三角形排成一行得到等腰梯形. 稿中对 Reid 猜想的证明给出, 正三角形的整数边长 $N$ 足够大时, 能用这种梯形铺满的充要条件是 $u\\mid N^2$. 按 $m$ 中因子 $2$ 的个数选择边长, 必要时沿对称轴平分每个梯形. 若 $u=1$, 直接用正三角形或其一半. 据 George Sicherman 的记录, Timothy Chow 借助 AI 得到过每个奇数 $u$ 至少能铺成某个正三角形的结论. N230 讨论所有充分大的允许边长. 对 $u=7$, Chris Cain 已给出从边长 $252$ 开始的构造, 边长须为 7 的倍数.",
     "method_en": "Let $u$ be the odd part of $m$. For $u\\geqslant3$, a row of $u$ unit triangles forms an isosceles trapezoid. The proposed proof of Reid’s conjecture gives a tiling of an equilateral triangle of sufficiently large integral side $N$ by this trapezoid exactly when $u\\mid N^2$. The power of two in $m$ determines the scaling and whether each trapezoid is bisected along its axis. For $u=1$, use equilateral triangles or their halves. George Sicherman reports an AI-assisted result of Timothy Chow giving at least one triangle for each odd $u$. N230 treats every sufficiently large admissible side. For $u=7$, Chris Cain already gave a construction for multiples of 7 from side $252$ onward."
+  },
+  {
+    "id": "ex-libra-14-coordinates",
+    "track": "ai_ladder",
+    "level": "Lv.2",
+    "constructivity": "existence",
+    "covers_full_statement": true,
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          10,
+          14
+        ],
+        [
+          12,
+          14
+        ]
+      ]
+    },
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "label_zh": "Libra · 十四等分的精确坐标 · Lean",
+        "label_en": "Libra · Exact coordinates for 14 parts · Lean",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/formal/Poly/Coordinates.lean"
+      },
+      {
+        "label_zh": "Libra · 平面分割与形式化范围",
+        "label_en": "Libra · Planar dissections and formalization scope",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/formal/README.md"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
+      }
+    ],
+    "title_zh": "正十边形和正十二边形的十四等分 · 精确坐标",
+    "title_en": "Fourteen parts of a regular decagon or dodecagon · Exact coordinates",
+    "scope_zh": "$n=10,12$, $k=14$",
+    "scope_en": "$n=10,12$, $k=14$",
+    "statement_zh": "正十边形和正十二边形都能分成 14 个全等部分. 在这两组构造中, 每份分别由 1039 和 1020 个闭三角形拼成.",
+    "statement_en": "Both regular polygons admit 14 congruent parts. In these constructions each part consists of 1039 closed triangles for the decagon and 1020 for the dodecagon.",
+    "brief_zh": "两组已有坐标的分割均有 Lean 证明.",
+    "brief_en": "Both existing coordinate constructions have Lean proofs.",
+    "method_zh": "按精确坐标拼合三角形, 验证整份放置后的覆盖和内部不交.",
+    "method_en": "The proof assembles triangles with exact coordinates and checks coverage and disjoint interiors after placing whole parts.",
+    "formalization_note_zh": "Libra 公布了两题的 Lean 源码与整个 Poly 库的重放记录. 三角形数只描述这两个构造.",
+    "formalization_note_en": "Libra published the Lean source and a replay of the Poly library. The triangle counts describe these specific constructions."
+  },
+  {
+    "id": "ex-libra-direct",
+    "track": "ai_ladder",
+    "level": "Lv.2",
+    "constructivity": "existence",
+    "covers_full_statement": true,
+    "predicate": {
+      "type": "direct_divisibility"
+    },
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "label_zh": "Libra · 保向构造 · Lean 定理",
+        "label_en": "Libra · Direct placements · Lean theorem",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/existence/Existence/Direct.lean"
+      },
+      {
+        "label_zh": "Libra · 构造与假设",
+        "label_en": "Libra · Construction and hypotheses",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/existence/README.md"
+      },
+      {
+        "label_zh": "Libra · 编译, 公理检查与逐模块重放",
+        "label_en": "Libra · Build, axiom check and module replay",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/existence/verification/linux.log"
+      }
+    ],
+    "title_zh": "两种整除条件下的保向分割",
+    "title_en": "Direct dissections under two divisibility conditions",
+    "scope_zh": "$n\\geqslant3$, $k\\geqslant1$",
+    "scope_en": "$n\\geqslant3$, $k\\geqslant1$",
+    "statement_zh": "若 $k\\mid n$, 或者 $n$ 为偶数且 $n\\mid 2k$, 则正 $n$ 边形可以只用旋转和平移分成 $k$ 个全等部分.",
+    "statement_en": "If $k\\mid n$, or if $n$ is even and $n\\mid 2k$, a regular $n$-gon admits $k$ congruent parts using only rotations and translations.",
+    "brief_zh": "这两类常规构造均可免用反射.",
+    "brief_en": "Both elementary constructions avoid reflections.",
+    "method_zh": "按整除条件选择扇区构造或偶数边形的半边数倍构造.",
+    "method_en": "The proof uses sectors or, for even polygons, a construction for multiples of half the side count.",
+    "formalization_note_zh": "Libra 形式化了整体放置均保向的充分条件.",
+    "formalization_note_en": "Libra formalized these sufficient conditions for orientation-preserving placements of entire parts."
   }
 ]

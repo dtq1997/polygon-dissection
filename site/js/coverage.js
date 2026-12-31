@@ -109,10 +109,15 @@ export function evalPredicate(pred, n, k) {
       const exact = x => typeof x === "bigint" || Number.isSafeInteger(x);
       if (!exact(n) || !exact(k)) return false;
       const N = BigInt(n), K = BigInt(k);
-      if (N < 32768n || K < N + 32768n) return false;
+      if (N < 32768n) return false;
+      // Libra, Dec 31 correction. Both endpoints are inclusive.
+      const lower = N < 42500n ? 33n * N : N + (N < 1360000n ? 42500n : 32768n);
+      if (K < lower) return false;
       if (N < 98304n) return K <= N + N * N / 700n;
       return K <= 2n * N + N ** 3n / (N < 268435456n ? 32n : 3n);
     }
+    case "direct_divisibility":
+      return n >= 3 && k >= 1 && (n % k === 0 || (n % 2 === 0 && k % (n / 2) === 0));
     case "divides_2n":
       return (2 * n) % k === 0;
     case "even_rhombus":
@@ -559,6 +564,7 @@ export class AtlasEngine {
       nonElemFamilies.some((f) => f.orientation_preserving) ||
       activeExistence.some(
         (e) =>
+          e.predicate.type === "direct_divisibility" ||
           (e.predicate.type === "libra_da_36" && [3n, 6n].some(q => {
             const N = BigInt(n), K = BigInt(k);
             if (K % q !== 0n) return false;

@@ -215,6 +215,8 @@ export const I18N = {
         restricted_theory: "Restricted theory",
         illustrated_report: "Illustrated report",
         animation: "Animation",
+        visualization: "Interactive visualization",
+        review: "Proposed port",
       },
     },
     footer: {
@@ -432,6 +434,8 @@ export const I18N = {
         restricted_theory: "受限理论",
         illustrated_report: "图示报告",
         animation: "动画",
+        visualization: "交互演示",
+        review: "移植提议",
       },
     },
     footer: {

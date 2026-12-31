@@ -230,6 +230,104 @@
     "brief_zh": "计算机辅助证明稿主张可以排除正十七边形五等分, 允许每份带孔、不连通或整体翻面. 作者已将其列入不可分性证明稿."
   },
   {
+    "id": "imp-23-5-yingqi",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-31",
+    "scope": "unconditional",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          23,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label_zh": "Libra · 正二十三边形反证初稿",
+        "label_en": "Libra · Preliminary argument for the 23-gon",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/five/%E4%BA%8C%E5%8D%81%E4%B8%89%E8%BE%B9%E5%BD%A2.md"
+      },
+      {
+        "label_zh": "Libra · 末轮复算",
+        "label_en": "Libra · Final-round replay",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/audit/31/end23.log"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
+      }
+    ],
+    "title_zh": "正二十三边形五等分 · 待核反证初稿",
+    "title_en": "Five parts of a regular 23-gon · Preliminary draft",
+    "scope_zh": "$(n,k)=(23,5)$",
+    "scope_en": "$(n,k)=(23,5)$",
+    "statement_zh": "Libra 仍将这道题列为未解. 初稿主张正二十三边形不能五等分, 允许每份不连通, 带孔或整体翻面.",
+    "statement_en": "Libra still lists this case as open. The preliminary draft argues that a regular 23-gon cannot be divided into five congruent parts, even allowing holes, disconnected parts and reflections of whole parts.",
+    "brief_zh": "正二十三边形五等分的反证初稿待核. 作者仍列为未解.",
+    "brief_en": "The preliminary exclusion for the 23-gon awaits review. The author still lists this case as open.",
+    "method_zh": "按五份的朝向分类, 用接触关系和几何约束逐轮排除可能的角度区间.",
+    "method_en": "The draft groups placements by orientation and successively excludes angle intervals using contacts and geometric constraints.",
+    "formalization_note_zh": "虚线叉只表示已有公开反证初稿. 作者从上一轮的 300 条记录和 402 个方向带复算末轮, 没有留下方向带. 共同归约, 几何引理, 程序和前面各轮仍须独立复核.",
+    "formalization_note_en": "The dashed cross marks a public draft. The author reran the last round from 300 records and 402 orientation bands, leaving no bands. The common reductions, geometric lemmas, implementation and earlier rounds still need independent review."
+  },
+  {
+    "id": "imp-29-5-yingqi",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "covers_full_statement": false,
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-31",
+    "scope": "unconditional",
+    "predicate": {
+      "type": "explicit_pairs",
+      "pairs": [
+        [
+          29,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label_zh": "Libra · 正二十九边形反证初稿",
+        "label_en": "Libra · Preliminary argument for the 29-gon",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/five/%E4%BA%8C%E5%8D%81%E4%B9%9D%E8%BE%B9%E5%BD%A2.md"
+      },
+      {
+        "label_zh": "Libra · 末轮复算",
+        "label_en": "Libra · Final-round replay",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/audit/31/end29.log"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
+      }
+    ],
+    "title_zh": "正二十九边形五等分 · 待核反证初稿",
+    "title_en": "Five parts of a regular 29-gon · Preliminary draft",
+    "scope_zh": "$(n,k)=(29,5)$",
+    "scope_en": "$(n,k)=(29,5)$",
+    "statement_zh": "Libra 仍将这道题列为未解. 初稿主张正二十九边形不能五等分, 允许每份不连通, 带孔或整体翻面.",
+    "statement_en": "Libra still lists this case as open. The preliminary draft argues that a regular 29-gon cannot be divided into five congruent parts, even allowing holes, disconnected parts and reflections of whole parts.",
+    "brief_zh": "正二十九边形五等分的反证初稿待核. 作者仍列为未解.",
+    "brief_en": "The preliminary exclusion for the 29-gon awaits review. The author still lists this case as open.",
+    "method_zh": "按五份的朝向分类, 用接触关系和几何约束逐轮排除可能的角度区间.",
+    "method_en": "The draft groups placements by orientation and successively excludes angle intervals using contacts and geometric constraints.",
+    "formalization_note_zh": "虚线叉只表示已有公开反证初稿. 作者从上一轮的 110 条记录和 154 个方向带复算末轮, 没有留下方向带. 共同归约, 几何引理, 程序和前面各轮仍须独立复核.",
+    "formalization_note_en": "The dashed cross marks a public draft. The author reran the last round from 110 records and 154 orientation bands, leaving no bands. The common reductions, geometric lemmas, implementation and earlier rounds still need independent review."
+  },
+  {
     "id": "imp-basit-langi-2024",
     "scope": "restricted",
     "track": "human_traditional",
@@ -494,8 +592,8 @@
     "title_zh": "离散相对运动群与保持直径限制下的整除障碍",
     "statement_en": "Manuscripts claim that: (1) for $n \\notin \\{3, 4, 6\\}$, a regular $n$-gon admits a $k$-part dissection whose relative motions generate a discrete subgroup of $\\mathrm{Isom}(\\mathbb{R}^2)$ if and only if $k \\mid 2n$; and (2) for odd $n \\geqslant 5$, a dissection preserving the diameter of the regular $n$-gon exists if and only if $k \\mid 2n$.",
     "statement_zh": "研究稿主张: (1) 当 $n \\notin \\{3, 4, 6\\}$ 时, 正 $n$ 边形存在相对运动群为 $\\mathrm{Isom}(\\mathbb{R}^2)$ 离散子群的 $k$ 等分, 当且仅当 $k \\mid 2n$. (2) 当 $n \\geqslant 5$ 为奇数时, 存在原型保持母图直径的 $k$ 等分, 当且仅当 $k \\mid 2n$.",
-    "restriction_en": "Restricted to discrete relative motion groups (explaining why single-lattice searches fail for $n \\notin \\{3, 4, 6\\}$) or diameter-preserving prototypes. Unreviewed public proof drafts.",
-    "restriction_zh": "分别限定相对运动群离散 (解释了为何在 $n \\notin \\{3,4,6\\}$ 时单格搜索难以找到非平凡解) 或原型保持母图直径, 属未经评审的公开证明稿.",
+    "restriction_en": "The relative motion group must be discrete in the first claim. The second requires preservation of diameter. Neither excludes unrestricted dissections.",
+    "restriction_zh": "这里分别限制相对运动群离散或原型保持母图直径. 两者都不能用于排除一般分割.",
     "scope_en": "$n \\notin \\{3, 4, 6\\}$ discrete group, or odd $n \\geqslant 5$ diameter-preserving",
     "scope_zh": "$n \\notin \\{3, 4, 6\\}$ 离散运动群, 或奇数 $n \\geqslant 5$ 保持直径",
     "brief_en": "Only $k \\mid 2n$ is attainable when $n \\notin \\{3, 4, 6\\}$ with a discrete motion group, or when odd $n \\geqslant 5$ preserves the polygon diameter.",
@@ -503,8 +601,8 @@
     "predicate": {
       "type": "asymptotic_only"
     },
-    "formalization_note_en": "Unreviewed AI-assisted manuscripts (`decidability/平移子群.md`, `pent6/直径.md`), not formally verified.",
-    "formalization_note_zh": "未经评审的 AI 辅助文稿 (`decidability/平移子群.md`, `pent6/直径.md`), 尚未形式化.",
+    "formalization_note_en": "The discrete-group claim remains a draft. The diameter criterion now has a Lean proof for every side count, linked below.",
+    "formalization_note_zh": "离散群条件下的结论仍属证明稿. 保持直径的结论已有适用于所有边数的 Lean 证明, 见下列源码.",
     "method_en": "Crystallographic restriction on planar discrete groups combined with cyclotomic and boundary-endpoint constraints.",
     "method_zh": "利用平面离散群的晶体学限制, 分圆结构与端点边界约束.",
     "contributors": [
@@ -516,6 +614,11 @@
         "label_en": "yingqi-z20 (RESULTS.md §4)",
         "label_zh": "yingqi-z20 进展总结第 4 节",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/RESULTS.md"
+      },
+      {
+        "label_zh": "Libra · 保持直径的判据",
+        "label_en": "Libra · Diameter criterion",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/formal/Poly/Classification.lean"
       }
     ]
   },
@@ -596,6 +699,51 @@
     "id": "imp-odd-six",
     "scope": "restricted",
     "track": "ai_ladder",
+    "level": "Lv.2",
+    "covers_full_statement": true,
+    "predicate": {
+      "type": "odd_six"
+    },
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "date": "2026-12-31",
+    "sources": [
+      {
+        "label_zh": "Libra · 两种定向与原型对称性",
+        "label_en": "Libra · Both orientations and prototype symmetry",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/formal/Poly/DirectSix.lean"
+      },
+      {
+        "label_en": "Libra · Odd polygons in six parts",
+        "label_zh": "Libra · 奇数边形六等分的反射必要性",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/pent6/奇数边形六等分的反射必要性.md"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
+      }
+    ],
+    "title_zh": "奇数边形六等分的反射限制",
+    "title_en": "Reflection Restrictions for Six-Partitions of Odd Polygons",
+    "scope_zh": "奇数 $n \\ge 5$, $3 \\nmid n$, $k = 6$",
+    "scope_en": "Odd $n \\ge 5$, $3 \\nmid n$, $k = 6$",
+    "brief_zh": "六等分若存在, 必须同时有保向和反向放置, 且原型无反射对称轴.",
+    "brief_en": "If a congruent $6$-partition exists, it must use both direct and reflected placements, and the prototile has no reflection axis.",
+    "statement_zh": "设奇数 $n \\ge 5$ 且 $3$ 不整除 $n$. 若正 $n$ 边形存在六等分, 则必须同时有保向放置和反向放置, 且单份原型不可能有反射对称轴.",
+    "statement_en": "Let $n \\ge 5$ be an odd integer not divisible by $3$. If a regular $n$-gon admits a congruent $6$-partition, it must contain both direct and reflected placements, and the prototile cannot have a reflection symmetry axis.",
+    "restriction_zh": "这是对六等分放置方式的必要条件, 不能单独判定正五边形能否六等分.",
+    "restriction_en": "This necessary condition on placements leaves the existence of six parts for the regular pentagon undecided.",
+    "method_zh": "归属 Libra (yingqi-z20). 沿用 dtq1997 端点消去法并分析六项消失和.",
+    "method_en": "Due to Libra (yingqi-z20). Follows the endpoint elimination method of dtq1997 and analyzes six-term vanishing sums.",
+    "formalization_note_zh": "Libra 的 Lean 定理同时给出两种定向的必要性和原型无反向对称性, 无需假设旋转子群的阶为素数幂.",
+    "formalization_note_en": "Libra’s Lean proof requires both orientations and rules out orientation-reversing symmetries of the prototype. It needs no prime-power hypothesis."
+  },
+  {
+    "id": "imp-odd-six-pairing",
+    "scope": "restricted",
+    "track": "ai_ladder",
     "level": "Lv.1",
     "covers_full_statement": false,
     "predicate": {
@@ -607,11 +755,6 @@
     "date": "2026-12-27",
     "sources": [
       {
-        "label_en": "Libra · Odd polygons in six parts",
-        "label_zh": "Libra · 奇数边形六等分的反射必要性",
-        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/pent6/奇数边形六等分的反射必要性.md"
-      },
-      {
         "label_zh": "Libra · 六份的定向与镜像配对",
         "label_en": "Libra · Orientations and reflection pairs for six parts",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/pent6/%E7%B4%A0%E6%95%B0%E5%B9%82%E6%97%8B%E8%BD%AC%E7%BE%A4.md#L5-L10"
@@ -622,20 +765,20 @@
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/oddsmall/orientation.zh.md"
       }
     ],
-    "title_zh": "奇数边形六等分的反射限制",
-    "title_en": "Reflection Restrictions for Six-Partitions of Odd Polygons",
+    "title_zh": "奇数边形六等分 · 素数幂条件下的镜像配对",
+    "title_en": "Six parts of an odd-sided polygon · Pairing under a prime-power hypothesis",
     "scope_zh": "奇数 $n \\ge 5$, $3 \\nmid n$, $k = 6$",
     "scope_en": "Odd $n \\ge 5$, $3 \\nmid n$, $k = 6$",
-    "brief_zh": "六等分若存在, 必须同时有保向和反向放置, 且原型无反射对称轴.",
-    "brief_en": "If a congruent $6$-partition exists, it must use both direct and reflected placements, and the prototile has no reflection axis.",
-    "statement_zh": "设奇数 $n \\ge 5$ 且 $3$ 不整除 $n$. 若正 $n$ 边形存在六等分, 则必须同时有保向放置和反向放置, 且单份原型不可能有反射对称轴. Libra 的另一篇研究稿进一步假设, 取一份为原型后, 六个放置的线性部分生成的群中, 旋转子群的阶为 $p^e$, 其中 $p\\geqslant5$ 为素数, $e$ 为正整数. 此时 $n=p^l$, $1\\leqslant l\\leqslant e$, 且母图关于某一条对称轴的反射将这六个放置两两交换. 因此两种定向各有三份.",
-    "statement_en": "Let $n \\ge 5$ be an odd integer not divisible by $3$. If a regular $n$-gon admits a congruent $6$-partition, it must contain both direct and reflected placements, and the prototile cannot have a reflection symmetry axis. A second manuscript by Libra takes one part as the prototype and considers the group generated by the linear parts of the six placements. If its rotation subgroup has order $p^e$ for a prime $p\\geqslant5$ and a positive integer $e$, then $n=p^l$ with $1\\leqslant l\\leqslant e$. A single reflection symmetry of the polygon interchanges the six placements in pairs, so each orientation occurs three times.",
+    "brief_zh": "若旋转子群的阶为素数幂且素数至少为 5, 稿中给出两种定向各三份的必要条件.",
+    "brief_en": "For rotation subgroup order a power of a prime at least 5, the draft requires three placements of each orientation.",
+    "statement_zh": "设 $n\\geqslant5$ 为奇数且 $3\\nmid n$. 取一份为原型后, 六个放置的线性部分生成的群中, 旋转子群的阶为 $p^e$, 其中 $p\\geqslant5$ 为素数, $e$ 为正整数. 此时 $n=p^l$, $1\\leqslant l\\leqslant e$, 且母图关于某一条对称轴的反射将这六个放置两两交换. 因此两种定向各有三份.",
+    "statement_en": "Let $n\\geqslant5$ be odd with $3\\nmid n$. Take one of the six parts as prototype and consider the group generated by the linear parts of the placements. If its rotation subgroup has order $p^e$ for a prime $p\\geqslant5$ and a positive integer $e$, then $n=p^l$ with $1\\leqslant l\\leqslant e$. A single reflection symmetry of the polygon interchanges the six placements in pairs, so each orientation occurs three times.",
     "restriction_zh": "镜像配对的论证另假设旋转子群的阶满足上述条件. 这些必要条件不能单独决定 $(5, 6)$.",
     "restriction_en": "The pairing argument uses the stated hypothesis on the order of the rotation subgroup. These necessary conditions alone do not decide $(5, 6)$.",
-    "method_zh": "归属 Libra (yingqi-z20). 沿用 dtq1997 端点消去法并分析六项消失和.",
-    "method_en": "Due to Libra (yingqi-z20). Follows the endpoint elimination method of dtq1997 and analyzes six-term vanishing sums.",
-    "formalization_note_zh": "完整证明属未同行评审的公开研究稿, 尚未进行形式化.",
-    "formalization_note_en": "From an unrefereed public research manuscript, with no formalization yet."
+    "method_zh": "在旋转子群的阶为素数幂的条件下分析六份的定向与端点矩阵.",
+    "method_en": "The draft studies orientations and endpoint matrices under the prime-power hypothesis.",
+    "formalization_note_zh": "镜像配对的推导仍待复核. 六等分必须混用两种定向的 Lean 定理未涵盖这一步.",
+    "formalization_note_en": "The pairing argument awaits review. The Lean proof that both orientations occur does not establish the pairing."
   },
   {
     "id": "imp-even-angles",
@@ -1578,5 +1721,100 @@
     "restriction_en": "This requires convexity. A separate manuscript by Wuyouqwq treats the same question. The seven-part question for a square without convexity is still open.",
     "method_zh": "稿中对边长按方向加权求和, 用矩形对边相消和份数为奇数推出各类方向的有向边长和为零, 再按边数讨论.",
     "method_en": "The proof weights lengths by direction. Cancellation on opposite sides and the odd number of pieces force signed lengths to balance in each direction class. The argument then splits by the number of sides."
+  },
+  {
+    "id": "imp-libra-diameter",
+    "track": "ai_ladder",
+    "level": "Lv.2",
+    "scope": "restricted",
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "covers_full_statement": true,
+    "date": "2026-12-31",
+    "predicate": {
+      "type": "asymptotic_only"
+    },
+    "sources": [
+      {
+        "label_zh": "Libra · 保持直径的判据",
+        "label_en": "Libra · Diameter criterion",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/formal/Poly/Classification.lean"
+      },
+      {
+        "label_zh": "Libra · 包含全部顶点",
+        "label_en": "Libra · Containing all vertices",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/formal/Poly/Touch.lean"
+      },
+      {
+        "label_zh": "Libra · 平面分割与形式化范围",
+        "label_en": "Libra · Planar dissections and formalization scope",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/formal/README.md"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
+      }
+    ],
+    "formalization_note_zh": "Libra 公开了平面几何命题的 Lean 证明和 Poly 库重放记录.",
+    "formalization_note_en": "Libra published a Lean proof of the geometric statement and a replay of the Poly library.",
+    "title_zh": "保持直径与包含全部顶点",
+    "title_en": "Preserving diameter and containing every vertex",
+    "scope_zh": "$n\\geqslant3$, $k\\geqslant1$",
+    "scope_en": "$n\\geqslant3$, $k\\geqslant1$",
+    "statement_zh": "正 $n$ 边形能分为 $k$ 个全等部分且每份的直径等于母图直径, 当且仅当 $k\\mid 2n$. 若改为要求每份都包含母图的全部顶点, 仍有同一充要条件.",
+    "statement_en": "A regular $n$-gon admits $k$ congruent parts each having the diameter of the polygon if and only if $k\\mid 2n$. The same criterion holds if each part must contain every vertex of the polygon.",
+    "brief_zh": "两种附加条件下都恰好要求 $k\\mid2n$.",
+    "brief_en": "Either additional requirement gives precisely $k\\mid2n$.",
+    "restriction_zh": "各份边界可以相交. 若不要求保持直径, 此整除条件未必必要.",
+    "restriction_en": "Boundaries may overlap. The divisibility condition need not hold when the diameter may decrease.",
+    "method_zh": "必要性利用直径两端的顶点. 充分性给出每份都包含全部顶点的构造.",
+    "method_en": "The necessity argument uses vertices at the ends of a diameter. The construction places all vertices in every part."
+  },
+  {
+    "id": "imp-libra-translation",
+    "track": "ai_ladder",
+    "level": "Lv.2",
+    "scope": "restricted",
+    "contributors": [
+      "yingqi-z20"
+    ],
+    "covers_full_statement": true,
+    "date": "2026-12-31",
+    "predicate": {
+      "type": "asymptotic_only"
+    },
+    "sources": [
+      {
+        "label_zh": "Libra · 纯平移分类",
+        "label_en": "Libra · Translation-only classification",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/formal/Poly/Translation.lean"
+      },
+      {
+        "label_zh": "Libra · 平面分割与形式化范围",
+        "label_en": "Libra · Planar dissections and formalization scope",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/formal/README.md"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
+      }
+    ],
+    "formalization_note_zh": "Libra 公开了平面几何命题的 Lean 证明和 Poly 库重放记录.",
+    "formalization_note_en": "Libra published a Lean proof of the geometric statement and a replay of the Poly library.",
+    "title_zh": "只用平移的全等分割",
+    "title_en": "Dissections by translations alone",
+    "scope_zh": "$n\\geqslant3$, $k\\geqslant2$",
+    "scope_en": "$n\\geqslant3$, $k\\geqslant2$",
+    "statement_zh": "对任意 $k\\geqslant2$, 正 $n$ 边形可分为同一原型的 $k$ 个平移像, 当且仅当 $n=4$.",
+    "statement_en": "For each $k\\geqslant2$, a regular $n$-gon can be dissected into $k$ translates of one prototype if and only if $n=4$.",
+    "brief_zh": "只用平移且至少分两份时, 母图只能是正方形.",
+    "brief_en": "Only a square admits two or more parts using translations alone.",
+    "restriction_zh": "每份只允许整体平移.",
+    "restriction_en": "Each copy is obtained by translating the entire prototype.",
+    "method_zh": "正方形可平分为平行条带. 反向推导排除其他正多边形.",
+    "method_en": "Parallel strips work for the square. The converse rules out every other regular polygon."
   }
 ]

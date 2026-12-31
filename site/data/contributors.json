@@ -438,10 +438,11 @@
     "roles": [
       "first_discovery",
       "generalization",
-      "independent_discovery"
+      "independent_discovery",
+      "formalization"
     ],
-    "summary_en": "Libra gives exact coordinates for dissections of the regular decagon and the regular dodecagon into 14 congruent parts each. Twelve further examples illustrate two sector constructions. Libra also presents 33 draft dissection proofs and several infinite families. There is a Lean impossibility proof for five congruent parts in the regular heptagon and computer-assisted draft impossibility proofs for the regular 11-, 13-, and 17-gons. A preliminary draft for the 19-gon awaits verification.",
-    "summary_zh": "Libra 给出正十边形和正十二边形各自十四等分的精确坐标, 以及两类扇区构造的 12 组坐标, 还给出 33 项可分性证明稿和若干无穷族. 正七边形五等分有 Lean 反证, 十一、十三和十七边形有计算机辅助反证稿. 十九边形有待核初稿.",
+    "summary_en": "Libra gives exact coordinates for two 14-part dissections and twelve sector examples, along with 33 existence drafts and several infinite families. Lean proofs cover 24 parts for the nonagon and both 14-part examples. For five parts there is a Lean exclusion for the heptagon and computer-assisted arguments for the 11-, 13- and 17-gons. The 19-, 23- and 29-gons remain open in the author’s list pending review of preliminary arguments.",
+    "summary_zh": "Libra 给出两组十四等分和 12 组扇区构造的精确坐标, 另有 33 项可分性证明稿和若干无穷族. 正九边形 24 等分和两组十四等分已有 Lean 证明. 五等分方面, 正七边形有 Lean 反证, 十一, 十三和十七边形有计算机辅助反证稿. 十九, 二十三和二十九边形的反证初稿待核, 作者仍列为未解.",
     "links": [
       {
         "label_en": "congruent-polygon-dissections (GitHub)",
@@ -467,6 +468,21 @@
         "label_en": "Libra · Two components",
         "label_zh": "Libra · 两个连通分支",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/even6/sector/oddhalf.md"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
+      },
+      {
+        "label_zh": "Libra · 正九边形 24 等分 · Lean 定理",
+        "label_en": "Libra · Nonagon in 24 parts · Lean theorem",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/existence/Existence/Nine.lean#L36-L37"
+      },
+      {
+        "label_zh": "Libra · 区间下端勘误",
+        "label_en": "Libra · Correction to the lower endpoints",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/families/%E5%8B%98%E8%AF%AF.md"
       }
     ],
     "short_en": "Libra (yingqi-z20)",
@@ -1721,5 +1737,78 @@
         "url": "https://worldresearchstate.com/research/papers/WRS-P007621/v/1/"
       }
     ]
+  },
+  {
+    "id": "aditya-pullagurla",
+    "handle": "Zenodo",
+    "period": "Dec 2026",
+    "roles": [
+      "restricted_theory"
+    ],
+    "links": [
+      {
+        "label_zh": "Aditya Reddy Pullagurla · 连通开集五等分预印本",
+        "label_en": "Aditya Reddy Pullagurla · Preprint on five connected open sets",
+        "url": "https://doi.org/10.5281/zenodo.25775710"
+      }
+    ],
+    "name_zh": "Aditya Reddy Pullagurla",
+    "name_en": "Aditya Reddy Pullagurla",
+    "short_zh": "Aditya Reddy Pullagurla",
+    "short_en": "Aditya Reddy Pullagurla",
+    "summary_zh": "12 月 30 日的预印本讨论正三角形五等分, 要求每份为连通开集的闭包. 作者报告了 AI 辅助的计算机反证. 本站尚未独立复核, 普通五等分构造不受影响.",
+    "summary_en": "A December 30 preprint studies five congruent connected open sets whose closures cover an equilateral triangle exactly. The author reports an AI-assisted computer argument, pending independent review here. The unrestricted five-part construction is unaffected."
+  },
+  {
+    "id": "maximusmaximus",
+    "handle": "maximusmaximus",
+    "period": "Dec 2026",
+    "roles": [
+      "visualization"
+    ],
+    "links": [
+      {
+        "label_zh": "Penta Symmetry Studio · 互动演示",
+        "label_en": "Penta Symmetry Studio · Interactive demo",
+        "url": "https://penta-symmetry-studio.pages.dev/"
+      },
+      {
+        "label_zh": "正五边形数据",
+        "label_en": "Pentagon data",
+        "url": "https://github.com/maximusmaximus/penta-symmetry-studio/commit/c7e0c618575f2b6e604c3de486f2f72d35d11e43"
+      },
+      {
+        "label_zh": "正七和九边形数据",
+        "label_en": "Heptagon and nonagon data",
+        "url": "https://github.com/maximusmaximus/penta-symmetry-studio/commit/c734ff1fe045f425e924a4c6df54b1486e5b6df6"
+      }
+    ],
+    "name_zh": "Max Infeld",
+    "name_en": "Max Infeld",
+    "short_zh": "Max Infeld",
+    "short_en": "Max Infeld",
+    "summary_zh": "Penta Symmetry Studio 采用 dtq1997 已公开的正五, 七和九边形四等分数据, 可交互地移动和拼接图样. 这里记录可视化贡献, 原构造的署名不变.",
+    "summary_en": "Penta Symmetry Studio uses dtq1997’s published four-part data for the regular pentagon, heptagon and nonagon. It lets visitors move and align the pieces. This credit is for the visualization."
+  },
+  {
+    "id": "kiringyj",
+    "handle": "KiringYJ",
+    "period": "Dec 2026",
+    "roles": [
+      "review"
+    ],
+    "links": [
+      {
+        "label_zh": "fidelitylib · 移植讨论",
+        "label_en": "fidelitylib · Port discussion",
+        "url": "https://github.com/KiringYJ/fidelitylib/issues/374"
+      }
+    ],
+    "name_zh": "KiringYJ",
+    "name_en": "KiringYJ",
+    "short_zh": "KiringYJ",
+    "short_en": "KiringYJ",
+    "summary_zh": "在 fidelitylib 提出核对 dtq1997 的三等分判据与四等分定理, 以及 kermanx 的道路连通构造, 讨论能否共用平面几何定义. 目前是公开的移植提议, 尚未完成移植或独立验证.",
+    "summary_en": "An open fidelitylib issue proposes comparing dtq1997’s trisection criterion and four-part theorem with kermanx’s path-connected constructions for a common planar geometry interface. The proposal has yet to produce a port or independent verification."
   }
 ]

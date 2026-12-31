@@ -881,6 +881,16 @@
         "label_en": "yingqi-z20 · exact coordinates",
         "label_zh": "yingqi-z20 · 精确坐标",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/concrete/10-14/polygons.txt"
+      },
+      {
+        "label_zh": "Libra · 十四等分的精确坐标 · Lean",
+        "label_en": "Libra · Exact coordinates for 14 parts · Lean",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/formal/Poly/Coordinates.lean"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
       }
     ],
     "license_note_en": "Local interactive redrawing from yingqi-z20's published exact coordinates; original repository linked above.",
@@ -899,8 +909,8 @@
       "status": "exact_symbolic",
       "badge_en": "Dual Independent Exact Checkers",
       "badge_zh": "双独立精确核验",
-      "details_en": "Verified both by oriented boundary endpoint cancellation (`check.py`) and by an independent triangulation + separating-axis + area checker (`crosscheck.py`, 14,546 triangles, 29,732 tested pairs) over $\\mathbb{Q}(\\sqrt{5})$.",
-      "details_zh": "通过有向边界抵消与独立三角剖分分离轴检验双重精确核验.",
+      "details_en": "Verified both by oriented boundary endpoint cancellation (`check.py`) and by an independent triangulation + separating-axis + area checker (`crosscheck.py`, 14,546 triangles, 29,732 tested pairs) over $\\mathbb{Q}(\\sqrt{5})$. Libra also gives a Lean proof using 1039 closed triangles per part.",
+      "details_zh": "通过有向边界抵消与独立三角剖分分离轴检验双重精确核验. Libra 另给出每份由 1039 个闭三角形拼成的 Lean 证明.",
       "algebraic_field": "$\\mathbb{Q}(\\mathrm{e}^{\\mathrm{i}\\pi/5})$"
     },
     "principle_en": "Combines 10 central rotational copies $r^j Q$ ($0 \\leqslant j < 10$) with 4 shifted copies $r^{5j}(Q+2)$ and $r^{5j+2}\\overline{(Q+2)}$ ($j = 0, 1$), covering the regular decagon of circumradius $14(\\phi-1)$ using 795 simple polygons (2,629 vertex occurrences) per part.",
@@ -975,6 +985,16 @@
         "label_en": "yingqi-z20 · exact coordinates",
         "label_zh": "yingqi-z20 · 精确坐标",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/concrete/12-14/polygons.txt"
+      },
+      {
+        "label_zh": "Libra · 十四等分的精确坐标 · Lean",
+        "label_en": "Libra · Exact coordinates for 14 parts · Lean",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/formal/Poly/Coordinates.lean"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
       }
     ],
     "license_note_en": "Local interactive redrawing from yingqi-z20's published exact coordinates; original repository linked above.",
@@ -993,8 +1013,8 @@
       "status": "exact_symbolic",
       "badge_en": "Dual Independent Exact Checkers",
       "badge_zh": "双独立精确核验",
-      "details_en": "Verified both by oriented boundary cancellation (`check.py`) and by independent triangulation + separating-axis checking (`crosscheck.py`, 14,280 triangles, 32,974 tested pairs) over $\\mathbb{Q}(\\sqrt{3})$.",
-      "details_zh": "通过有向边界抵消与独立三角剖分分离轴检验双重精确核验.",
+      "details_en": "Verified both by oriented boundary cancellation (`check.py`) and by independent triangulation + separating-axis checking (`crosscheck.py`, 14,280 triangles, 32,974 tested pairs) over $\\mathbb{Q}(\\sqrt{3})$. Libra also gives a Lean proof using 1020 closed triangles per part.",
+      "details_zh": "通过有向边界抵消与独立三角剖分分离轴检验双重精确核验. Libra 另给出每份由 1020 个闭三角形拼成的 Lean 证明.",
       "algebraic_field": "$\\mathbb{Q}(\\sqrt{3})$"
     },
     "principle_en": "Inside a regular dodecagon of inradius $42$, combines 8 central copies $r^{3j} Q, r^{3j} \\bar{Q}$ ($0 \\leqslant j < 4$) with 6 shifted copies $r^{4j}(rQ+12)$ and $r^{4j+2}\\overline{(rQ+12)}$ ($0 \\leqslant j < 3$), where $r = \\mathrm{e}^{\\mathrm{i}\\pi/6}$.",

@@ -1062,8 +1062,8 @@
     "predicate": {
       "type": "asymptotic_only"
     },
-    "method_en": "Builds equivariant fractional flows on quotient lattices and invokes an unformalized finite-window rounding lemma (`引理 E`) to turn signed integer flows into piecewise-polygonal 0–1 matchings. Does not apply to small values such as $s = 1$.",
-    "method_zh": "在商格上构造等变分数流并借助尚未形式化的有限窗口整数化引理 (引理 E) 将带符号整数流转化为有限多边形零一匹配. 不可直接代入 $s = 1$ 等小参数.",
+    "method_en": "The draft builds equivariant fractional flows on quotient lattices and uses finite-window rounding lemma E to convert signed integer flows into polygonal 0–1 matchings. The lemma has a Lean proof. Its hypotheses still need verification for this family. The argument does not apply directly to small values such as $s=1$.",
+    "method_zh": "在商格上构造等变分数流, 用有限窗口整数化引理 E 将带符号整数流转化为有限多边形零一匹配. 引理本身已有 Lean 证明, 这个无穷族仍须验证引理的各项假设. 不可直接代入 $s=1$ 等小参数.",
     "complexity_en": "Non-constructive / asymptotic threshold depending on $(N, K)$.",
     "complexity_zh": "渐近非构造结果, 阈值依赖于 $(N, K)$.",
     "connected": false,
@@ -1088,6 +1088,16 @@
         "label_en": "Libra Theorem 5 (prime powers)",
         "label_zh": "Libra 定理 5 (含素数幂)",
         "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/6268c958b1847d7534e9d963d622cc59166c8469/families/任意有理比例的素数幂.md"
+      },
+      {
+        "label_zh": "Libra · 整数化引理 E 的适用条件",
+        "label_en": "Libra · Hypotheses of rounding lemma E",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/integerization/README.md"
+      },
+      {
+        "label_zh": "Libra · 12 月 31 日复核范围",
+        "label_en": "Libra · Scope of the December 31 checks",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/2d48dde8711a22c0df03d9bc3225ba921d5eaea2/VERIFICATION.md"
       }
     ],
     "parametric_generator": null,

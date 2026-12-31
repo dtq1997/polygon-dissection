@@ -83,3 +83,35 @@ for (let n = 3; n <= 200; n++) {
   }
 }
 console.log('PASS: draft scope, existing records and verified-only results through 200 × 200.');
+
+// Test the corrected result separately: unrelated theorems may also apply.
+const inInterval = (n, k) => engine.evalTheoremOverlay(n, k, ['ex-libra-piecewise-interval']).hit;
+assert(!inInterval(32767, 33 * 32767));
+for (const [n, lower] of [
+  [32768, 33 * 32768], [42499, 33 * 42499], [42500, 85000],
+  [98303, 98303 + 42500], [98304, 98304 + 42500], [1359999, 1359999 + 42500],
+  [1360000, 1360000 + 32768], [2 ** 28 - 1, 2 ** 28 - 1 + 32768], [2 ** 28, 2 ** 28 + 32768],
+]) {
+  assert(!inInterval(n, lower - 1) && inInterval(n, lower), n);
+  const N = BigInt(n);
+  const upper = n < 98304 ? N + N * N / 700n :
+    2n * N + N ** 3n / (n < 2 ** 28 ? 32n : 3n);
+  assert(inInterval(N, upper) && !inInterval(N, upper + 1n), n);
+}
+const checked = (n, k) => engine.classifyCell(n, k, { verifiedOnly: true });
+assert.equal(checked(9, 24).status, 'lv2');
+for (const n of [10, 12]) assert.equal(checked(n, 14).status, 'explicit');
+for (const n of [19, 23, 29]) {
+  assert.equal(engine.classifyCell(n, 5).status, 'impossible_provisional');
+  assert.equal(checked(n, 5).status, 'unknown');
+}
+for (const id of ['imp-odd-six', 'imp-odd-six-pairing']) {
+  assert(engine.classifyCell(5, 6).info.impossibility.some(i => i.id === id));
+  assert.equal(checked(5, 6).info.impossibility.some(i => i.id === id), id === 'imp-odd-six');
+}
+for (let n = 3; n <= 30; n++) for (let k = 1; k <= 30; k++) {
+  const direct = n % k === 0 || (n % 2 === 0 && 2 * k % n === 0);
+  assert.equal(engine.evalTheoremOverlay(n, k, ['ex-libra-direct']).hit, direct);
+  if (direct) assert(engine.classifyCell(n, k, { topology: 'orientation_preserving', verifiedOnly: true }).matchesFilter);
+}
+console.log('PASS: interval endpoints, formalized placements and draft exclusions.');
