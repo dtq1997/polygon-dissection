@@ -4,7 +4,7 @@ public import OddFour.Separation
 
 @[expose] public section
 
-/-! `finite.md` lines 40–53 and 72–80. The cut is polygonal, invariant under
+/-! The cut is polygonal, invariant under
 G, and its radius in the unscaled coordinates is bounded independently of M. -/
 noncomputable section
 open Complex Set Pentagon

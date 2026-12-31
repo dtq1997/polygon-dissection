@@ -5,7 +5,7 @@ public import OddFour.CopyCut
 
 @[expose] public section
 
-/-! `finite.md`, lines 188–198. Project a perfect matching on copies,
+/-! Project a perfect matching on copies,
 discarding loops and reducing parallel edges modulo two. -/
 
 open SimpleGraph Set Function

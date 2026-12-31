@@ -7,7 +7,7 @@ public import Mathlib.Tactic.FinCases
 
 @[expose] public section
 
-/-! `finite.md` lines 232–239. Three colours per motion, regardless of its
+/-! Three colours per motion, regardless of its
 period or displacement. Compare consecutive points in lexicographic order,
 treating the exterior as a single top element. In a constant run of comparison
 bits, mark alternate positions, starting at the penultimate position. -/

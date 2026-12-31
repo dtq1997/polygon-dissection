@@ -4,7 +4,7 @@ public import OddFour.Arc
 
 @[expose] public section
 
-/-! `finite.md` lines 69–78. One round on each circle, as a function of the
+/-! One round on each circle, as a function of the
 set D of positive points still demanding a mate. If both ends of the unique
 positive-positive edge demand a mate we go forward, omitting its second end.
 If only its first end does, go backwards on the whole circle. -/

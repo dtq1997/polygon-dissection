@@ -5,7 +5,7 @@ public import OddFour.Frame
 
 @[expose] public section
 
-/-! `finite.md`, lines 32–38, 156–164. The connected component of the
+/-! The connected component of the
 identity coordinate is precisely the orbit of the orientation-preserving
 words. At a generic base point reflection identifies no two of its vertices. -/
 noncomputable section

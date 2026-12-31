@@ -5,7 +5,7 @@ public import OddFour.Boundary
 
 @[expose] public section
 
-/-! The two growth inequalities in `finite.md`, lines 209–231. -/
+/-! The two growth inequalities. -/
 open Set SimpleGraph Function
 namespace OddFour.Copies.Barrier
 variable {V I : Type*} {X E : SimpleGraph V} {A : Set E.Dart} (B : Barrier X A)

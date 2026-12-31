@@ -4,7 +4,7 @@ public import OddFour.Recursion
 
 @[expose] public section
 
-/-! `finite.md` lines 69–82. A stable iterate gives a partial matching in the
+/-! A stable iterate gives a partial matching in the
 outer polygon. Its four-source count is at most one, and any missed upper
 point is at scaled distance at most K+1 from the origin. -/
 noncomputable section

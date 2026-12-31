@@ -4,7 +4,7 @@ public import OddFour.Pairing
 
 @[expose] public section
 
-/-! `finite.md` lines 69–82. Iterate the decision for a pending positive
+/-! Iterate the decision for a pending positive
 point. A change after k+1 iterations requires a change on the reflected
 circle after k. Two such dependencies cost at least 2d² in squared radius. -/
 noncomputable section

@@ -4,7 +4,7 @@ public import OddFour.Upper
 
 @[expose] public section
 
-/-! `finite.md` lines 111–114. Add the endpoints of the outer matching and
+/-! Add the endpoints of the outer matching and
 of the sector pairs. Transport both endpoints to the upper half-plane. -/
 noncomputable section
 open Complex Filter Pentagon Set

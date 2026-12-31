@@ -5,7 +5,7 @@ public import OddFour.Slices
 
 @[expose] public section
 
-/-! Replace the rectangle and reflection steps of `finite.md` lines 102–109
+/-! Replace the rectangle and reflection steps
 by one translation pairing per half-sector. The two vertices of the edge
 supply the required quarter shifts in both orientations. -/
 noncomputable section

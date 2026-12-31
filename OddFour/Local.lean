@@ -42,7 +42,7 @@ theorem patch_count (hE : E ≤ X) (hF : F ≤ X) (hf : F.support ⊆ S)
   have h : F.Adj x y := hy
   exact he.2 ⟨he.1,hf h.mem_support_left,hf h.mem_support_right⟩
 
-/-- The precise local conclusion of `finite.md` lines 153–155. -/
+/-- Lower the degree at x without changing edges outside the disk. -/
 def Lowers (X E F : SimpleGraph V) (x : V) (R : ℕ) : Prop :=
   F ≤ X ∧ (F.neighborSet x).ncard = 1 ∧
   (∀ y, ∃ k : ℕ, (E.neighborSet y).ncard = (F.neighborSet y).ncard + 2*k) ∧

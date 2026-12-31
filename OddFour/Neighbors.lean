@@ -4,7 +4,7 @@ public import OddFour.Vertices
 
 @[expose] public section
 
-/-! `finite.md` lines 55–68. A vertical slice is symmetric. The triangle
+/-! A vertical slice is symmetric. The triangle
 with vertices 1, r, r⁻¹ supplies the whole small rectangle that is needed. -/
 noncomputable section
 open Complex Pentagon Set

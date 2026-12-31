@@ -4,7 +4,7 @@ public import OddFour.Outer
 
 @[expose] public section
 
-/-! `finite.md` lines 75–82 and 102–110. The sector over the vertical side
+/-! The sector over the vertical side
 is characterised by its two rays and its vertical support. Its rotations
 cover the polygon. This also supplies a finite half-plane test for membership. -/
 noncomputable section

@@ -6,7 +6,7 @@ public import Mathlib.Data.Fintype.BigOperators
 
 @[expose] public section
 
-/-! `finite.md`, lines 162–166. The coefficient box has dimension n even
+/-! The coefficient box has dimension n even
 when there are additive relations among the offsets. -/
 open SimpleGraph Set
 namespace OddFour.Frame

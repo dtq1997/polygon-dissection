@@ -48,8 +48,8 @@ theorem remaining [DecidableEq V] (hA : A.ncard = 2) (hx : ∀ d ∈ A, d.fst = 
   rw [← supply, ← ncard_image_of_injective _ (Subtype.val_injective (p := fun d => d ∈ Aᶜ)),
     he, ← hi, Nat.add_comm, ncard_inter_add_ncard_sdiff_eq_ncard]
 
-/-- Lower the central degree, or obtain the separated projections needed in
-`finite.md` lines 202–231. At this stage `E` contains just the internal edges. -/
+/-- Lower the central degree, or obtain the separated projections used in the
+counting argument. At this stage `E` contains just the internal edges. -/
 theorem reduce_or_barrier (hEX : E ≤ X) (hx : (E.neighborSet x).ncard = 3) :
     (∃ F : SimpleGraph V, F ≤ X ∧ F.support ⊆ E.support ∧ (F.neighborSet x).ncard = 1 ∧
       ∀ y, ∃ k : ℕ, (E.neighborSet y).ncard = (F.neighborSet y).ncard + 2*k) ∨

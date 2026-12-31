@@ -28,7 +28,7 @@ The accompanying Lean code proves the following results:
 
 **[Proposition 2](RegularPolygon/Four.lean).** Every regular polygon can be divided into $4$ congruent parts.
 
-*Remark.* The proof of Proposition 2 is nonconstructive and draws on techniques introduced by [Laczkovich](https://doi.org/10.1515/crll.1990.404.77) in 1990 and subsequent work on circle squaring. Once the isometries between the four parts are fixed, the problem reduces to finding a spanning subgraph of an infinite graph in which every vertex has degree $1$, with each such subgraph corresponding to a dissection.
+*Remark.* The proof of Proposition 2 is nonconstructive and draws on techniques introduced by [Laczkovich](https://doi.org/10.1515/crll.1990.404.77) in 1990 and subsequent work on circle squaring. For odd $n \geqslant 5$, after fixing the four isometries, the proof uses an infinite graph. At points in general position, the selected edges give degree $1$ inside the polygon and degree $0$ outside. The [selection rule](OddFour/Rules.lean#L21-L24) uses a finite Boolean combination of strict affine inequalities. This is what lets us [recover a finite union of closed polygons](OddFour/General.lean#L41-L65) from the matching.
 
 ## Explicit Constructions
 

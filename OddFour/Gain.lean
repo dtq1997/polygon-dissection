@@ -4,7 +4,7 @@ public import OddFour.Frame
 
 @[expose] public section
 
-/-! `finite.md`, lines 220–225. Apply the odd cycle estimate on each C row. -/
+/-! Apply the odd cycle estimate on each C row. -/
 open SimpleGraph Finset Function
 namespace OddFour.Frame
 open Copies

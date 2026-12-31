@@ -4,7 +4,7 @@ public import OddFour.Turn
 
 @[expose] public section
 
-/-! `finite.md`, lines 19–29 and 55–68. Vertex coordinates, left support
+/-! Vertex coordinates, left support
 line and invariance under rotations about the origin. -/
 noncomputable section
 open Complex Pentagon Set

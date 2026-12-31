@@ -4,7 +4,7 @@ public import OddFour.Projection
 
 @[expose] public section
 
-/-! `finite.md`, lines 188–211. There is one copy for each dart of the
+/-! There is one copy for each dart of the
 selected graph `E`. Its base is `fst`, its mate is the reverse dart.
 No copy is required at a boundary vertex. -/
 

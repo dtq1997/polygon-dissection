@@ -6,7 +6,7 @@ public import OddFour.Gain
 
 @[expose] public section
 
-/-! `finite.md`, lines 180–186. With fewer than six exits, the intersection
+/-! With fewer than six exits, the intersection
 of two mixed rows would have no neighbour of its own colour. -/
 open SimpleGraph Set
 namespace OddFour.Frame

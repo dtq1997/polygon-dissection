@@ -4,7 +4,7 @@ public import OddFour.Neighbors
 
 @[expose] public section
 
-/-! `finite.md` lines 43–53. Uniform angular separation. Instead of choosing
+/-! Uniform angular separation. Instead of choosing
 an explicit arcsine cutoff, take the minimum slack on the compact space of
 pairs of separated unit directions. -/
 noncomputable section

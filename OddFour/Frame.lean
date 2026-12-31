@@ -7,7 +7,7 @@ public import Mathlib.Tactic.Abel
 
 @[expose] public section
 
-/-! `finite.md`, lines 156–168. Two cyclic partitions of the same vertices.
+/-! Two cyclic partitions of the same vertices.
 We work on all pairs `(a,i)`; a ball stays in its own connected component.
 The labels may lie in any additive commutative group. -/
 open SimpleGraph Set Function

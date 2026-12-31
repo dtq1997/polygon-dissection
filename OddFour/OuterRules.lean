@@ -5,7 +5,7 @@ public import OddFour.Rules
 
 @[expose] public section
 
-/-! `finite.md` lines 75–82: neither radius comparisons nor infinitely many
+/-! Neither radius comparisons nor infinitely many
 branches are needed for the final selection. -/
 noncomputable section
 open Complex Set Pentagon

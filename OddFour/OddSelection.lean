@@ -4,7 +4,7 @@ public import OddFour.FoldPairs
 
 @[expose] public section
 
-/-! `finite.md` lines 137–148. Outside the central region the outer matching
+/-! Outside the central region the outer matching
 is unchanged. Inside it the mod-two identity and the four-index bound leave
 only counts 1 and 3. -/
 noncomputable section

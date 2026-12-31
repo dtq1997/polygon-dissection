@@ -5,7 +5,7 @@ public import OddFour.Free
 
 @[expose] public section
 
-/-! `finite.md` lines 115–136. Paths are words with bounds on the actual
+/-! Paths are words with bounds on the actual
 intermediate positions, not bounds on word length. We keep the factors as
 isometries so that a single path transports a whole patch. -/
 noncomputable section

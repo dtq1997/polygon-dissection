@@ -6,7 +6,7 @@ public import Mathlib.RingTheory.RootsOfUnity.Complex
 
 @[expose] public section
 
-/-! The complex coordinates of `finite.md`, lines 20–38. We divide all
+/-! The complex coordinates. We divide all
 coordinates by M from the start, so the motions are precisely `motions n M`.
 The two row labels are the inverse images of the two centres. -/
 noncomputable section

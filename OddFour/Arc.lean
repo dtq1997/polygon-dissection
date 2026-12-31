@@ -4,7 +4,7 @@ public import OddFour.Circles
 
 @[expose] public section
 
-/-! Two tests for an exterior circle in `finite.md` lines 43–53. The sign
+/-! Two tests for an exterior circle. The sign
 statement also covers equality on the axis, so no genericity is needed. -/
 noncomputable section
 open Complex Set
