@@ -791,8 +791,8 @@
       "construction",
       "restricted_theory"
     ],
-    "summary_en": "cat-state prompted and guided Antigravity in constructing a dissection of the regular pentagon into four path-connected congruent parts, reducing the number of interior components per part from 1,417 to 583, then to 151, 84 and 77. The 77-component construction published on December 31 includes a Lean proof of path connectivity built on dtq1997's geometric verification framework. This site did not independently rebuild the Lean proof. For four simple-polygon parts with connected interiors, cat-state also guided Antigravity in an elimination draft reporting that only three rotationally equivalent subdivision configurations remain. The accompanying Lean code proves only local lemmas rather than the full elimination computation, which this site also did not independently rerun.",
-    "summary_zh": "Antigravity 在 cat-state 的提示和指导下构造了正五边形的道路连通四等分, 将每份的内部分支从 1,417 个减至 583 个, 再依次减至 151 个, 84 个和 77 个. 12 月 31 日公开的 77 分支构造在 dtq1997 的几何验证框架上增加了道路连通性的 Lean 证明. 本站未独立重编该证明. 针对每份内部连通且为简单多边形的四等分, cat-state 另指导 Antigravity 给出排除计算稿, 报告候选收窄至彼此旋转等价的 3 种细分配置. 所附 Lean 代码仅证局部引理而非全部排除计算, 本站亦未独立重跑该计算.",
+    "summary_en": "cat-state prompted and guided Antigravity in constructing a dissection of the regular pentagon into four path-connected congruent parts, reducing the number of interior components per part from 1,417 to 583, then to 151, 84 and 77. The 77-component construction published on December 31 includes a Lean proof of path connectivity built on dtq1997's geometric verification framework. This site did not independently rebuild the Lean proof. On January 1, cat-state also guided Antigravity in a new draft for the stronger condition of connected interiors, arguing that the regular pentagon admits no four such congruent parts. The draft attempts to deduce first that each part must be a simple polygon and reports ruling out all 268 subdivision configurations. Its Lean code covers only some lemmas, and this site has not independently verified the geometric reduction or the computation.",
+    "summary_zh": "Antigravity 在 cat-state 的提示和指导下构造了正五边形的道路连通四等分, 将每份的内部分支从 1,417 个减至 583 个, 再依次减至 151 个, 84 个和 77 个. 12 月 31 日公开的 77 分支构造在 dtq1997 的几何验证框架上增加了道路连通性的 Lean 证明. 本站未独立重编该证明. 1 月 1 日, cat-state 又指导 Antigravity 针对每份内部连通这一更强条件给出新稿, 主张正五边形不存在这样的四个全等拼块. 该稿试图先推出每份必为简单多边形, 再报告排除全部 268 种细分配置. 其中 Lean 代码只覆盖部分引理, 几何归约与计算均未经本站独立复核.",
     "links": [
       {
         "label_en": "cat-state · Construction and restricted cases",
@@ -845,14 +845,14 @@
         "url": "https://github.com/cat-state/pent/blob/4b161bf9c27cc2eb7b48aa1e599103eabbb6e5906f4543d763161e6ed67d9c0e/README.md#credits"
       },
       {
-        "label_zh": "简单多边形受限计算稿",
-        "label_en": "Restricted simple-polygon draft",
-        "url": "https://github.com/cat-state/pent/blob/88770f805a354436b17fd131b58318d5e4fe812631d18a5cf9d4fc8a1fa81eea/prove_all_k_obstructions_pentagon.py#L2140"
+        "label_zh": "内部连通情形排除程序",
+        "label_en": "Elimination script for connected interiors",
+        "url": "https://github.com/cat-state/pent/blob/5e4fc2f8cef2b783d3d5245a5695878d13061a1e10393539ec97cc43107cf9ff/prove_all_k_obstructions_pentagon.py#L2559-L2602"
       },
       {
-        "label_zh": "受限路线部分引理 Lean",
-        "label_en": "Lean lemmas for restricted case",
-        "url": "https://github.com/cat-state/pent/blob/88770f805a354436b17fd131b58318d5e4fe812631d18a5cf9d4fc8a1fa81eea/lean/Pentagon/Impossibility.lean"
+        "label_zh": "内部连通情形部分引理 Lean",
+        "label_en": "Partial Lean lemmas for connected interiors",
+        "url": "https://github.com/cat-state/pent/blob/5e4fc2f8cef2b783d3d5245a5695878d13061a1e10393539ec97cc43107cf9ff/lean/Pentagon/Impossibility.lean#L2025"
       }
     ],
     "short_en": "cat-state",
@@ -1225,8 +1225,8 @@
     "name_zh": "AlyciaBHZ 与 Codex (GPT-6)",
     "short_en": "AlyciaBHZ & Codex (GPT-6)",
     "short_zh": "AlyciaBHZ 与 Codex (GPT-6)",
-    "summary_en": "AlyciaBHZ submitted Lean proofs for the cell imbalance and the square and triple-square side constructions. The public records credit Codex (GPT-6) with the coordinate proofs. For prime sides, AlyciaBHZ and Codex also posted an unreviewed argument excluding nontrivial grid symmetry of a single tile. For side 37, they added a local Lean lemma ruling out two coexisting adjacent orderings via piece overlap under a specific row and path arrangement hypothesis, without settling side 37.",
-    "summary_zh": "AlyciaBHZ 提交了格子朝向计数及边长为平方数和三倍平方数时的 Lean 证明. 公开记录注明坐标证明由 Codex (GPT-6) 给出. 对素数边长情形, 另与 Codex 给出单个拼块无非平凡网格对称的待核论证稿. 边长 37 时还提交一条局部 Lean 引理, 在特定行与路径排列假设下因拼块重叠排除两种相邻次序并存, 未解决边长 37.",
+    "summary_en": "AlyciaBHZ submitted Lean proofs for the cell imbalance and the square and triple-square side constructions. The public records credit Codex (GPT-6) with the coordinate proofs. For prime sides, AlyciaBHZ and Codex also posted an unreviewed argument excluding nontrivial grid symmetry of a single tile. For side 37, AlyciaBHZ and Codex also posted an unreviewed informal proof draft for a restricted subcase together with Lean source for some local lemmas, leaving side 37 open.",
+    "summary_zh": "AlyciaBHZ 提交了格子朝向计数及边长为平方数和三倍平方数时的 Lean 证明. 公开记录注明坐标证明由 Codex (GPT-6) 给出. 对素数边长情形, 另与 Codex 给出单个拼块无非平凡网格对称的待核论证稿. 边长 37 时, AlyciaBHZ 与 Codex 还给出受限子情形的待核非形式化证明稿与部分局部引理的 Lean 源码, 边长 37 仍未解决.",
     "links": [
       {
         "label_en": "AlyciaBHZ · A397706",
@@ -1252,6 +1252,16 @@
         "label_zh": "边长 37 局部排列冲突 Lean 引理",
         "label_en": "Side-37 local arrangement Lean lemma",
         "url": "https://gist.github.com/AlyciaBHZ/9776b7bdb91ba5a8ee9c37ca347b7615/683f64414677c133f81321a6a4def6111c7cd1a2#file-ferudunbottomcopycollision-lean"
+      },
+      {
+        "label_zh": "边长 37 · 两条路径的条件性 Lean 引理",
+        "label_en": "Side 37 · Conditional Lean lemma on two paths",
+        "url": "https://gist.github.com/AlyciaBHZ/9776b7bdb91ba5a8ee9c37ca347b7615/355cdb4b7330c099eb905bdc02140ac4d8fbfdf5#file-ferudunlowgridroutes-lean"
+      },
+      {
+        "label_zh": "边长 37 · 受限情形证明稿",
+        "label_en": "Side 37 · Restricted-case proof draft",
+        "url": "https://gist.github.com/AlyciaBHZ/9776b7bdb91ba5a8ee9c37ca347b7615/355cdb4b7330c099eb905bdc02140ac4d8fbfdf5#file-ferudun-p37-enclosure16-zero-combination-ordinary-v1-json"
       }
     ]
   },
