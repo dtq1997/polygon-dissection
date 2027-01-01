@@ -1,12 +1,14 @@
 # A regular heptagon in 21 congruent equilateral nonagons
 
+This 21-part dissection of a regular heptagon uses **Fedor Kuyanov’s glide-reflection construction**. His [pentagon diagram](https://www.facebook.com/photo/?fbid=122205450044597369&set=pcb.122205450134597369) shows how to form a group of three pieces. The general rule in his [nonagon diagram](https://www.facebook.com/photo/?fbid=122205450038597369&set=pcb.122205450134597369) gives seven such groups here.
+
 [![All 21 pieces](equal.png)](equal.svg) | [![One of the 21 pieces highlighted](equal-focus.png)](equal-focus.svg)
 :---: | :---:
 [All 21 pieces · SVG](equal.svg) | [One piece highlighted · SVG](equal-focus.svg)
 
 Each piece is a simple nine-sided polygon. All nine sides have the same length, and every interior edge meets a full edge of the neighbouring piece.
 
-The glide reflection comes from **Fedor Kuyanov**’s [pentagon](https://www.facebook.com/photo/?fbid=122205450044597369&set=pcb.122205450134597369) and [nonagon](https://www.facebook.com/photo/?fbid=122205450038597369&set=pcb.122205450134597369) examples. His family already covers this piece count. The equilateral outline below and the drawings were developed in Qian Tang’s project. Both pictures were drawn from the coordinates. See the [source notes](../SOURCES.md#fedor-kuyanov).
+Qian Tang’s project supplied the coordinates and drawings shown here. [Analysis](https://chaoli.club/index.php/12478/0#p104950) also illustrated a dissection of a regular heptagon into 21 congruent equilateral nonagons. See the [source notes](../SOURCES.md#fedor-kuyanov).
 
 ## Drawing the tile
 

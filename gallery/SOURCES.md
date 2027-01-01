@@ -10,6 +10,7 @@ A pair $(n,k)$ means a regular $n$-gon divided into $k$ congruent parts. The sou
 
 | Examples | What is shown |
 |---|---|
+| [(7,21)](7-21/README.md) | **Fedor Kuyanov’s glide-reflection construction** with $n=7$ and $m=3$. The project supplied the coordinates and drawings of the equilateral nonagons shown here. [Analysis](https://chaoli.club/index.php/12478/0#p104950) also illustrated this case. [Konstantin Knop](https://github.com/dtq1997/polygon-dissection/issues/3) gave an equal-chord extension. |
 | (5,25), (7,35), (7,49), (9,45), (9,279) | Credit Kuyanov for the construction. The project derived these coordinates from the glide reflection in his diagrams. |
 | (9,27), (9,108) | The glide reflection comes from Kuyanov’s [nonagon in 27 parts](https://www.facebook.com/photo/?fbid=122205450038597369&set=pcb.122205450134597369). The project joined two rhombi and an equilateral triangle to make an equilateral heptagon. See the [one-ring](9-27/rhombi.txt) and [two-ring](9-108/rhombi.txt) arrangements. |
 | (63,189) | Kuyanov’s threefold construction with the project’s choice of chords for the 21-sided outline. |

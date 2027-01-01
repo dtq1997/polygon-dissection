@@ -3104,8 +3104,8 @@
         "role_en": "Diagram and equal-chord formula"
       },
       "kuyanov": {
-        "role_zh": "滑移反射",
-        "role_en": "Glide reflection"
+        "role_zh": "滑移反射构造",
+        "role_en": "Glide-reflection construction"
       },
       "knop": {
         "role_zh": "等弦推广",
@@ -3116,8 +3116,18 @@
     "date": "2026-12-28",
     "sources": [
       {
-        "label_en": "Coordinates and construction (gallery/7-21)",
-        "label_zh": "构造与精确坐标 (gallery/7-21)",
+        "label_en": "Fedor Kuyanov · General rule (nonagon diagram)",
+        "label_zh": "Fedor Kuyanov · 一般公式 (正九边形原图)",
+        "url": "https://www.facebook.com/photo/?fbid=122205450038597369&set=pcb.122205450134597369"
+      },
+      {
+        "label_en": "Fedor Kuyanov · Groups of three (pentagon diagram)",
+        "label_zh": "Fedor Kuyanov · 每三块一组的构造 (正五边形原图)",
+        "url": "https://www.facebook.com/photo/?fbid=122205450044597369&set=pcb.122205450134597369"
+      },
+      {
+        "label_en": "Coordinates and drawings (gallery/7-21)",
+        "label_zh": "精确坐标和绘图 (gallery/7-21)",
         "url": "https://github.com/dtq1997/polygon-dissection/blob/main/gallery/7-21/README.md"
       },
       {
@@ -3129,11 +3139,6 @@
         "label_en": "Original figure (glide_gallery_colored.png)",
         "label_zh": "超理原图",
         "url": "https://chaoli.club/index.php/attachment/6b31ca38d0fea_glide_gallery_colored.png"
-      },
-      {
-        "label_en": "Kuyanov’s nonagon diagram",
-        "label_zh": "Kuyanov 的正九边形原图",
-        "url": "https://www.facebook.com/photo/?fbid=122205450038597369&set=pcb.122205450134597369"
       },
       {
         "label_en": "Knop · Equal-chord extension and checks (2026-12-29)",
@@ -3178,10 +3183,10 @@
     "motions_latex": "z \\mapsto r^j G^m(z),\\quad G(z) = 1 + 2r - r\\bar{z},\\quad r = \\mathrm{e}^{2\\pi\\mathrm{i}/7}",
     "title_en": "Regular Heptagon in 21 Parts · single equilateral nonagon",
     "title_zh": "正七边形 21 等分 · 单块等边九边形",
-    "license_note_en": "Drawn from the exact closed-form coordinates in gallery/7-21/README.md. Glide reflection credited to Fedor Kuyanov; an equilateral nonagon figure was also posted on the same day by Analysis in Chaoli #12478 post #18.",
-    "license_note_zh": "依据 gallery/7-21/README.md 的闭式精确坐标绘制, 滑移反射构想归功于 Fedor Kuyanov, 同日 Analysis 在超理 #12478 第 18 楼也独立发布了等边九边形方案.",
-    "principle_en": "With $r = \\mathrm{e}^{2\\pi\\mathrm{i}/7}$ and $\\ell = |1 - r|$ inside the heptagon with vertices $3r^j$, joins $A = 2 + \\bar{r}$ to $B = 1 - r$ by three segments of length $\\ell$, closes the equilateral nonagon via $z \\mapsto 1 + r(z - 1)$, and applies $G(z) = 1 + 2r - r\\bar{z}$ for $m = 0, 1, 2$ with $7$-fold rotation. Analysis independently illustrated an equilateral nonagon dissection of $(7, 21)$ on December 28, 2026 in Chaoli #12478 post #18.",
-    "principle_zh": "令 $r = \\mathrm{e}^{2\\pi\\mathrm{i}/7}$ 与 $\\ell = |1 - r|$, 在顶点为 $3r^j$ 的正七边形内以三段等长 $\\ell$ 的折线连接 $A = 2 + \\bar{r}$ 与 $B = 1 - r$, 经 $z \\mapsto 1 + r(z - 1)$ 围成简单等边九边形, 再对 $m = 0, 1, 2$ 施加滑移反射 $G(z) = 1 + 2r - r\\bar{z}$ 与七重旋转. 2026 年 12 月 28 日 Analysis 也在超理 #12478 第 18 楼独立展示了正七边形 21 等分的等边九边形图样.",
+    "license_note_en": "This 21-part dissection of a regular heptagon uses Fedor Kuyanov’s glide-reflection construction. The exact coordinates and drawings of the equilateral nonagons come from gallery/7-21 in the polygon-dissection repository.",
+    "license_note_zh": "正七边形 21 等分采用 Fedor Kuyanov 的滑移反射构造. 图中等边九边形的精确坐标和绘图来自 polygon-dissection 仓库的 gallery/7-21.",
+    "principle_en": "With $r = \\mathrm{e}^{2\\pi\\mathrm{i}/7}$ and $\\ell = |1 - r|$ inside the heptagon with vertices $3r^j$, joins $A = 2 + \\bar{r}$ to $B = 1 - r$ by three segments of length $\\ell$, closes the equilateral nonagon via $z \\mapsto 1 + r(z - 1)$, and applies $G(z) = 1 + 2r - r\\bar{z}$ for $m = 0, 1, 2$ with $7$-fold rotation. Analysis also illustrated an equilateral nonagon dissection of $(7, 21)$ on December 28, 2026 in Chaoli #12478 post #18.",
+    "principle_zh": "令 $r = \\mathrm{e}^{2\\pi\\mathrm{i}/7}$ 与 $\\ell = |1 - r|$, 在顶点为 $3r^j$ 的正七边形内以三段等长 $\\ell$ 的折线连接 $A = 2 + \\bar{r}$ 与 $B = 1 - r$, 经 $z \\mapsto 1 + r(z - 1)$ 围成简单等边九边形, 再对 $m = 0, 1, 2$ 施加滑移反射 $G(z) = 1 + 2r - r\\bar{z}$ 与七重旋转. 2026 年 12 月 28 日 Analysis 也在超理 #12478 第 18 楼展示了正七边形 21 等分的等边九边形图样.",
     "verification": {
       "status": "exact_symbolic",
       "badge_en": "Exact coordinates",
