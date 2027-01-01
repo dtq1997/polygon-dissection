@@ -786,12 +786,13 @@
     "name_en": "cat-state",
     "name_zh": "cat-state",
     "handle": "cat-state",
-    "period": "Dec 2026",
+    "period": "Dec 2026–Jan 2027",
     "roles": [
-      "construction"
+      "construction",
+      "restricted_theory"
     ],
-    "summary_en": "cat-state prompted and guided Antigravity in constructing a dissection of the regular pentagon into four path-connected congruent parts, reducing the number of interior components per part from 1,417 to 583, then to 151, 84 and 77. The 77-component construction published on December 31 includes a Lean proof of path connectivity built on dtq1997's geometric verification framework. This site did not independently rebuild the Lean proof.",
-    "summary_zh": "Antigravity 在 cat-state 的提示和指导下构造了正五边形的道路连通四等分, 将每份的内部分支从 1,417 个减至 583 个, 再依次减至 151 个, 84 个和 77 个. 12 月 31 日公开的 77 分支构造在 dtq1997 的几何验证框架上增加了道路连通性的 Lean 证明. 本站未独立重编该证明.",
+    "summary_en": "cat-state prompted and guided Antigravity in constructing a dissection of the regular pentagon into four path-connected congruent parts, reducing the number of interior components per part from 1,417 to 583, then to 151, 84 and 77. The 77-component construction published on December 31 includes a Lean proof of path connectivity built on dtq1997's geometric verification framework. This site did not independently rebuild the Lean proof. For four simple-polygon parts with connected interiors, cat-state also guided Antigravity in an elimination draft reporting that only three rotationally equivalent subdivision configurations remain. The accompanying Lean code proves only local lemmas rather than the full elimination computation, which this site also did not independently rerun.",
+    "summary_zh": "Antigravity 在 cat-state 的提示和指导下构造了正五边形的道路连通四等分, 将每份的内部分支从 1,417 个减至 583 个, 再依次减至 151 个, 84 个和 77 个. 12 月 31 日公开的 77 分支构造在 dtq1997 的几何验证框架上增加了道路连通性的 Lean 证明. 本站未独立重编该证明. 针对每份内部连通且为简单多边形的四等分, cat-state 另指导 Antigravity 给出排除计算稿, 报告候选收窄至彼此旋转等价的 3 种细分配置. 所附 Lean 代码仅证局部引理而非全部排除计算, 本站亦未独立重跑该计算.",
     "links": [
       {
         "label_en": "cat-state · Construction and restricted cases",
@@ -842,6 +843,16 @@
         "label_zh": "Antigravity 和 cat-state 的署名说明",
         "label_en": "Antigravity and cat-state · Credits",
         "url": "https://github.com/cat-state/pent/blob/4b161bf9c27cc2eb7b48aa1e599103eabbb6e5906f4543d763161e6ed67d9c0e/README.md#credits"
+      },
+      {
+        "label_zh": "简单多边形受限计算稿",
+        "label_en": "Restricted simple-polygon draft",
+        "url": "https://github.com/cat-state/pent/blob/88770f805a354436b17fd131b58318d5e4fe812631d18a5cf9d4fc8a1fa81eea/prove_all_k_obstructions_pentagon.py#L2140"
+      },
+      {
+        "label_zh": "受限路线部分引理 Lean",
+        "label_en": "Lean lemmas for restricted case",
+        "url": "https://github.com/cat-state/pent/blob/88770f805a354436b17fd131b58318d5e4fe812631d18a5cf9d4fc8a1fa81eea/lean/Pentagon/Impossibility.lean"
       }
     ],
     "short_en": "cat-state",
@@ -1205,16 +1216,17 @@
   {
     "id": "alyciabhz",
     "handle": "AlyciaBHZ",
-    "period": "2026",
+    "period": "Dec 2026–Jan 2027",
     "roles": [
-      "formalization"
+      "formalization",
+      "restricted_theory"
     ],
     "name_en": "AlyciaBHZ & Codex (GPT-6)",
     "name_zh": "AlyciaBHZ 与 Codex (GPT-6)",
     "short_en": "AlyciaBHZ & Codex (GPT-6)",
     "short_zh": "AlyciaBHZ 与 Codex (GPT-6)",
-    "summary_en": "AlyciaBHZ submitted Lean proofs for the cell imbalance and the square and triple-square side constructions. The public records credit Codex (GPT-6) with the coordinate proofs.",
-    "summary_zh": "AlyciaBHZ 提交了格子朝向计数及边长为平方数和三倍平方数时的 Lean 证明. 公开记录注明坐标证明由 Codex (GPT-6) 给出.",
+    "summary_en": "AlyciaBHZ submitted Lean proofs for the cell imbalance and the square and triple-square side constructions. The public records credit Codex (GPT-6) with the coordinate proofs. For prime sides, AlyciaBHZ and Codex also posted an unreviewed argument excluding nontrivial grid symmetry of a single tile. For side 37, they added a local Lean lemma ruling out two coexisting adjacent orderings via piece overlap under a specific row and path arrangement hypothesis, without settling side 37.",
+    "summary_zh": "AlyciaBHZ 提交了格子朝向计数及边长为平方数和三倍平方数时的 Lean 证明. 公开记录注明坐标证明由 Codex (GPT-6) 给出. 对素数边长情形, 另与 Codex 给出单个拼块无非平凡网格对称的待核论证稿. 边长 37 时还提交一条局部 Lean 引理, 在特定行与路径排列假设下因拼块重叠排除两种相邻次序并存, 未解决边长 37.",
     "links": [
       {
         "label_en": "AlyciaBHZ · A397706",
@@ -1230,6 +1242,16 @@
         "label_en": "AlyciaBHZ · $t^2$",
         "label_zh": "AlyciaBHZ · $t^2$",
         "url": "https://github.com/lean4human/L4H-20261227-044557-0CE5-FerudunSquareSideTriangleTiling/issues/2"
+      },
+      {
+        "label_zh": "单个拼块无对称论证稿",
+        "label_en": "Single-tile asymmetry draft",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/issues/2#issuecomment-8261719442"
+      },
+      {
+        "label_zh": "边长 37 局部排列冲突 Lean 引理",
+        "label_en": "Side-37 local arrangement Lean lemma",
+        "url": "https://gist.github.com/AlyciaBHZ/9776b7bdb91ba5a8ee9c37ca347b7615/683f64414677c133f81321a6a4def6111c7cd1a2#file-ferudunbottomcopycollision-lean"
       }
     ]
   },
@@ -2064,5 +2086,47 @@
     "short_en": "２時にはねる",
     "summary_zh": "发布了一张正五边形四等分的四色图, 中央区域的图案尤其密集. 原帖未附精确坐标和整份的运动数据. 这里只记录图示, 未计入已核构造.",
     "summary_en": "Shared a four-color illustration of a pentagon dissection with a dense central pattern. The post supplies no exact coordinates or placements of the complete parts. The image is listed here as an illustration only."
+  },
+  {
+    "id": "ryanhumesg",
+    "name_en": "ryanhumesg",
+    "name_zh": "ryanhumesg",
+    "short_en": "ryanhumesg",
+    "short_zh": "ryanhumesg",
+    "handle": "ryanhumesg",
+    "period": "Jan 2027",
+    "roles": [
+      "restricted_theory"
+    ],
+    "links": [
+      {
+        "label_zh": "至少四种坐标置换论证稿",
+        "label_en": "Draft on at least four coordinate permutations",
+        "url": "https://github.com/lean4human/L4H-20261227-044557-0CE7-FerudunPrimePolyiamondTilings/issues/2#issuecomment-8265375641"
+      }
+    ],
+    "summary_zh": "在 Ferudun 的素数边长三角格问题中, ryanhumesg 给出公开证明稿, 主张任一铺法中各拼块的摆放至少要用到网格三坐标的四种不同置换. 该工作有 Codex 参与, 现仅列为待核公开论证.",
+    "summary_en": "For Ferudun’s prime-side triangular grid problem, ryanhumesg posted a public proof draft arguing that the placements in any tiling must use at least four distinct permutations of the three grid coordinates. The work involves Codex and is listed only as an unreviewed public argument."
+  },
+  {
+    "id": "nutritivesoul",
+    "name_en": "nutritivesoul",
+    "name_zh": "nutritivesoul",
+    "short_en": "nutritivesoul",
+    "short_zh": "nutritivesoul",
+    "handle": "nutritivesoul",
+    "period": "Dec 2026",
+    "roles": [
+      "visualization"
+    ],
+    "links": [
+      {
+        "label_zh": "Scattered Parts 游戏",
+        "label_en": "Scattered Parts game",
+        "url": "https://nutritivesoul.itch.io/scattered-parts"
+      }
+    ],
+    "summary_zh": "在游戏 Scattered Parts 中, 玩家可拼接正五边形, 自制图样并导出动图. 其中的正五边形直接采用 dtq1997 已公开的数据. nutritivesoul 试玩并指导调整, Claude 负责编程与绘图. 这里只记录游戏贡献, 原构造的署名不变.",
+    "summary_en": "In the game Scattered Parts, players can assemble the regular pentagon, create custom patterns and export animations. The regular pentagon directly uses dtq1997’s published data. nutritivesoul playtested and guided adjustments, while Claude handled the coding and graphics. This entry records only the game contribution, and the original construction credit is unchanged."
   }
 ]

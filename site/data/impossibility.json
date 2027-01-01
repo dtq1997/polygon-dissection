@@ -1327,8 +1327,8 @@
     },
     "method_en": "The proof uses vertex equations, side lengths and a finite range up to 420. The final Lean theorem discharges the large-order premise by a conjugate-corner argument.",
     "method_zh": "论证使用顶点方程, 边长和不超过 420 的有限情形. 最终 Lean 定理用共轭后的顶点关系消去了大边数情形的前提.",
-    "formalization_note_en": "The authors publish a Lean proof of the triangle-shape classification. The cited CI includes the standard-axiom audit. No independent rebuild here or grade change for unrestricted dissections.",
-    "formalization_note_zh": "来源公开了三角形形状分类的 Lean 证明, 所引 CI 包括标准公理检查. 本站未独立复编, 不据此改变原问题的证明等级.",
+    "formalization_note_en": "The authors publish a Lean proof of the triangle-shape classification, and the cited CI includes the standard-axiom audit. Palomar verified the same version and registered it the next day. This site did not independently build it, and the proof grade for unrestricted dissections remains unchanged.",
+    "formalization_note_zh": "作者公开了三角形形状分类的 Lean 证明, 所引 CI 包括标准公理检查. Palomar 核验并于次日登记了同一版本. 本站未独立编译, 不限拼块形状时的证明等级不变.",
     "contributors": [
       "vltanh",
       "laczkovich"
@@ -1369,6 +1369,11 @@
         "label_en": "M. Laczkovich · §3 (2012)",
         "label_zh": "M. Laczkovich · §3 (2012)",
         "url": "https://doi.org/10.1007/s00454-012-9404-x"
+      },
+      {
+        "label_zh": "Palomar 登记与核验",
+        "label_en": "Palomar registration and verification",
+        "url": "https://data.palomar-registry.org/entries/PALOMAR-2026-12-11-000008-v1.json"
       }
     ],
     "credit_roles": {
