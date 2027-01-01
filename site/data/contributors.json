@@ -1262,6 +1262,16 @@
         "label_zh": "边长 37 · 受限情形证明稿",
         "label_en": "Side 37 · Restricted-case proof draft",
         "url": "https://gist.github.com/AlyciaBHZ/9776b7bdb91ba5a8ee9c37ca347b7615/355cdb4b7330c099eb905bdc02140ac4d8fbfdf5#file-ferudun-p37-enclosure16-zero-combination-ordinary-v1-json"
+      },
+      {
+        "label_zh": "边长 37 · 外包边长 15 逐行连续情形排除稿",
+        "label_en": "Side 37 · Exclusion draft for enclosing side 15 with consecutive cells per row",
+        "url": "https://gist.githubusercontent.com/AlyciaBHZ/9776b7bdb91ba5a8ee9c37ca347b7615/raw/7f93bc796b4536e312fc389976315a9c461291fc/ferudun-p37-enclosure15-top-double-cut-designated-exclusion-ordinary-v1.json"
+      },
+      {
+        "label_zh": "边长 37 · 较窄子情形下共边邻接图为树的条件性 Lean 引理",
+        "label_en": "Side 37 · Conditional Lean lemma that the edge-adjacency graph is a tree in a narrower subcase",
+        "url": "https://gist.github.com/AlyciaBHZ/9776b7bdb91ba5a8ee9c37ca347b7615/7f93bc796b4536e312fc389976315a9c461291fc#file-ferudunactualrowgraph-lean"
       }
     ]
   },
