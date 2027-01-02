@@ -227,6 +227,10 @@ export function evalPredicate(pred, n, k) {
       if (gcd(n, k) < 32768 && !(n >= 98304 && K >= 11n * N * BigInt(gcd(2, k)))) return false;
       return (n >= 2 ** 28 ? 3n : 32n) * (K - 2n * N) <= N ** 3n;
     }
+    case "even_parts": {
+      const exact = x => typeof x === "bigint" || Number.isSafeInteger(x);
+      return exact(n) && exact(k) && k >= 2 && BigInt(k) % 2n === 0n;
+    }
     case "gcd_at_least_two":
       return Number.isSafeInteger(n) && Number.isSafeInteger(k) && k >= 2 && gcd(n, k) >= 2;
     case "totient": {

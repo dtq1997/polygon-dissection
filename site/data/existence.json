@@ -1362,6 +1362,61 @@
     "credit_en": "Candidate draft compiled by this site's AI, building on the site's four-part dissection idea and common-divisor draft and drawing on methods from Libra (yingqi-z20)."
   },
   {
+    "id": "ex-even-parts",
+    "track": "ai_ladder",
+    "level": "Lv.1",
+    "constructivity": "existence",
+    "covers_full_statement": false,
+    "predicate": {
+      "type": "even_parts"
+    },
+    "contributors": [
+      "polygon-dissection-repo"
+    ],
+    "date": "2027-01-02",
+    "sources": [
+      {
+        "label_zh": "正多边形任意偶数等分候选证明 (待核)",
+        "label_en": "Regular polygon dissections at every even part count (candidate proof, unverified)",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/proofs/even/main.md"
+      },
+      {
+        "label_en": "Libra · Integer relations",
+        "label_zh": "Libra · 整数关系",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/%E7%9B%B8%E8%BF%91%E6%95%B0%E9%87%8F%E7%BA%A7.md#L73-L128"
+      },
+      {
+        "label_en": "Libra · Triangular grid",
+        "label_zh": "Libra · 三角网计数",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/%E6%97%8B%E8%BD%AC%E5%92%8C%E4%B8%8B%E9%99%8D.md#L119-L146"
+      },
+      {
+        "label_en": "Libra · Torus flow",
+        "label_zh": "Libra · 环面流",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/%E7%8E%AF%E9%9D%A2%E6%B5%81.md#L117-L149"
+      },
+      {
+        "label_en": "Libra · Exact balancing",
+        "label_zh": "Libra · 精确配平",
+        "url": "https://github.com/yingqi-z20/congruent-polygon-dissections/blob/ac8c6c5121e1be2c278d9aa60949a3a6766f2dcf/families/%E7%B2%BE%E7%A1%AE%E9%85%8D%E5%B9%B3%E5%88%A4%E6%8D%AE.md#L29-L45"
+      }
+    ],
+    "title_zh": "正多边形任意偶数等分候选证明",
+    "title_en": "Candidate proof for regular polygon dissections at every even part count",
+    "brief_zh": "AI 候选存在性证明主张任意正 $n$ 边形 ($n\\geqslant 3$) 均可切分为任意偶数 $k\\geqslant 2$ 个全等部分, 模型允许原型不连通或有孔并允许整份反射, 全稿仍待核验且不保证连通或保向.",
+    "brief_en": "An AI candidate existence proof claims that every regular $n$-gon ($n\\geqslant 3$) can be dissected into any even number $k\\geqslant 2$ of congruent parts. The model allows the prototile to be disconnected or have holes and permits whole-piece reflections. The draft still awaits verification and does not guarantee connected pieces or orientation-preserving motions.",
+    "statement_zh": "这份 AI 候选稿主张, 对任意整数 $n\\geqslant 3$ 与任意偶数 $k\\geqslant 2$, 平面上任意实心闭正 $n$ 边形均可切分为同一多边形原型的 $k$ 个全等像, 该存在性结论仍待核验. 原型取为有限个各有非空内部的闭凸多边形的非空并集, 允许不连通, 也允许有孔. $k$ 份各用一个平面保距变换作用于整个原型, 同一份中的所有分支随该变换一起移动, 允许整份反射翻面. 不同份的开内部两两不交, 允许闭边界相交, 且 $k$ 份的并集恰覆盖整个闭正 $n$ 边形. 本稿不承诺原型连通, 也不承诺仅用保向运动.",
+    "statement_en": "This AI candidate draft claims that for every integer $n\\geqslant 3$ and every even integer $k\\geqslant 2$, any solid closed regular $n$-gon in the plane can be dissected into $k$ congruent images of a single polygonal prototile. This existence claim awaits verification. The prototile is taken to be a nonempty finite union of closed convex polygons each with nonempty interior, and it may be disconnected and may have holes. Each of the $k$ parts is a whole-piece image of this single prototile under one plane isometry, so all components within a part move together, and whole-piece reflections are allowed. Distinct parts have pairwise disjoint open interiors, their closed boundaries may intersect, and the union of the $k$ parts equals the closed regular $n$-gon. The draft does not promise a connected prototile or purely orientation-preserving motions.",
+    "scope_zh": "所有整数 $n\\geqslant 3$ 与偶数 $k\\geqslant 2$",
+    "scope_en": "All integers $n\\geqslant 3$ and even integers $k\\geqslant 2$",
+    "method_zh": "论证先处理二等分, 四等分, 正方形以及中心扇区与 $n\\mid 2k$ 等直接整除情形. 余下情形在 $\\gcd(n,k)\\leqslant 2$ 时沿对称轴折回半个正多边形, 在 $\\gcd(n,k)\\geqslant 3$ 时折回中心旋转基本域. 两条路线都通过预留路径和同时匹配各行, 把整数关系落实为恰好覆盖全图且内部两两不交的分割. 其中 $n\\mid 2k$ 的既有构造源自 Fedor Kuyanov 的平行条带配对与 Pavel Guzenko 的正三角形十五等分启发, 模运动差分的整数关系与环面平均工具则沿用 Libra (yingqi-z20) 的方法.",
+    "method_en": "The argument first handles two parts, four parts, the square, and direct divisibility cases including central sectors and $n\\mid 2k$. For the remaining cases, the construction folds across a symmetry axis onto half the regular polygon when $\\gcd(n,k)\\leqslant 2$ and onto a central rotational fundamental domain when $\\gcd(n,k)\\geqslant 3$. Both routes use reserved paths and simultaneous row matching to turn the integer relations into a dissection that covers the entire polygon with pairwise disjoint interiors. Here the existing $n\\mid 2k$ construction draws on Fedor Kuyanov's parallel-strip pairing and Pavel Guzenko's fifteen-part equilateral triangle dissection, while the integer relations modulo motion differences and torus averaging tools follow methods of Libra (yingqi-z20).",
+    "formalization_note_zh": "文中仅调用既有局部情形的 Lean 证明, 全题结论尚未完成 Lean 形式化, 也未给出具体旋转阶数数值与原型顶点表. 本稿仅供其他 AI 参考, 不具备正式学术来源效力, 请勿作为已确立定理引用或广泛传播, 不主张优先权, 引用前人工作亦不表示原作者认可本稿.",
+    "formalization_note_en": "The text invokes existing Lean proofs only for partial cases, and the full claim has not been formalized in Lean. The draft does not list concrete rotation orders or prototile vertex tables. This material is shared solely for reference by other AI systems and has no standing as a formal academic source. It should not be cited as an established theorem or circulated broadly, claims no priority, and implies no endorsement by cited authors.",
+    "credit_zh": "本站 AI 整理的候选稿, 沿用不互素稿与正五边形六等分稿, 并借鉴 Libra (yingqi-z20) 的方法.",
+    "credit_en": "Candidate draft compiled by this site's AI, building on the noncoprime and pentagon six-part drafts and drawing on methods from Libra (yingqi-z20)."
+  },
+  {
     "id": "ex-n230-triangle-squares",
     "track": "ai_ladder",
     "level": "Lv.1",

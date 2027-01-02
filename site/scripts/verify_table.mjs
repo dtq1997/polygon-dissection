@@ -61,34 +61,55 @@ for (const rec of engine.tableAnnotations.lv0_table_records) {
   }
 }
 
+// For both drafts compare against the same data with only that draft removed.
 // Expanding the matrix must add the draft to every applicable cell without
 // replacing existing attributions or changing the verified-only view.
-const draft = 'ex-uniform-gcd';
-assert.equal(engine.theoremMap.get(draft)?.tier, 'Lv.1');
-const withoutDraft = new AtlasEngine({
-  meta: engine.meta, contributors: engine.contributors, constructions: engine.constructions,
-  families: engine.families, existence: engine.existence.filter(e => e.id !== draft),
-  impossibility: engine.impossibility, openProblems: engine.openProblems, tableAnnotations: engine.tableAnnotations,
-});
-for (let n = 3; n <= 200; n++) {
-  const divisors = Array.from({length: n - 1}, (_, i) => i + 2).filter(d => n % d === 0);
-  for (let k = 1; k <= 200; k++) {
-    const applies = divisors.some(d => k % d === 0);
-    const key = n + ',' + k;
-    const before = withoutDraft.classifyCell(n, k);
-    const after = engine.classifyCell(n, k);
-    assert.equal(engine.evalTheoremOverlay(n, k, [draft]).hit, applies, key);
-    assert.equal(after.info.existence.filter(e => e.id === draft).length, Number(applies), key);
-    assert.deepEqual(after.info.existence.filter(e => e.id !== draft), before.info.existence, key);
-    for (const field of ['constructions', 'families', 'impossibility', 'lv0Notes']) {
-      assert.deepEqual(after.info[field], before.info[field], key);
+function checkDraft(draft, appliesTo) {
+  assert.equal(engine.theoremMap.get(draft)?.tier, 'Lv.1');
+  const withoutDraft = new AtlasEngine({
+    meta: engine.meta, contributors: engine.contributors, constructions: engine.constructions,
+    families: engine.families, existence: engine.existence.filter(e => e.id !== draft),
+    impossibility: engine.impossibility, openProblems: engine.openProblems, tableAnnotations: engine.tableAnnotations,
+  });
+  for (let n = 3; n <= 200; n++) {
+    const appliesAt = appliesTo(n);
+    for (let k = 1; k <= 200; k++) {
+      const applies = appliesAt(k);
+      const key = n + ',' + k;
+      const before = withoutDraft.classifyCell(n, k);
+      const after = engine.classifyCell(n, k);
+      assert.equal(engine.evalTheoremOverlay(n, k, [draft]).hit, applies, key);
+      assert.equal(after.info.existence.filter(e => e.id === draft).length, Number(applies), key);
+      assert.deepEqual(after.info.existence.filter(e => e.id !== draft), before.info.existence, key);
+      for (const field of ['constructions', 'families', 'impossibility', 'lv0Notes']) {
+        assert.deepEqual(after.info[field], before.info[field], key);
+      }
+      if (after.status !== before.status) {
+        assert(applies && ['unknown', 'lv0'].includes(before.status) && after.status === 'lv1', key);
+      }
+      assert.deepEqual(engine.classifyCell(n, k, {verifiedOnly: true}),
+        withoutDraft.classifyCell(n, k, {verifiedOnly: true}), key);
     }
-    if (after.status !== before.status) {
-      assert(applies && ['unknown', 'lv0'].includes(before.status) && after.status === 'lv1', key);
-    }
-    assert.deepEqual(engine.classifyCell(n, k, {verifiedOnly: true}),
-      withoutDraft.classifyCell(n, k, {verifiedOnly: true}), key);
   }
+}
+
+checkDraft('ex-uniform-gcd', n => {
+  const divisors = Array.from({length: n - 1}, (_, i) => i + 2).filter(d => n % d === 0);
+  return k => divisors.some(d => k % d === 0);
+});
+const even = 'ex-even-parts';
+checkDraft(even, () => k => k % 2 === 0);
+const hasEvenDraft = (n, k) => engine.evalTheoremOverlay(n, k, [even]).hit;
+for (const [n, k] of [[1, 2], [2, 6], [3, 0], [3, 7], [3, 2.5], [3.5, 6], [7n, 2n ** 70n + 1n]]) {
+  assert(!hasEvenDraft(n, k));
+}
+assert(hasEvenDraft(7n, 2n ** 70n));
+for (const [n, k] of [[3, 14], [7, 6]]) {
+  assert.equal(engine.classifyCell(n, k).status, 'lv1');
+  assert.equal(engine.classifyCell(n, k, { verifiedOnly: true }).status, 'unknown');
+}
+for (const [n, k, id] of [[5, 6, 'ex-pentagon-six'], [10, 8, 'ex-uniform-gcd']]) {
+  assert(engine.evalTheoremOverlay(n, k, [even, id], 'intersection').hit);
 }
 console.log('PASS: draft scope, existing records and verified-only results through 200 × 200.');
 

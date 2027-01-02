@@ -582,18 +582,23 @@
     "name_en": "polygon-dissection (GitHub / Palomar)",
     "name_zh": "polygon-dissection (GitHub / Palomar)",
     "handle": null,
-    "period": "Dec 2026",
+    "period": "Dec 2026 – Jan 2027",
     "roles": [
       "formalization",
       "generalization"
     ],
-    "summary_en": "Project repository for the Lean proofs of trisection, four parts and six general sufficient conditions, exact coordinate certificates and illustrated families. The gallery distinguishes the origin of a construction from the source of its coordinates.",
-    "summary_zh": "仓库收录三等分判据, 四等分和六条一般充分条件的 Lean 证明, 以及精确坐标和系列图. 图库单列原始构造和坐标来源.",
+    "summary_en": "Project repository for the Lean proofs of trisection, four parts and six general sufficient conditions, exact coordinate certificates and illustrated families. The gallery distinguishes the origin of a construction from the source of its coordinates. The repository also hosts public AI candidate proof drafts for noncoprime pairs, six parts of a pentagon and arbitrary even part counts of regular polygons, which have not received full Lean verification and still await review.",
+    "summary_zh": "仓库收录三等分判据, 四等分和六条一般充分条件的 Lean 证明, 以及精确坐标和系列图. 图库单列原始构造和坐标来源. 仓库另存放不互素情形, 正五边形六等分与正多边形任意偶数等分的公开 AI 候选证明稿, 这些候选稿尚未完成全题 Lean 验证且仍待复核.",
     "links": [
       {
         "label_en": "polygon-dissection (GitHub)",
         "label_zh": "polygon-dissection (GitHub)",
         "url": "https://github.com/dtq1997/polygon-dissection"
+      },
+      {
+        "label_zh": "正多边形任意偶数等分候选证明 (待核)",
+        "label_en": "Regular polygon dissections at every even part count (candidate proof, unverified)",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/proofs/even/main.md"
       },
       {
         "label_en": "Palomar (3-part)",

@@ -1522,8 +1522,11 @@ function renderMatrixSection(container) {
     });
   }
 
+  const verifiedTheorem = id => isVerifiedTier(state.engine.theoremMap.get(id)?.tier);
+
   function syncChipStyles() {
     for (const btn of chipButtons) {
+      btn.style.display = mx.verifiedOnly && !verifiedTheorem(btn.dataset.thId) ? "none" : "";
       const idx = mx.selectedTheorems.indexOf(btn.dataset.thId);
       btn.classList.toggle("sel-a", idx === 0);
       btn.classList.toggle("sel-b", idx > 0);
@@ -1809,13 +1812,14 @@ function renderMatrixSection(container) {
         </div>`);
     }
 
-    if (info.openCase) {
+    // These mixed notes also discuss drafts. Verified records have their own sections.
+    if (info.openCase && !mx.verifiedOnly) {
       blocks.unshift(`
         <div class="inspector-block">
           <div class="inspector-block-title">${escapeHtml(t("matrix.secOpenCase"))}</div>
           <div class="mini-record">
             <h4>${pick(info.openCase, "status", state.lang)}</h4>
-            <p>${pick(info.openCase, "progress", state.lang)}</p>
+            ${pick(info.openCase, "progress", state.lang).split("\n\n").map(p => `<p>${p}</p>`).join("")}
             <p><strong>${escapeHtml(t("openProblems.colMissing"))}:</strong> ${pick(info.openCase, "missing", state.lang)}</p>
             <div class="mini-record-actions">${renderSourceLinks(info.openCase.sources)}</div>
           </div>
@@ -1930,13 +1934,16 @@ function renderMatrixSection(container) {
     mx.topology = e.target.value;
     syncFilterStatesInPlace(false);
   });
-  container.querySelector("#mx-verified-btn").addEventListener("click", () => {
-    mx.verifiedOnly = !mx.verifiedOnly;
-    container.querySelector("#mx-verified-btn").classList.toggle("active", mx.verifiedOnly);
+  function setVerifiedOnly(enabled) {
+    mx.verifiedOnly = enabled;
+    if (enabled) mx.selectedTheorems = mx.selectedTheorems.filter(verifiedTheorem);
+    container.querySelector("#mx-verified-btn").classList.toggle("active", enabled);
     updateInlineStats();
     syncFilterStatesInPlace(true);
+    syncOverlayInPlace();
     renderInspector();
-  });
+  }
+  container.querySelector("#mx-verified-btn").addEventListener("click", () => setVerifiedOnly(!mx.verifiedOnly));
   container.querySelector("#mx-slopes-btn").addEventListener("click", () => {
     mx.showSlopes = !mx.showSlopes;
     container.querySelector("#mx-slopes-btn").classList.toggle("active", mx.showSlopes);
@@ -1996,6 +2003,7 @@ function renderMatrixSection(container) {
   });
 
   updateInlineStats();
+  syncChipStyles();
   rebuildGrid();
   if (selectedEl?.classList.contains("dimmed")) {
     const match = cellRecords.find((r) => !r.el.classList.contains("dimmed"));
@@ -2016,6 +2024,7 @@ function renderMatrixSection(container) {
 
   return {
     selectTheorem(tid) {
+      if (mx.verifiedOnly && !verifiedTheorem(tid)) setVerifiedOnly(false);
       mx.selectedTheorems = [tid];
       mx.overlayOpen = false;
       overlayDrawer.style.display = "none";
@@ -3225,6 +3234,11 @@ function contributorDirectory() {
 }
 
 function renderContributorsView(root) {
+  const even = state.engine.existence.find(e => e.id === "ex-even-parts");
+  const timeline = even ? [...TIMELINE_EVENTS, {
+    date: even.date, title_en: even.title_en, title_zh: even.title_zh,
+    desc_en: even.brief_en, desc_zh: even.brief_zh,
+  }] : TIMELINE_EVENTS;
   root.innerHTML = `
     <div class="page-header compact-header">
       <h1>${escapeHtml(t("contributors.title"))}</h1>
@@ -3233,7 +3247,7 @@ function renderContributorsView(root) {
     <section style="margin-bottom:32px">
       <h2 class="section-title">${escapeHtml(t("contributors.timelineHeading"))}</h2>
       <div class="timeline">
-        ${TIMELINE_EVENTS.map(
+        ${timeline.map(
           (ev) => `
           <div class="timeline-item">
             <div class="timeline-date">${escapeHtml(ev.date)}</div>

@@ -2,12 +2,12 @@
   "general_problems": [
     {
       "id": "op-characterization",
-      "title_en": "Characterization and the factorial conjecture",
-      "title_zh": "完整刻画与阶乘条件猜想",
-      "statement_en": "For $k\\geqslant5$, is dissection possible exactly when $n$ has a prime divisor at most $k$, i.e. $\\gcd(n,k!)>1$? A draft proposes the sufficient condition $\\gcd(n,k)>1$. Even if confirmed, it would leave the coprime cases to be decided.",
-      "statement_zh": "当 $k\\geqslant5$ 时, 可分是否等价于 $n$ 有不超过 $k$ 的素因数, 即 $\\gcd(n,k!)>1$? 已有候选证明主张 $\\gcd(n,k)>1$ 就足以保证可分, 仍待复核. 即使它成立, 仍须处理 $n,k$ 互素的情形.",
-      "known_en": "The revised Nazarov problem sheet N230 cites this conjecture. Together with the known cases below five parts, it predicts that an equilateral triangle admits every positive part count. Seven parts remain open. For the coprime pairs $(9,5)$ and $(7,6)$ the predictions are yes and no, respectively. Both remain open. For prime side counts greater than $k$, the negative direction is Libra’s prime-sided conjecture.\n\nThe cases are settled when $k\\mid4n$ or $n\\mid2k$. Libra’s asymptotic draft covers any fixed positive ratio interval $c\\leqslant k/n\\leqslant C$ on a set of side counts of natural density $1$. The orientation-preserving draft for $(10,16)$ awaits review. The proposed proof for $\\gcd(n,k)>1$ allows disconnected parts and whole-part reflections. A separate draft treats $(5,6)$. Both await verification.",
-      "known_zh": "Nazarov 问题库的 N230 修订稿引用了这一猜想. 结合少于五份的已知构造, 它预言正三角形可分成任意正整数份. 七等分仍未决. 对互素的 $(9,5)$ 和 $(7,6)$, 猜想分别预言可分和不可分. 两题都缺一般解答. 当边数为大于 $k$ 的素数时, 不可分方向就是 Libra 的素数边猜想.\n\n满足 $k\\mid4n$ 或 $n\\mid2k$ 时均已解决. Libra 的渐近稿在自然密度为 $1$ 的边数集合上覆盖任意固定的正比值区间 $c\\leqslant k/n\\leqslant C$. 其 $(10,16)$ 保向证明稿仍待审阅. $\\gcd(n,k)>1$ 的候选证明允许不连通和整份反射. $(5,6)$ 有单独的存在性候选稿, 两稿均待核.",
+      "title_en": "Complete characterization of admissible pairs $(n,k)$",
+      "title_zh": "可分数对 $(n,k)$ 的完整刻画",
+      "statement_en": "For $k\\geqslant 5$, under what necessary and sufficient conditions can a regular $n$-gon be dissected into $k$ congruent parts? Even if the candidate proofs for arbitrary even part counts and for $\\gcd(n,k)>1$ both hold, it remains to determine which pairs with $\\gcd(n,k)=1$ and odd $k\\geqslant 5$ are dissectible, such as $(9,5)$ and $(3,7)$.",
+      "statement_zh": "当 $k\\geqslant 5$ 时, 正 $n$ 边形在什么充要条件下可切分为 $k$ 个全等部分? 即使任意偶数等分与 $\\gcd(n,k)>1$ 两份候选证明均成立, 仍须确定 $\\gcd(n,k)=1$ 且 $k\\geqslant 5$ 为奇数时哪些数对可分, 例如 $(9,5)$ 与 $(3,7)$.",
+      "known_en": "A Chaoli Forum post previously conjectured that for $k\\geqslant 5$ dissectibility is equivalent to $n$ having a prime divisor at most $k$, i.e. $\\gcd(n,k!)>1$, and the revised Nazarov problem sheet N230 cited this conjecture. Together with the known constructions below five parts, it predicted that an equilateral triangle admits every positive part count, with seven parts still open, and predicted yes for $(9,5)$ and no for $(7,6)$. For prime side counts $n$ greater than $k$, its negative direction corresponds to Libra's generalized prime-sided conjecture. The original Chaoli Forum post marked the factorial conjecture as refuted on 2027-01-02, whereas this site records the new arbitrary even-part draft only as an Lv.1 candidate proof awaiting verification. If that draft holds, $(7,6)$ refutes the necessity of $\\gcd(n,k!)>1$ since $\\gcd(7,6!)=1$ without addressing its sufficiency, and conflicts with even-$k$ cases of the generalized prime-sided conjecture without refuting the prime-sided conjecture restricted to five parts.\n\nThe cases are settled when $k\\mid 4n$ or $n\\mid 2k$. Libra's asymptotic draft covers any fixed positive ratio interval $c\\leqslant k/n\\leqslant C$ on a set of side counts of natural density $1$, and the orientation-preserving draft for $(10,16)$ awaits review. The three Lv.1 candidate proofs for $\\gcd(n,k)>1$, for $(5,6)$ and for arbitrary even $k\\geqslant 2$ all allow the prototile to be disconnected or have holes and allow whole-piece reflections, and all await verification.",
+      "known_zh": "超理论坛曾提出 $k\\geqslant 5$ 时可分等价于 $n$ 有不超过 $k$ 的素因数即 $\\gcd(n,k!)>1$, Nazarov 问题库的 N230 修订稿引用了这一猜想. 结合少于五份的已知构造, 该猜想预言正三角形可分成任意正整数份, 其中七等分仍未决, 并对互素的 $(9,5)$ 和 $(7,6)$ 分别预言可分和不可分. 当边数 $n$ 为大于 $k$ 的素数时, 其不可分方向对应 Libra 的素数边推广猜想. 超理论坛原帖于 2027-01-02 将阶乘猜想标为已推翻, 本站仅将任意偶数等分新稿列为待核的 Lv.1 候选证明. 若该稿成立, $(7,6)$ 因 $\\gcd(7,6!)=1$ 反驳 $\\gcd(n,k!)>1$ 的必要性且不说明其充分性, 同时与素数边推广猜想的偶数份情形冲突, 并未反驳只讨论五等分的素数边猜想.\n\n满足 $k\\mid 4n$ 或 $n\\mid 2k$ 时均已解决. Libra 的渐近稿在自然密度为 $1$ 的边数集合上覆盖任意固定的正比值区间 $c\\leqslant k/n\\leqslant C$, 其 $(10,16)$ 保向证明稿仍待审阅. 针对 $\\gcd(n,k)>1$, $(5,6)$ 及任意偶数 $k\\geqslant 2$ 的三份 Lv.1 候选证明均允许原型不连通或有孔并允许整份反射, 均待核验.",
       "related_cells": [
         [
           5,
@@ -36,9 +36,23 @@
         [
           10,
           16
+        ],
+        [
+          3,
+          7
         ]
       ],
       "sources": [
+        {
+          "label_zh": "正多边形任意偶数等分候选证明 (待核)",
+          "label_en": "Regular polygon dissections at every even part count (candidate proof, unverified)",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/proofs/even/main.md"
+        },
+        {
+          "label_en": "Chaoli · post 2",
+          "label_zh": "超理论坛第 2 楼",
+          "url": "https://chaoli.club/index.php/12478/0#p104840"
+        },
         {
           "label_en": "Repository conjecture",
           "label_zh": "本仓库猜想",
@@ -101,8 +115,8 @@
       "title_zh": "同时缩放的统一门槛",
       "statement_en": "Let $A(k)$ be the least positive integer such that $(nt,kt)$ is attainable for all positive integers $n,t$ with $nt\\geqslant3$ and $t\\geqslant A(k)$. Is $A(3)=2$? The proposed noncoprime proof would imply this.",
       "statement_zh": "令 $A(k)$ 为最小正整数, 使正 $nt$ 边形对一切满足 $nt\\geqslant3$, $t\\geqslant A(k)$ 的正整数 $n,t$ 都能分成 $kt$ 份. 是否 $A(3)=2$? 若不互素候选证明成立, 答案为是.",
-      "known_en": "$A(1)=A(2)=A(4)=1$. The regular pentagon cannot be trisected, so $A(3)\\geqslant2$. Libra gives $A(3)\\leqslant3800$ in a draft. To reach $2$, one must also cover every admissible side count for $2\\leqslant t<3800$. For instance, $t=2$ asks for six parts of every regular polygon with an even number of sides. The noncoprime conjecture is equivalent to $A(k)\\leqslant2$ for all positive integers $k$. Its proposed proof awaits review.",
-      "known_zh": "$A(1)=A(2)=A(4)=1$. 正五边形不能三等分, 故 $A(3)\\geqslant2$. Libra 的证明稿给出 $A(3)\\leqslant3800$. 要把上界降到 $2$, 还须覆盖 $2\\leqslant t<3800$ 的全部边数. 例如 $t=2$ 就要求每个偶数边正多边形都能六等分. 不互素猜想等价于对每个正整数 $k$ 都有 $A(k)\\leqslant2$. 其候选证明尚待复核.",
+      "known_en": "$A(1)=A(2)=A(4)=1$. The regular pentagon cannot be trisected, so $A(3)\\geqslant 2$. Libra gives $A(3)\\leqslant 3800$ in a draft. To reach $2$, one must also cover every admissible side count for $2\\leqslant t<3800$. For instance, $t=2$ asks for six parts of every regular polygon with an even number of sides. If the candidate proof for arbitrary even part counts (Lv.1, awaiting verification) holds, then $A(k)=1$ for every even $k$, and for $A(3)$ it applies whenever $3t$ is even while still unable by itself to treat odd $t$. The noncoprime conjecture is equivalent to $A(k)\\leqslant 2$ for all positive integers $k$. Its proposed proof awaits review.",
+      "known_zh": "$A(1)=A(2)=A(4)=1$. 正五边形不能三等分, 故 $A(3)\\geqslant 2$. Libra 的证明稿给出 $A(3)\\leqslant 3800$. 要把上界降到 $2$, 还须覆盖 $2\\leqslant t<3800$ 的全部边数. 例如 $t=2$ 就要求每个偶数边正多边形都能六等分. 若任意偶数等分候选证明 (Lv.1, 待核) 成立, 则对所有偶数 $k$ 都有 $A(k)=1$, 在 $A(3)$ 问题中也适用于 $3t$ 为偶数的情形, 只是无法单凭它处理奇数 $t$. 不互素猜想等价于对每个正整数 $k$ 都有 $A(k)\\leqslant 2$. 其候选证明尚待复核.",
       "related_cells": [
         [
           14,
@@ -122,6 +136,11 @@
         ]
       ],
       "sources": [
+        {
+          "label_zh": "正多边形任意偶数等分候选证明 (待核)",
+          "label_en": "Regular polygon dissections at every even part count (candidate proof, unverified)",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/proofs/even/main.md"
+        },
         {
           "label_en": "Libra · Extended families",
           "label_zh": "Libra · 构造族扩展",
@@ -426,8 +445,8 @@
       "id": "op-small-k",
       "title_en": "Small Values of $k$",
       "title_zh": "小份数的分类",
-      "statement_en": "Which regular polygons admit $5$, $6$ or $7$ parts? Lean rules out five parts of a heptagon. Six parts remain open, as do five parts of a nonagon and seven parts of a triangle. A draft for six parts of a pentagon allows disconnected pieces and awaits review.",
-      "statement_zh": "哪些正多边形可分成 $5$, $6$ 或 $7$ 份? 正七边形五等分已由 Lean 排除, 六等分仍未决. 正九边形五等分和正三角形七等分也缺一般解答. 正五边形六等分已有允许不连通的候选证明, 尚待复核.",
+      "statement_en": "Which regular polygons admit $5$, $6$ or $7$ parts? Lean rules out five parts of a heptagon, while five parts of a nonagon and seven parts of a triangle remain open. Six parts of every regular polygon are covered by a candidate proof for arbitrary even part counts (Lv.1), which like the dedicated draft for six parts of a pentagon allows disconnected pieces and whole-piece reflections, with both awaiting review.",
+      "statement_zh": "哪些正多边形可分成 $5$, $6$ 或 $7$ 份? 正七边形五等分已由 Lean 排除, 正九边形五等分和正三角形七等分仍未决. 所有正多边形的六等分现有任意偶数等分候选证明 (Lv.1), 与正五边形六等分专稿一样允许不连通与整份反射, 均尚待复核.",
       "known_en": "Beyond $n=3$, can any regular polygon with an odd number of sides not divisible by $5$ be divided into five congruent parts? Trisection ($k = 3$) is completely classified, and $k = 4$ is possible for all $n \\geqslant 3$. For $k = 5$, $(3, 5)$ and $(6, 5)$ are known. Libra published a Lean 4 proof excluding $(7,5)$ and computer-assisted proof drafts excluding $(11,5)$ and $(13,5)$. Libra now lists $(17,5)$ among the draft impossibility proofs. Preliminary arguments for $(19,5)$, $(23,5)$ and $(29,5)$ await independent checks of the shared reductions and calculations. Libra still lists all three as open. For two specified placements of five congruent parts in a regular nonagon, the coverage fraction can approach 1 arbitrarily closely. Whether an exact dissection exists remains open. For prime $p$ and even $4\\leqslant k < p$, nwsteg gives two results. For each target fraction below one, a single list of $k$ motions works for the regular $p$-gon and $2p$-gon. With separate prototypes, both packings have disjoint interiors and beat the target. The same motions also admit different patterns with signed integer weights. Every point of nonzero weight must land in the target under every motion. Off finitely many lines the total weight equals the target indicator. For the regular $p$-gon and a positive integer $q$, such a signed cover with all direct relative rotation angles multiples of $2\\pi/q$ exists exactly when $p$ divides $q$. The packings may leave gaps and the signed covers allow cancellation. Exact ordinary dissections remain a separate question.",
       "known_zh": "除 $n=3$ 外, 是否存在不被 $5$ 整除的奇数边正多边形能五等分? 三等分已完全分类, 四等分对一切 $n \\geqslant 3$ 均成立. 五等分已知 $(3, 5)$ 与 $(6, 5)$. Libra 公开了 $(7,5)$ 不可分的 Lean 4 证明及 $(11,5)$ 和 $(13,5)$ 不可分的计算机辅助证明稿. 作者现将 $(17,5)$ 列入不可分性证明稿. $(19,5)$, $(23,5)$ 和 $(29,5)$ 各有反证初稿. 共同归约与计算仍待独立复核, Libra 把三题都列为未解. 正九边形五等分有两种指定摆法可以使覆盖率任意接近 1. 尚不知是否存在精确分割. 对素数 $p$ 和偶数 $4\\leqslant k < p$, nwsteg 的公开稿给出两项结果. 给定任意小于 1 的覆盖率目标, 正 $p$ 边形和正 $2p$ 边形可共用一组 $k$ 个运动, 各选一个拼块, 使内部两两不交且覆盖率均超过目标. 同一组运动也可用于整数权覆盖. 这时可另选图样, 允许负权, 每个非零权点在每次运动后都须落在母图内. 除有限条直线外, 各份权重之和等于母图的示性函数. 对正 $p$ 边形, 存在这种带权覆盖且同向放置间的相对转角均为 $2\\pi/q$ 的整数倍, 当且仅当正整数 $q$ 被 $p$ 整除. 普通摆放仍允许空隙, 带权覆盖又允许相消, 因而都没有给出一般的精确等分.",
       "related_cells": [
@@ -481,6 +500,11 @@
         ]
       ],
       "sources": [
+        {
+          "label_zh": "正多边形任意偶数等分候选证明 (待核)",
+          "label_en": "Regular polygon dissections at every even part count (candidate proof, unverified)",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/proofs/even/main.md"
+        },
         {
           "label_en": "Libra · 17-gon draft",
           "label_zh": "Libra · 正十七边形反证稿",
@@ -1134,11 +1158,16 @@
       "k": 6,
       "status_en": "Six parts of a regular pentagon · Existence draft awaiting verification",
       "status_zh": "正五边形六等分 · 存在性候选稿待核",
-      "progress_en": "Libra's drafts argue that a congruent six-part dissection must use both direct and reflected placements, that the prototile has no reflection axis, and that each part has diameter strictly smaller than the pentagon's. If the relative rotation group is finite of order $m$ with $5\\nmid m$, the drafts require $4\\varphi(m)\\leqslant m$ for even $m$ and $6\\varphi(m)\\leqslant m$ for odd $m$. Separately, a Lean 4 theorem bounds the rational rank of relative angles between like-oriented placements by one, modulo rational multiples of a full turn. These are necessary conditions only. A public AI candidate proof (Lv.1) gives an existence argument in the model allowing disconnected prototiles with holes and whole-piece reflections, awaits verification, and does not cover the connected case. Alexandersson initially hoped for connected pieces on Math Stack Exchange and later explicitly required connectivity on MathOverflow.",
-      "progress_zh": "Libra 的证明稿主张, 正五边形若能全等六分, 必须同时采用保向与反向放置, 原型没有反射对称轴, 且每份的直径严格小于正五边形的直径. 若相对旋转群为有限群, 其阶 $m$ 满足 $5\\nmid m$, 则偶数阶须满足 $4\\varphi(m)\\leqslant m$, 奇数阶须满足 $6\\varphi(m)\\leqslant m$. 另有 Lean 4 定理证明, 同向放置间的相对转角模去整圈的有理倍数后, 在有理数域上至多有一个独立角度. 这些都只是必要条件. 另有公开 AI 候选证明稿 (Lv.1) 在允许原型不连通与带孔及整份反射的模型下给出存在性论证, 仍待核验, 不涉及连通情形. Alexandersson 先在 Math Stack Exchange 希望每份连通, 后在 MathOverflow 明确要求连通.",
-      "missing_en": "The candidate existence argument still awaits verification, gives no concrete dissection instance, and does not address the connected case.",
-      "missing_zh": "候选存在性论证仍待核验, 未给出具体分割实例, 也未处理连通情形.",
+      "progress_en": "The candidate proof for arbitrary even part counts (Lv.1, awaiting verification) generalizes the $(5,6)$ draft's idea of folding across a symmetry axis onto half the polygon to general even part counts, serving as a parallel existence source awaiting verification and likewise giving neither explicit coordinates nor a connected dissection.\n\nLibra's drafts argue that a congruent six-part dissection must use both direct and reflected placements, that the prototile has no reflection axis, and that each part has diameter strictly smaller than the pentagon's. If the relative rotation group is finite of order $m$ with $5\\nmid m$, the drafts require $4\\varphi(m)\\leqslant m$ for even $m$ and $6\\varphi(m)\\leqslant m$ for odd $m$. Separately, a Lean 4 theorem bounds the rational rank of relative angles between like-oriented placements by one, modulo rational multiples of a full turn. These are necessary conditions only. A public AI candidate proof (Lv.1) gives an existence argument in the model allowing disconnected prototiles with holes and whole-piece reflections, awaits verification, and does not cover the connected case. Alexandersson initially hoped for connected pieces on Math Stack Exchange and later explicitly required connectivity on MathOverflow.",
+      "progress_zh": "任意偶数等分候选证明稿 (Lv.1, 待核) 将 $(5,6)$ 专稿沿对称轴折回半框的思路推广到一般偶数份, 作为并列的待核存在性来源, 同样不给出具体坐标或连通分割.\n\nLibra 的证明稿主张, 正五边形若能全等六分, 必须同时采用保向与反向放置, 原型没有反射对称轴, 且每份的直径严格小于正五边形的直径. 若相对旋转群为有限群, 其阶 $m$ 满足 $5\\nmid m$, 则偶数阶须满足 $4\\varphi(m)\\leqslant m$, 奇数阶须满足 $6\\varphi(m)\\leqslant m$. 另有 Lean 4 定理证明, 同向放置间的相对转角模去整圈的有理倍数后, 在有理数域上至多有一个独立角度. 这些都只是必要条件. 另有公开 AI 候选证明稿 (Lv.1) 在允许原型不连通与带孔及整份反射的模型下给出存在性论证, 仍待核验, 不涉及连通情形. Alexandersson 先在 Math Stack Exchange 希望每份连通, 后在 MathOverflow 明确要求连通.",
+      "missing_en": "Both candidate existence arguments still await verification, give no concrete dissection instance, and do not address the connected case.",
+      "missing_zh": "两份候选存在性论证均仍待核验, 未给出具体分割实例, 也未处理连通情形.",
       "sources": [
+        {
+          "label_zh": "正多边形任意偶数等分候选证明 (待核)",
+          "label_en": "Regular polygon dissections at every even part count (candidate proof, unverified)",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/proofs/even/main.md"
+        },
         {
           "label_en": "Per Alexandersson · Math Stack Exchange",
           "label_zh": "Per Alexandersson · Math Stack Exchange",
@@ -1270,13 +1299,18 @@
     {
       "n": 7,
       "k": 6,
-      "status_en": "Six parts of a regular heptagon · Partial restrictions on placements",
-      "status_zh": "正七边形六等分 · 只知道部分摆放限制",
-      "progress_en": "Libra’s draft shows that a finite relative rotation group must have order divisible by $7$. At order exactly $7$, the placements can be paired across a common symmetry axis of the heptagon. Take the vertices to be seventh roots of unity and one copy as prototype. After a suitable shift of the origin along the axis, the three orientation-preserving translations lie in the seventh cyclotomic field. The shift itself is not known to belong to that field. Qianli Zeng (FinalFantasy27) and an AI assistant proposed extending the translation statement for such reflected pairs to all prime side counts $p\\geqslant7$. A manuscript by nwsteg extends the period restriction to general counts. For a specified set of six motions, exact coverage requires negative weights. Within the stated one-parameter family, the infimum of the uncovered fraction is $\\Theta(1/M)$ for at most $M$ convex polygons per part. These packings only approach full coverage. The newer result allows the motions to depend on the accuracy. One list then works for near packings and exact signed covers of both the heptagon and the tetradecagon. For a common period $7^e$ with $e$ a positive integer, the general orientation theorem of nwsteg gives three placements of each orientation. Libra obtained this split earlier for six parts and derived pairing by a single reflection when the rotation subgroup has order a positive power of seven.",
-      "progress_zh": "Libra 的证明稿指出, 若相对旋转群有限, 其阶须为 $7$ 的倍数. 当阶恰为 $7$ 时, 可将六份分为关于同一条母图镜轴对称的三对. 将母图顶点取为七次单位根, 以一份为原型, 沿镜轴适当移动原点后, 三个保向放置的平移量都在七次圆分域中. 该结论没有要求原点的移动量也在这个域中. Qianli Zeng (FinalFantasy27) 与其 AI 助手提出将镜像配对下的平移结论推广到所有素数边数 $p\\geqslant7$. nwsteg 的公开稿将周期限制推广到一般份数. 对文中指定的六个运动, 精确覆盖必须用到负权. 在文中给定的单参数运动族内, 若每份至多用 $M$ 个凸多边形, 未覆盖面积占比的下确界为 $\\Theta(1/M)$. 这只给出了趋近满覆盖的摆法. 另有一组可随精度选择的运动, 同时适用于正七边形和正十四边形的近似摆放及带权精确覆盖. 对共同周期为 $7^e$ 的六等分, $e$ 为正整数, nwsteg 的一般定向定理给出两种定向各三份. Libra 的六等分研究稿更早得到了这一限制, 并在旋转子群的阶为 $7$ 的正整数次幂时推出三对共用同一条反射轴.",
-      "missing_en": "Even at order $7$, the remaining translations in the field have not been exhausted. Higher orders and infinite groups also remain unresolved.",
-      "missing_zh": "即使相对旋转群的阶恰为 $7$, 上述域中的平移仍未排尽. 更高阶及无限群也没有完整分类.",
+      "status_en": "Six parts of a regular heptagon · Even-part draft awaiting verification",
+      "status_zh": "正七边形六等分 · 偶数等分候选稿待核",
+      "progress_en": "The candidate proof for arbitrary even part counts (Lv.1, awaiting verification) gives an existence argument for $(7,6)$ in the model allowing the prototile to be disconnected or have holes and allowing whole-piece reflections, without explicit coordinates. It chooses a step rotation whose order is a large multiple of $7$ containing other prime factors, compatible with the divisibility-by-$7$ restriction, and prior results on specific motion families or signed covers do not rule out such general dissections.\n\nLibra’s draft shows that a finite relative rotation group must have order divisible by $7$. At order exactly $7$, the placements can be paired across a common symmetry axis of the heptagon. Take the vertices to be seventh roots of unity and one copy as prototype. After a suitable shift of the origin along the axis, the three orientation-preserving translations lie in the seventh cyclotomic field. The shift itself is not known to belong to that field. Qianli Zeng (FinalFantasy27) and an AI assistant proposed extending the translation statement for such reflected pairs to all prime side counts $p\\geqslant7$. A manuscript by nwsteg extends the period restriction to general counts. For a specified set of six motions, exact coverage requires negative weights. Within the stated one-parameter family, the infimum of the uncovered fraction is $\\Theta(1/M)$ for at most $M$ convex polygons per part. These packings only approach full coverage. The newer result allows the motions to depend on the accuracy. One list then works for near packings and exact signed covers of both the heptagon and the tetradecagon. For a common period $7^e$ with $e$ a positive integer, the general orientation theorem of nwsteg gives three placements of each orientation. Libra obtained this split earlier for six parts and derived pairing by a single reflection when the rotation subgroup has order a positive power of seven.",
+      "progress_zh": "任意偶数等分候选证明稿 (Lv.1, 待核) 在允许原型不连通或有孔并允许整份反射的模型下给出 $(7,6)$ 的存在性论证, 未给具体坐标. 该稿选用的步进旋转阶数为很大的 $7$ 的倍数且含有其他素因子, 与有限阶须被 $7$ 整除的限制相容, 既有针对特定运动族或带权覆盖的结果也未排除这种一般分割.\n\nLibra 的证明稿指出, 若相对旋转群有限, 其阶须为 $7$ 的倍数. 当阶恰为 $7$ 时, 可将六份分为关于同一条母图镜轴对称的三对. 将母图顶点取为七次单位根, 以一份为原型, 沿镜轴适当移动原点后, 三个保向放置的平移量都在七次圆分域中. 该结论没有要求原点的移动量也在这个域中. Qianli Zeng (FinalFantasy27) 与其 AI 助手提出将镜像配对下的平移结论推广到所有素数边数 $p\\geqslant7$. nwsteg 的公开稿将周期限制推广到一般份数. 对文中指定的六个运动, 精确覆盖必须用到负权. 在文中给定的单参数运动族内, 若每份至多用 $M$ 个凸多边形, 未覆盖面积占比的下确界为 $\\Theta(1/M)$. 这只给出了趋近满覆盖的摆法. 另有一组可随精度选择的运动, 同时适用于正七边形和正十四边形的近似摆放及带权精确覆盖. 对共同周期为 $7^e$ 的六等分, $e$ 为正整数, nwsteg 的一般定向定理给出两种定向各三份. Libra 的六等分研究稿更早得到了这一限制, 并在旋转子群的阶为 $7$ 的正整数次幂时推出三对共用同一条反射轴.",
+      "missing_en": "The even-part candidate existence argument still awaits independent verification and gives no concrete dissection instance or connected construction. Moreover, even when the relative rotation group has order $7$, the translations in the cyclotomic field above have not been exhausted, and higher orders and infinite groups remain unclassified.",
+      "missing_zh": "偶数等分候选存在性论证仍待独立核验, 未给出具体分割实例或连通构造. 此外, 相对旋转群阶恰为 $7$ 时上述域中的平移仍未排尽, 更高阶及无限群也没有完整分类.",
       "sources": [
+        {
+          "label_zh": "正多边形任意偶数等分候选证明 (待核)",
+          "label_en": "Regular polygon dissections at every even part count (candidate proof, unverified)",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/proofs/even/main.md"
+        },
         {
           "label_en": "yingqi-z20 (pent6/)",
           "label_zh": "yingqi-z20 (pent6/)",
@@ -1384,13 +1418,18 @@
     {
       "n": 8,
       "k": 10,
-      "status_en": "Ten parts of a regular octagon · Noncoprime draft awaiting verification",
-      "status_zh": "正八边形十等分 · 不互素候选稿待核",
-      "progress_en": "Libra (yingqi-z20) proposes an exclusion of one family of five pairs related by half-turns. In a two-column model with an orientation group of order four, the draft excludes 109 of 117 normalized arrangements. The remaining eight and more general placements are not excluded by this argument. The draft for $\\gcd(n,k)\\geqslant2$ applies to $\\gcd(8,10)=2$ and allows disconnected parts and whole-part reflections. It gives no explicit coordinates.",
-      "progress_zh": "Libra (yingqi-z20) 的证明稿排除了一族由五对半转位置组成的特定摆法. 对四阶朝向群下的两列模型, 117 种规范排列中有 109 种已有排除稿. 其余 8 种以及更一般的放置没有由此排除. 针对 $\\gcd(n,k)\\geqslant 2$ 的公开 AI 候选证明 (Lv.1, 待核) 覆盖 $\\gcd(8,10)=2$, 在允许不连通多边形并与整份反射的模型下给出一般存在性论证, 未提供具体坐标或新图.",
-      "missing_en": "The candidate general existence argument allowing disconnected polygonal unions and whole-piece reflections still awaits independent verification.",
-      "missing_zh": "允许不连通多边形并与整份反射的一般存在性候选稿仍待独立核验.",
+      "status_en": "Ten parts of a regular octagon · Even-part and noncoprime drafts awaiting verification",
+      "status_zh": "正八边形十等分 · 偶数等分与不互素候选稿待核",
+      "progress_en": "The mirror-axis branch of the candidate proof for arbitrary even part counts (Lv.1, awaiting verification) gives another existence argument for $(8,10)$ in the same model as the noncoprime draft.\n\nLibra (yingqi-z20) proposes an exclusion of one family of five pairs related by half-turns. In a two-column model with an orientation group of order four, the draft excludes 109 of 117 normalized arrangements. The remaining eight and more general placements are not excluded by this argument. The draft for $\\gcd(n,k)\\geqslant2$ applies to $\\gcd(8,10)=2$ and allows disconnected parts and whole-part reflections. It gives no explicit coordinates.",
+      "progress_zh": "任意偶数等分候选证明稿 (Lv.1, 待核) 的镜轴分支在与不互素候选稿相同的模型下另给出 $(8,10)$ 的存在性论证.\n\nLibra (yingqi-z20) 的证明稿排除了一族由五对半转位置组成的特定摆法. 对四阶朝向群下的两列模型, 117 种规范排列中有 109 种已有排除稿. 其余 8 种以及更一般的放置没有由此排除. 针对 $\\gcd(n,k)\\geqslant 2$ 的公开 AI 候选证明 (Lv.1, 待核) 覆盖 $\\gcd(8,10)=2$, 在允许不连通多边形并与整份反射的模型下给出一般存在性论证, 未提供具体坐标或新图.",
+      "missing_en": "Both candidate general existence arguments allowing disconnected polygonal unions and whole-piece reflections still await independent verification and give no concrete dissection instance.",
+      "missing_zh": "两份允许不连通多边形并与整份反射的一般存在性候选稿均仍待独立核验, 且未给出具体分割实例.",
       "sources": [
+        {
+          "label_zh": "正多边形任意偶数等分候选证明 (待核)",
+          "label_en": "Regular polygon dissections at every even part count (candidate proof, unverified)",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/proofs/even/main.md"
+        },
         {
           "label_en": "yingqi-z20 (octagon/)",
           "label_zh": "yingqi-z20 (octagon/)",
@@ -1448,13 +1487,18 @@
     {
       "n": 14,
       "k": 6,
-      "status_en": "Six parts of a regular tetradecagon · Noncoprime draft awaiting verification",
-      "status_zh": "正十四边形六等分 · 不互素候选稿待核",
-      "progress_en": "Straight-edge local building blocks and restricted motion obstructions have been analyzed (yingqi-z20, public draft). Separately, the public AI candidate proof for $\\gcd(n,k)\\geqslant 2$ (Lv.1, awaiting verification) covers $\\gcd(14,6)=2$, giving a general existence argument in a model allowing disconnected polygonal unions and whole-piece reflections without explicit coordinates or new figures. Separately, nwsteg gives a packing with six motions shared by the regular heptagon and tetradecagon. With a different prototype for each polygon, both covered fractions can approach one. Gaps are allowed. The same motions also allow exact signed covers of both polygons using negative weights.",
-      "progress_zh": "已分析直边局部构件与特定运动限制 (yingqi-z20, 公开稿). 此外, 针对 $\\gcd(n,k)\\geqslant 2$ 的公开 AI 候选证明 (Lv.1, 待核) 覆盖 $\\gcd(14,6)=2$, 在允许不连通多边形并与整份反射的模型下给出一般存在性论证, 未提供具体坐标或新图. nwsteg 另给出逼近构造. 正七边形和正十四边形可共用六个运动, 分别选取拼块, 使两图的覆盖率同时任意接近 1. 这项结果仍允许空隙. 同一组运动还可分别实现允许负权的精确覆盖.",
-      "missing_en": "The candidate general existence argument allowing disconnected polygonal unions and whole-piece reflections still awaits independent verification. For $A(3)$, six-part dissections of all even-sided polygons correspond to the layer $t=2$.",
-      "missing_zh": "允许不连通多边形并与整份反射的一般存在性候选稿仍待独立核验. 就 $A(3)$ 而言, 所有偶数边形的六等分对应 $t=2$ 这一层.",
+      "status_en": "Six parts of a regular tetradecagon · Even-part and noncoprime drafts awaiting verification",
+      "status_zh": "正十四边形六等分 · 偶数等分与不互素候选稿待核",
+      "progress_en": "The mirror-axis branch of the candidate proof for arbitrary even part counts (Lv.1, awaiting verification) gives another existence argument for $(14,6)$ in the same model as the noncoprime draft.\n\nStraight-edge local building blocks and restricted motion obstructions have been analyzed (yingqi-z20, public draft). Separately, the public AI candidate proof for $\\gcd(n,k)\\geqslant 2$ (Lv.1, awaiting verification) covers $\\gcd(14,6)=2$, giving a general existence argument in a model allowing disconnected polygonal unions and whole-piece reflections without explicit coordinates or new figures. Separately, nwsteg gives a packing with six motions shared by the regular heptagon and tetradecagon. With a different prototype for each polygon, both covered fractions can approach one. Gaps are allowed. The same motions also allow exact signed covers of both polygons using negative weights.",
+      "progress_zh": "任意偶数等分候选证明稿 (Lv.1, 待核) 的镜轴分支在与不互素候选稿相同的模型下另给出 $(14,6)$ 的存在性论证.\n\n已分析直边局部构件与特定运动限制 (yingqi-z20, 公开稿). 此外, 针对 $\\gcd(n,k)\\geqslant 2$ 的公开 AI 候选证明 (Lv.1, 待核) 覆盖 $\\gcd(14,6)=2$, 在允许不连通多边形并与整份反射的模型下给出一般存在性论证, 未提供具体坐标或新图. nwsteg 另给出逼近构造. 正七边形和正十四边形可共用六个运动, 分别选取拼块, 使两图的覆盖率同时任意接近 1. 这项结果仍允许空隙. 同一组运动还可分别实现允许负权的精确覆盖.",
+      "missing_en": "Both candidate general existence arguments allowing disconnected polygonal unions and whole-piece reflections still await independent verification and give no concrete dissection instance. For $A(3)$, six-part dissections of all even-sided polygons correspond to the layer $t=2$, and settling this layer alone does not yield all $t\\geqslant 2$.",
+      "missing_zh": "两份允许不连通多边形并与整份反射的一般存在性候选稿均仍待独立核验, 且未给出具体分割实例. 就 $A(3)$ 而言, 所有偶数边形的六等分对应 $t=2$ 这一层, 单独解决该层尚不足以推出全部 $t\\geqslant 2$.",
       "sources": [
+        {
+          "label_zh": "正多边形任意偶数等分候选证明 (待核)",
+          "label_en": "Regular polygon dissections at every even part count (candidate proof, unverified)",
+          "url": "https://github.com/dtq1997/polygon-dissection/blob/c2715dfa916a081e691cfb643af5ed1421962b4d/proofs/even/main.md"
+        },
         {
           "label_en": "yingqi-z20 (even6/strip.md)",
           "label_zh": "yingqi-z20 (even6/strip.md)",
