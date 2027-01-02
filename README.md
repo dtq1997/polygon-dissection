@@ -63,10 +63,6 @@ Each color forms one of four congruent parts. The arrows show reflections and ro
 
 </details>
 
-## Conjecture
-
-For $k \geqslant 5$, a regular $n$-gon can be dissected into $k$ congruent parts if and only if $\gcd(n,k!) > 1$.
-
 ## References
 
 1. M. Laczkovich, *Equidecomposability and discrepancy; a solution of Tarski's circle-squaring problem*, Journal für die reine und angewandte Mathematik 404, 1990, 77–117. [DOI](https://doi.org/10.1515/crll.1990.404.77)
