@@ -619,6 +619,11 @@
         "label_zh": "AI Proof Watch · 问题索引",
         "label_en": "AI Proof Watch · Problem index",
         "url": "https://aiproofwatch.com/problems/regular-polygons-congruent-dissections"
+      },
+      {
+        "label_zh": "README 插图编排 (Alok Singh 与 Cursor Agent)",
+        "label_en": "README figure layout (Alok Singh and Cursor Agent)",
+        "url": "https://github.com/dtq1997/polygon-dissection/pull/2"
       }
     ],
     "short_en": "polygon-dissection",
@@ -2110,23 +2115,90 @@
   },
   {
     "id": "nutritivesoul",
-    "name_en": "nutritivesoul",
-    "name_zh": "nutritivesoul",
-    "short_en": "nutritivesoul",
-    "short_zh": "nutritivesoul",
+    "name_en": "nutritivesoul and Claude",
+    "name_zh": "nutritivesoul 与 Claude",
+    "short_en": "nutritivesoul and Claude",
+    "short_zh": "nutritivesoul 与 Claude",
     "handle": "nutritivesoul",
-    "period": "Dec 2026",
+    "period": "Dec 2026–Jan 2027",
     "roles": [
-      "visualization"
+      "visualization",
+      "restricted_theory"
     ],
     "links": [
+      {
+        "label_zh": "Scattered Parts 项目页",
+        "label_en": "Scattered Parts project page",
+        "url": "https://nutritive-soul.github.io/scattered-parts/"
+      },
       {
         "label_zh": "Scattered Parts 游戏",
         "label_en": "Scattered Parts game",
         "url": "https://nutritivesoul.itch.io/scattered-parts"
+      },
+      {
+        "label_zh": "72° 五角星交互页",
+        "label_en": "72° five-pointed star interactive",
+        "url": "https://nutritive-soul.github.io/scattered-parts/star/"
+      },
+      {
+        "label_zh": "正三角形分割稿",
+        "label_en": "Equilateral triangle draft",
+        "url": "https://nutritive-soul.github.io/scattered-parts/paper/forty-three-golden-slivers.pdf"
+      },
+      {
+        "label_zh": "正三角形证明材料",
+        "label_en": "Equilateral triangle proof files",
+        "url": "https://github.com/nutritive-soul/scattered-parts/tree/main/proof"
       }
     ],
-    "summary_zh": "在游戏 Scattered Parts 中, 玩家可拼接正五边形, 自制图样并导出动图. 其中的正五边形直接采用 dtq1997 已公开的数据. nutritivesoul 试玩并指导调整, Claude 负责编程与绘图. 这里只记录游戏贡献, 原构造的署名不变.",
-    "summary_en": "In the game Scattered Parts, players can assemble the regular pentagon, create custom patterns and export animations. The regular pentagon directly uses dtq1997’s published data. nutritivesoul playtested and guided adjustments, while Claude handled the coding and graphics. This entry records only the game contribution, and the original construction credit is unchanged."
+    "summary_zh": "游戏 Scattered Parts 由 nutritivesoul 试玩并指导调整, Claude 编程绘图, 仅 Copycut 末关用 dtq1997 的正五边形数据. 两人另借正五边形旋转与反射思路, 独立算出尖角 72° 五角星的两套四等分坐标. 其待复核稿在相对运动保持三边无向方向集合下主张正三角形五等分的摆法在对称意义下唯一 (Patrakeev), 拼块不唯一, 七等分不可能.",
+    "summary_en": "In the game Scattered Parts, nutritivesoul playtested and guided adjustments, Claude handled coding and graphics, and only Copycut’s final level uses dtq1997’s regular pentagon data. Borrowing pentagon rotation and reflection ideas, they independently computed two four-part coordinate sets for a five-pointed star with 72° tips. Under relative motions preserving the set of three undirected side directions, their unreviewed equilateral triangle draft claims five-part placements are unique up to symmetry (Patrakeev), piece shapes are not, and seven parts are impossible."
+  },
+  {
+    "id": "atsushi-hosaka",
+    "name_en": "Atsushi Hosaka",
+    "name_zh": "保坂篤志",
+    "short_en": "Atsushi Hosaka",
+    "short_zh": "保坂篤志",
+    "handle": "as_atsushi_",
+    "period": "Jan 2027",
+    "roles": [
+      "redraw",
+      "illustrated_report"
+    ],
+    "links": [
+      {
+        "label_zh": "正七边形四等分重绘帖",
+        "label_en": "Regular heptagon redraw post",
+        "url": "https://x.com/as_atsushi_/status/2138883709793431731"
+      },
+      {
+        "label_zh": "正七边形与正九边形图示帖",
+        "label_en": "Heptagon and nonagon diagrams post",
+        "url": "https://x.com/as_atsushi_/status/2138963622550520213"
+      }
+    ],
+    "summary_zh": "保坂篤志首帖按 dtq1997 仓库坐标重绘正七边形四等分. 第二帖展示另一正七边形四等分图与正九边形十二等分图, 作者报告前者每份含 4800 个凸多边形. 后两图均未附坐标, 尚待复核.",
+    "summary_en": "Atsushi Hosaka first redrew the four-part regular heptagon dissection from coordinates in dtq1997’s repository. A second post shows another four-part regular heptagon diagram, reported as using 4800 convex polygons per piece, and a twelve-part regular nonagon diagram. Neither latter diagram includes coordinates, and both await verification."
+  },
+  {
+    "id": "leroy-quet",
+    "name_en": "Leroy Quet",
+    "name_zh": "Leroy Quet",
+    "short_en": "Leroy Quet",
+    "short_zh": "Leroy Quet",
+    "handle": null,
+    "period": "2001",
+    "roles": [],
+    "links": [
+      {
+        "label_zh": "2001 年 sci.math 帖",
+        "label_en": "2001 sci.math post",
+        "url": "https://groups.google.com/g/sci.math/c/Y5iQCMukRI8"
+      }
+    ],
+    "summary_zh": "Leroy Quet 于 2001 年在 sci.math 发帖, 询问任意给定的正多边形在允许反射时可作哪些份数的全等分割. 帖中举出正三角形五等分与正五边形四等分为例, 未指明拼块是否须连通.",
+    "summary_en": "In a 2001 sci.math post, Leroy Quet asked for which numbers of parts an arbitrary regular polygon can be divided into congruent pieces when reflections are allowed. The post gave the five-part equilateral triangle and four-part regular pentagon as examples without specifying whether pieces must be connected."
   }
 ]
