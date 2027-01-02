@@ -8141,5 +8141,634 @@
       "details_zh": "逐一核对每份的 661,886 个凸多边形. 四份的有向边界之和恰为正五边形边界. 这项核验只涉及本图. 一般分类稿还待独立复核. 在同一条直线上按端点切分各边, 再按接触点周围每个实心扇区的转折分别计数.",
       "details_en": "Checked all 661,886 convex cells of the prototype. The four oriented boundaries sum to the boundary of the regular pentagon. This check covers the individual example. The general classification awaits independent review. Edges on a common line were split at their endpoints. Turns were counted separately for each occupied sector at a contact point."
     }
+  },
+  {
+    "id": "pentagon-4-oman-360",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "evan-oman",
+      "cinna-davis",
+      "cat-state"
+    ],
+    "credit_roles": {
+      "evan-oman": {
+        "role_zh": "新坐标",
+        "role_en": "New coordinates"
+      },
+      "cinna-davis": {
+        "role_zh": "此前 69 和 70 个内部分支两例",
+        "role_en": "Earlier 69- and 70-region examples"
+      },
+      "cat-state": {
+        "role_zh": "早期原型",
+        "role_en": "Early prototype",
+        "name_en": "Antigravity and cat-state",
+        "name_zh": "Antigravity 与 cat-state"
+      }
+    },
+    "contribution_type": "construction",
+    "date": "2027-01-02",
+    "sources": [
+      {
+        "label_zh": "360 线段精确坐标",
+        "label_en": "Exact coordinates · 360 segments",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/fe3560ccf2728825e7caf7890b4cd1ca92530f1d/entries/2d/ngon-5-k4/pentagon-4-67-short/certificate.json"
+      },
+      {
+        "label_zh": "原坐标与署名清单",
+        "label_en": "Original coordinates and credits",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/fe3560ccf2728825e7caf7890b4cd1ca92530f1d/entries/2d/ngon-5-k4/pentagon-4-67-short/manifest.json"
+      },
+      {
+        "label_zh": "交互图集",
+        "label_en": "Interactive atlas",
+        "url": "https://evanoman.github.io/congruent-dissection-atlas/#pentagon-4-67-short"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Connected.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Connected.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/a985ea2584ebc879642cc8b172f1c6831c6e61e0/Connected.md"
+      },
+      {
+        "label_en": "Antigravity and cat-state · Starting tile for the earlier variants",
+        "label_zh": "Antigravity 与 cat-state · 早期变体所用原型",
+        "url": "https://github.com/cat-state/pent/blob/6e99a58a2b530220a2090ff0e76f3cf5bb8d43917526af60636f25102a1bffb3/beta0_1_certificate_q_sqrt5.json"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      },
+      {
+        "label_en": "CC BY 4.0",
+        "label_zh": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "title_zh": "正五边形四等分 · 360 条内部线段",
+    "title_en": "Regular pentagon in four parts · 360 internal segments",
+    "principle_zh": "每一份闭拼块单独看在计入接触点后都是道路连通的, 每份的内部有 67 个连通分支. 本例全图共有 360 条内部线段, 每一份带有 14 个洞.",
+    "principle_en": "Viewed individually with its contact points included, each closed piece is path-connected and has 67 connected components of the interior. This dissection uses 360 internal segments in total, with 14 holes in each piece.",
+    "license_note_zh": "本站交互图依公开原始坐标重绘, 原清单署名 Evan Oman and Congruent Dissection Atlas AI Collaborators, 采用 CC BY 4.0 许可.",
+    "license_note_en": "Interactive figures on this site are redrawn from the public coordinates credited to Evan Oman and Congruent Dissection Atlas AI Collaborators under CC BY 4.0.",
+    "topology": {
+      "raw_cells": 105,
+      "merged_polygons": 71,
+      "closed_components": 1,
+      "edge_components": 67,
+      "total_vertices": 301,
+      "vertices": 301,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 14,
+      "boundary_corners": 294,
+      "corner_locations": 222
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-oman-360.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Rotating one whole piece by 144° gives a second piece, and reflecting this pair across a common axis gives the remaining two pieces. Our independent program verified exactly that all oriented edges of the four pieces cancel to leave only the regular pentagon boundary.",
+      "details_zh": "整份旋转 144° 得到第二份, 再将这两份关于同一轴反射得到另外两份. 本站独立程序已精确核对四份有向边相消后只剩正五边形边界."
+    }
+  },
+  {
+    "id": "pentagon-4-oman-368",
+    "n": 5,
+    "k": 4,
+    "featured": false,
+    "contributors": [
+      "evan-oman",
+      "cinna-davis",
+      "cat-state"
+    ],
+    "credit_roles": {
+      "evan-oman": {
+        "role_zh": "新坐标",
+        "role_en": "New coordinates"
+      },
+      "cinna-davis": {
+        "role_zh": "此前 69 和 70 个内部分支两例",
+        "role_en": "Earlier 69- and 70-region examples"
+      },
+      "cat-state": {
+        "role_zh": "早期原型",
+        "role_en": "Early prototype",
+        "name_en": "Antigravity and cat-state",
+        "name_zh": "Antigravity 与 cat-state"
+      }
+    },
+    "contribution_type": "construction",
+    "date": "2027-01-02",
+    "sources": [
+      {
+        "label_zh": "368 线段精确坐标",
+        "label_en": "Exact coordinates · 368 segments",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/fe3560ccf2728825e7caf7890b4cd1ca92530f1d/entries/2d/ngon-5-k4/pentagon-4-67-compact/certificate.json"
+      },
+      {
+        "label_zh": "原坐标与署名清单",
+        "label_en": "Original coordinates and credits",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/fe3560ccf2728825e7caf7890b4cd1ca92530f1d/entries/2d/ngon-5-k4/pentagon-4-67-compact/manifest.json"
+      },
+      {
+        "label_zh": "交互图集",
+        "label_en": "Interactive atlas",
+        "url": "https://evanoman.github.io/congruent-dissection-atlas/#pentagon-4-67-compact"
+      },
+      {
+        "label_en": "OpenAI Codex and Cinna Davis · Connected.md",
+        "label_zh": "OpenAI Codex and Cinna Davis · Connected.md",
+        "url": "https://github.com/1337isnot1337/pentagon-dissection/blob/a985ea2584ebc879642cc8b172f1c6831c6e61e0/Connected.md"
+      },
+      {
+        "label_en": "Antigravity and cat-state · Starting tile for the earlier variants",
+        "label_zh": "Antigravity 与 cat-state · 早期变体所用原型",
+        "url": "https://github.com/cat-state/pent/blob/6e99a58a2b530220a2090ff0e76f3cf5bb8d43917526af60636f25102a1bffb3/beta0_1_certificate_q_sqrt5.json"
+      },
+      {
+        "label_en": "dtq1997 · Original diagram and motions",
+        "label_zh": "dtq1997 · 原图与整体运动",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/b4cf42126b68741fbbc8308f40350aefddc858c6"
+      },
+      {
+        "label_en": "CC BY 4.0",
+        "label_zh": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "title_zh": "正五边形四等分 · 368 条内部线段",
+    "title_en": "Regular pentagon in four parts · 368 internal segments",
+    "principle_zh": "每一份闭拼块单独看在计入接触点后都是道路连通的, 每份的内部有 67 个连通分支. 本例全图共有 368 条内部线段, 每一份带有 13 个洞.",
+    "principle_en": "Viewed individually with its contact points included, each closed piece is path-connected and has 67 connected components of the interior. This dissection uses 368 internal segments in total, with 13 holes in each piece.",
+    "license_note_zh": "本站交互图依公开原始坐标重绘, 原清单署名 Evan Oman and Congruent Dissection Atlas AI Collaborators, 采用 CC BY 4.0 许可.",
+    "license_note_en": "Interactive figures on this site are redrawn from the public coordinates credited to Evan Oman and Congruent Dissection Atlas AI Collaborators under CC BY 4.0.",
+    "topology": {
+      "raw_cells": 107,
+      "merged_polygons": 71,
+      "closed_components": 1,
+      "edge_components": 67,
+      "total_vertices": 305,
+      "vertices": 305,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 13,
+      "boundary_corners": 298,
+      "corner_locations": 226
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/pentagon-4-oman-368.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Rotating one whole piece by 144° gives a second piece, and reflecting this pair across a common axis gives the remaining two pieces. Our independent program verified exactly that all oriented edges of the four pieces cancel to leave only the regular pentagon boundary.",
+      "details_zh": "整份旋转 144° 得到第二份, 再将这两份关于同一轴反射得到另外两份. 本站独立程序已精确核对四份有向边相消后只剩正五边形边界."
+    }
+  },
+  {
+    "id": "dodecagon-9-oman",
+    "n": 12,
+    "k": 9,
+    "featured": false,
+    "contributors": [
+      "evan-oman",
+      "polygon-dissection-repo",
+      "analysis-chaoli"
+    ],
+    "credit_roles": {
+      "evan-oman": {
+        "role_zh": "新拼块与坐标",
+        "role_en": "New pieces and coordinates"
+      },
+      "analysis-chaoli": {
+        "role_zh": "参考文献",
+        "role_en": "Reference"
+      }
+    },
+    "contribution_type": "construction",
+    "date": "2027-01-01",
+    "sources": [
+      {
+        "label_zh": "精确坐标",
+        "label_en": "Exact coordinates",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/fe3560ccf2728825e7caf7890b4cd1ca92530f1d/entries/2d/ngon-12-k9/dodecagon-9-tile-v1/certificate.json"
+      },
+      {
+        "label_zh": "原坐标与署名清单",
+        "label_en": "Original coordinates and credits",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/fe3560ccf2728825e7caf7890b4cd1ca92530f1d/entries/2d/ngon-12-k9/dodecagon-9-tile-v1/manifest.json"
+      },
+      {
+        "label_zh": "交互图集",
+        "label_en": "Interactive atlas",
+        "url": "https://evanoman.github.io/congruent-dissection-atlas/#dodecagon-9-tile-v1"
+      },
+      {
+        "label_zh": "dtq1997 · Nine-copy regular dodecagon dissection and motion family",
+        "label_en": "dtq1997 · Nine-copy regular dodecagon dissection and motion family",
+        "url": "https://github.com/dtq1997/polygon-dissection/tree/41e5943851069008180ebcb4d3a49b9d3fa43415/dodecagon"
+      },
+      {
+        "label_zh": "Analysis196884 · Polygon Dissections and Beyond (Sections 1.3-1.4)",
+        "label_en": "Analysis196884 · Polygon Dissections and Beyond (Sections 1.3-1.4)",
+        "url": "https://github.com/Analysis196884/polygon-dissections-and-beyond/blob/82a5b3622b4b823d896135c31af81dfaf5152248/polygon-dissections-and-beyond.pdf"
+      },
+      {
+        "label_en": "CC BY 4.0",
+        "label_zh": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "title_zh": "正十二边形九等分 · 道路连通",
+    "title_en": "Regular dodecagon in nine parts · Path-connected",
+    "principle_zh": "沿用 dtq1997 的九个整体运动并重新构造拼块. 每一份由 34 个闭三角形组成, 计入接触点后道路连通, 含 11 个内部分支和 4 个洞.",
+    "principle_en": "This construction adopts the nine rigid motions of dtq1997 with newly chosen pieces. Each part is a union of 34 closed triangles that is path-connected across contact points, with 11 connected components of the interior and 4 holes.",
+    "license_note_zh": "本站交互图依公开原始坐标重绘, 原清单署名 Evan Oman and Congruent Dissection Atlas AI Collaborators, 采用 CC BY 4.0 许可.",
+    "license_note_en": "Interactive figures on this site are redrawn from the public coordinates credited to Evan Oman and Congruent Dissection Atlas AI Collaborators under CC BY 4.0.",
+    "topology": {
+      "raw_cells": 34,
+      "merged_polygons": 11,
+      "closed_components": 1,
+      "edge_components": 11,
+      "total_vertices": 56,
+      "vertices": 56,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 4,
+      "boundary_corners": 56,
+      "corner_locations": 42
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/dodecagon-9-oman.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Our independent program verified the exact whole-piece isometries and the cancellation of all oriented edges, and recomputed the connected components and hole counts.",
+      "details_zh": "本站独立程序已精确核对每份整体的等距变换和每条有向边的抵消, 并复算连通分支与洞数."
+    }
+  },
+  {
+    "id": "hexagon-7-oman",
+    "n": 6,
+    "k": 7,
+    "featured": false,
+    "contributors": [
+      "evan-oman",
+      "kuyanov"
+    ],
+    "credit_roles": {
+      "evan-oman": {
+        "role_zh": "新拼块与坐标",
+        "role_en": "New pieces and coordinates"
+      },
+      "kuyanov": {
+        "role_zh": "摆放方式来源",
+        "role_en": "Source of placements"
+      }
+    },
+    "contribution_type": "construction",
+    "date": "2027-01-01",
+    "sources": [
+      {
+        "label_zh": "精确坐标",
+        "label_en": "Exact coordinates",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/fe3560ccf2728825e7caf7890b4cd1ca92530f1d/entries/2d/ngon-6-k7/hexagon-7-star-v1/certificate.json"
+      },
+      {
+        "label_zh": "原坐标与署名清单",
+        "label_en": "Original coordinates and credits",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/fe3560ccf2728825e7caf7890b4cd1ca92530f1d/entries/2d/ngon-6-k7/hexagon-7-star-v1/manifest.json"
+      },
+      {
+        "label_zh": "交互图集",
+        "label_en": "Interactive atlas",
+        "url": "https://evanoman.github.io/congruent-dissection-atlas/#hexagon-7-star-v1"
+      },
+      {
+        "label_zh": "Fedor Kuyanov · Kuyanov 7-copy regular hexagon disconnected dissection and lattice motions",
+        "label_en": "Fedor Kuyanov · Kuyanov 7-copy regular hexagon disconnected dissection and lattice motions",
+        "url": "https://github.com/kuyanov/mathpuz-solver/tree/af5fbe3f1d1d77409af27975aac7d7d352e063c1/shape-dividing/solutions/hexagon_7x7/7p"
+      },
+      {
+        "label_en": "CC BY 4.0",
+        "label_zh": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "title_zh": "正六边形七等分 · 道路连通",
+    "title_en": "Regular hexagon in seven parts · Path-connected",
+    "principle_zh": "沿用 Fedor Kuyanov 的七个摆放并重新选取拼块, 容许换原型与整体对称. 每一份由 652 个闭三角形组成, 计入接触点后道路连通, 含 361 个内部分支和 89 个洞.",
+    "principle_en": "This construction adopts the seven placements of Fedor Kuyanov up to changing the reference piece and overall symmetry, with newly chosen pieces. Each part consists of 652 closed triangles and is path-connected across contact points, with 361 connected components of the interior and 89 holes.",
+    "license_note_zh": "本站交互图依公开原始坐标重绘, 原清单署名 Evan Oman and Congruent Dissection Atlas AI Collaborators, 采用 CC BY 4.0 许可.",
+    "license_note_en": "Interactive figures on this site are redrawn from the public coordinates credited to Evan Oman and Congruent Dissection Atlas AI Collaborators under CC BY 4.0.",
+    "topology": {
+      "raw_cells": 652,
+      "merged_polygons": 361,
+      "closed_components": 1,
+      "edge_components": 361,
+      "total_vertices": 1315,
+      "vertices": 1315,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 89,
+      "boundary_corners": 1315,
+      "corner_locations": 866
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/hexagon-7-oman.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Our independent program verified the exact whole-piece isometries and the cancellation of all oriented edges, and recomputed the connected components and hole counts.",
+      "details_zh": "本站独立程序已精确核对每份整体的等距变换和每条有向边的抵消, 并复算连通分支与洞数."
+    }
+  },
+  {
+    "id": "decagon-15-oman",
+    "n": 10,
+    "k": 15,
+    "featured": false,
+    "contributors": [
+      "evan-oman",
+      "kuyanov"
+    ],
+    "credit_roles": {
+      "evan-oman": {
+        "role_zh": "坐标重建",
+        "role_en": "Coordinate reconstruction"
+      },
+      "kuyanov": {
+        "role_zh": "条带构造思路",
+        "role_en": "Strip construction idea"
+      }
+    },
+    "contribution_type": "construction",
+    "date": "2027-01-02",
+    "sources": [
+      {
+        "label_zh": "精确坐标",
+        "label_en": "Exact coordinates",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/fe3560ccf2728825e7caf7890b4cd1ca92530f1d/entries/2d/ngon-10-k15/decagon-15-strip/certificate.json"
+      },
+      {
+        "label_zh": "原坐标与署名清单",
+        "label_en": "Original coordinates and credits",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/fe3560ccf2728825e7caf7890b4cd1ca92530f1d/entries/2d/ngon-10-k15/decagon-15-strip/manifest.json"
+      },
+      {
+        "label_zh": "交互图集",
+        "label_en": "Interactive atlas",
+        "url": "https://evanoman.github.io/congruent-dissection-atlas/#decagon-15-strip"
+      },
+      {
+        "label_zh": "Fedor Kuyanov · Five groups of strips in a decagon",
+        "label_en": "Fedor Kuyanov · Five groups of strips in a decagon",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/gallery/SOURCES.md#L21"
+      },
+      {
+        "label_en": "CC BY 4.0",
+        "label_zh": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "title_zh": "正十边形十五等分 · 单连通凹六边形",
+    "title_en": "Regular decagon in fifteen parts · Simply connected concave hexagon",
+    "principle_zh": "依 Fedor Kuyanov 更早的条带构造思路重建坐标, 不声称切线与早先例子完全一致. 每一份都是单连通凹六边形, 先由三份平移拼成一臂, 再将五臂旋转铺满正十边形, 十五份变换全部保向.",
+    "principle_en": "Reconstructed from an earlier strip idea of Fedor Kuyanov without claiming identical cut lines, each part is a simply connected concave hexagon. Three translates form one arm, and five rotated arms tile the regular decagon using only orientation-preserving isometries.",
+    "license_note_zh": "本站交互图依公开原始坐标重绘, 原清单署名 Evan Oman and Congruent Dissection Atlas AI Collaborators, 采用 CC BY 4.0 许可.",
+    "license_note_en": "Interactive figures on this site are redrawn from the public coordinates credited to Evan Oman and Congruent Dissection Atlas AI Collaborators under CC BY 4.0.",
+    "topology": {
+      "raw_cells": 2,
+      "merged_polygons": 1,
+      "closed_components": 1,
+      "edge_components": 1,
+      "total_vertices": 6,
+      "vertices": 6,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": true,
+      "simply_connected": true,
+      "holes": 0,
+      "boundary_corners": 6,
+      "corner_locations": 6
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/decagon-15-oman.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Our independent program verified the exact whole-piece isometries and the cancellation of all oriented edges, and recomputed the connected components and hole counts.",
+      "details_zh": "本站独立程序已精确核对每份整体的等距变换和每条有向边的抵消, 并复算连通分支与洞数."
+    }
+  },
+  {
+    "id": "triangle-15-oman",
+    "n": 3,
+    "k": 15,
+    "featured": false,
+    "contributors": [
+      "evan-oman",
+      "guzenko",
+      "kuyanov"
+    ],
+    "credit_roles": {
+      "evan-oman": {
+        "role_zh": "新拼块与坐标",
+        "role_en": "New pieces and coordinates"
+      },
+      "guzenko": {
+        "role_zh": "早先的同类格网例子",
+        "role_en": "Earlier similar grid examples"
+      },
+      "kuyanov": {
+        "role_zh": "早先的同类格网例子",
+        "role_en": "Earlier similar grid examples"
+      }
+    },
+    "contribution_type": "construction",
+    "date": "2027-01-02",
+    "sources": [
+      {
+        "label_zh": "精确坐标",
+        "label_en": "Exact coordinates",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/7104700345892689a665b5a352916be6073d7142/entries/2d/ngon-3-k15/triangle-15-t1s-v1/certificate.json"
+      },
+      {
+        "label_zh": "原坐标与署名清单",
+        "label_en": "Original coordinates and credits",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/7104700345892689a665b5a352916be6073d7142/entries/2d/ngon-3-k15/triangle-15-t1s-v1/manifest.json"
+      },
+      {
+        "label_zh": "交互图集",
+        "label_en": "Interactive atlas",
+        "url": "https://evanoman.github.io/congruent-dissection-atlas/#triangle-15-t1s-v1"
+      },
+      {
+        "label_zh": "Guzenko · Earlier 15-piece equilateral triangle dissection",
+        "label_en": "Guzenko · Earlier 15-piece equilateral triangle dissection",
+        "url": "https://kvantik.com/issue/pdf/2020-08.pdf#page=30"
+      },
+      {
+        "label_zh": "Fedor Kuyanov · Triangle solutions on the side-five median grid",
+        "label_en": "Fedor Kuyanov · Triangle solutions on the side-five median grid",
+        "url": "https://github.com/kuyanov/mathpuz-solver/tree/af5fbe3f1d1d77409af27975aac7d7d352e063c1/shape-dividing/solutions/triangle_5x5_median/15p"
+      },
+      {
+        "label_en": "CC BY 4.0",
+        "label_zh": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "title_zh": "正三角形十五等分 · 单连通闭拼块",
+    "title_en": "Equilateral triangle in fifteen parts · Simply connected closed part",
+    "principle_zh": "Guzenko 与 Fedor Kuyanov 有更早的同类格网例子, 本例另行给出具体的摆放与坐标. 每一份由 5 个凸多边形组成, 在两处各有三块仅共一点连接, 闭拼块单连通且无洞, 内部有 5 个连通分支.",
+    "principle_en": "Guzenko and Fedor Kuyanov gave earlier grid examples of the same kind, while this entry provides explicit placements and coordinates. Each part consists of 5 convex polygons meeting three at a single point in two places, forming a simply connected closed part with no holes and 5 connected components of the interior.",
+    "license_note_zh": "本站交互图依公开原始坐标重绘, 原清单署名 Evan Oman and Congruent Dissection Atlas AI Collaborators, 采用 CC BY 4.0 许可.",
+    "license_note_en": "Interactive figures on this site are redrawn from the public coordinates credited to Evan Oman and Congruent Dissection Atlas AI Collaborators under CC BY 4.0.",
+    "topology": {
+      "raw_cells": 5,
+      "merged_polygons": 5,
+      "closed_components": 1,
+      "edge_components": 5,
+      "total_vertices": 17,
+      "vertices": 17,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": true,
+      "holes": 0,
+      "boundary_corners": 17,
+      "corner_locations": 13
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/triangle-15-oman.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Our independent program verified the exact whole-piece isometries and the cancellation of all oriented edges, and recomputed the connected components and hole counts.",
+      "details_zh": "本站独立程序已精确核对每份整体的等距变换和每条有向边的抵消, 并复算连通分支与洞数."
+    }
+  },
+  {
+    "id": "octagon-12-oman",
+    "n": 8,
+    "k": 12,
+    "featured": false,
+    "contributors": [
+      "evan-oman"
+    ],
+    "credit_roles": {
+      "evan-oman": {
+        "role_zh": "新拼块与坐标",
+        "role_en": "New pieces and coordinates"
+      }
+    },
+    "contribution_type": "construction",
+    "date": "2027-01-02",
+    "sources": [
+      {
+        "label_zh": "精确坐标",
+        "label_en": "Exact coordinates",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/7104700345892689a665b5a352916be6073d7142/entries/2d/ngon-8-k12/octagon-12-pinwheel-t1-v1/certificate.json"
+      },
+      {
+        "label_zh": "原坐标与署名清单",
+        "label_en": "Original coordinates and credits",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/7104700345892689a665b5a352916be6073d7142/entries/2d/ngon-8-k12/octagon-12-pinwheel-t1-v1/manifest.json"
+      },
+      {
+        "label_zh": "交互图集",
+        "label_en": "Interactive atlas",
+        "url": "https://evanoman.github.io/congruent-dissection-atlas/#octagon-12-pinwheel-t1-v1"
+      },
+      {
+        "label_zh": "Fedor Kuyanov, dtq1997 · Bent strips in an octagon",
+        "label_en": "Fedor Kuyanov, dtq1997 · Bent strips in an octagon",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/gallery/8-12/pair.json"
+      },
+      {
+        "label_zh": "4454aa, kermanx, Analysis196884, dtq1997 · Regrouping sectors of an octagon",
+        "label_en": "4454aa, kermanx, Analysis196884, dtq1997 · Regrouping sectors of an octagon",
+        "url": "https://github.com/dtq1997/polygon-dissection/blob/41e5943851069008180ebcb4d3a49b9d3fa43415/gallery/8-12/three.json"
+      },
+      {
+        "label_zh": "4454aa · An octagon in twelve parts",
+        "label_en": "4454aa · An octagon in twelve parts",
+        "url": "https://github.com/4454aa/even-sided-regular-polygons-in-eight/tree/58164fb0e1e9445e7ec496ec8349800b1ea84c4a/octagon"
+      },
+      {
+        "label_en": "CC BY 4.0",
+        "label_zh": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "title_zh": "正八边形十二等分 · 道路连通",
+    "title_en": "Regular octagon in twelve parts · Path-connected",
+    "principle_zh": "先将正八边形剖分为 2 个正方形与 4 个斜菱形. 每一份由 1 个平行四边形与 12 个直角三角形组成, 计入接触点后道路连通, 含 12 个内部分支和 5 个洞, 不声明首创或最优.",
+    "principle_en": "The regular octagon is first divided into 2 squares and 4 rhombi. Each part consists of 1 parallelogram and 12 right triangles, forming a closed piece that is path-connected across contact points with 12 connected components of the interior and 5 holes, with no claim of priority or optimality.",
+    "license_note_zh": "本站交互图依公开原始坐标重绘, 原清单署名 Evan Oman and Congruent Dissection Atlas AI Collaborators, 采用 CC BY 4.0 许可.",
+    "license_note_en": "Interactive figures on this site are redrawn from the public coordinates credited to Evan Oman and Congruent Dissection Atlas AI Collaborators under CC BY 4.0.",
+    "topology": {
+      "raw_cells": 13,
+      "merged_polygons": 12,
+      "closed_components": 1,
+      "edge_components": 12,
+      "total_vertices": 38,
+      "vertices": 38,
+      "connected": true,
+      "path_connected": true,
+      "orientation_preserving": false,
+      "simply_connected": false,
+      "holes": 5,
+      "boundary_corners": 38,
+      "corner_locations": 22
+    },
+    "viewer": {
+      "type": "interactive",
+      "file": "data/geometry/octagon-12-oman.json"
+    },
+    "motions_latex": null,
+    "verification": {
+      "status": "exact_symbolic",
+      "badge_en": "Exact coordinates",
+      "badge_zh": "精确坐标",
+      "details_en": "Our independent program verified the exact whole-piece isometries and the cancellation of all oriented edges, and recomputed the connected components and hole counts.",
+      "details_zh": "本站独立程序已精确核对每份整体的等距变换和每条有向边的抵消, 并复算连通分支与洞数."
+    }
   }
 ]

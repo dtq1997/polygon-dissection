@@ -2200,5 +2200,37 @@
     ],
     "summary_zh": "Leroy Quet 于 2001 年在 sci.math 发帖, 询问任意给定的正多边形在允许反射时可作哪些份数的全等分割. 帖中举出正三角形五等分与正五边形四等分为例, 未指明拼块是否须连通.",
     "summary_en": "In a 2001 sci.math post, Leroy Quet asked for which numbers of parts an arbitrary regular polygon can be divided into congruent pieces when reflections are allowed. The post gave the five-part equilateral triangle and four-part regular pentagon as examples without specifying whether pieces must be connected."
+  },
+  {
+    "id": "evan-oman",
+    "handle": "EvanOman",
+    "period": "Jan 2027",
+    "roles": [
+      "construction",
+      "visualization"
+    ],
+    "name_zh": "Evan Oman 与 AI 合作者",
+    "name_en": "Evan Oman and AI collaborators",
+    "short_zh": "Evan Oman 与 AI 合作者",
+    "short_en": "Evan Oman and AI collaborators",
+    "summary_zh": "Evan Oman 主导 Congruent Dissection Atlas, 与 AI 合作者搜索并精确核验多边形全等分割坐标. 他们在 OpenAI Codex 与 Cinna Davis 的方案基础上给出两套正五边形四等分坐标, 每份计入接触点后道路连通且有 67 个内部分支, 不主张最优.",
+    "summary_en": "Evan Oman leads the Congruent Dissection Atlas, working with AI collaborators to search for and verify exact coordinates for congruent polygon dissections. Building on earlier dissections by OpenAI Codex and Cinna Davis, they gave two coordinate sets dividing a regular pentagon into four congruent closed pieces that are individually path-connected across contact points with 67 connected components of the interior, without claiming optimality.",
+    "links": [
+      {
+        "label_zh": "Congruent Dissection Atlas",
+        "label_en": "Congruent Dissection Atlas",
+        "url": "https://evanoman.github.io/congruent-dissection-atlas/"
+      },
+      {
+        "label_zh": "360 线段精确坐标",
+        "label_en": "Exact coordinates · 360 segments",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/fe3560ccf2728825e7caf7890b4cd1ca92530f1d/entries/2d/ngon-5-k4/pentagon-4-67-short/certificate.json"
+      },
+      {
+        "label_zh": "368 线段精确坐标",
+        "label_en": "Exact coordinates · 368 segments",
+        "url": "https://github.com/EvanOman/congruent-dissection-atlas/blob/fe3560ccf2728825e7caf7890b4cd1ca92530f1d/entries/2d/ngon-5-k4/pentagon-4-67-compact/certificate.json"
+      }
+    ]
   }
 ]
